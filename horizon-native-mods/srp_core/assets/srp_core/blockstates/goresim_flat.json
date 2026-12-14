@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=flat": [
+      {
+        "model": "srp_core:block/gore_sim_flat"
+      },
+      {
+        "model": "srp_core:block/gore_sim_flat",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/gore_sim_flat",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/gore_sim_flat",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "half=top,variant=feeler": {
+      "model": "srp_core:block/slabfeeler_top"
+    }
+  }
+}

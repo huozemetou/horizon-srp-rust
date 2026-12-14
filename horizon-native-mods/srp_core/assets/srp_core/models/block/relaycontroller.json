@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "srp_core:models/block/arraytowerlarge.obj",
+  "ambientocclusion": true,
+  "textures": {
+    "m_e1bc4043-df86-8f2c-56d5-d671a67f101b": "srp_core:block/arraytowertexture"
+  },
+  "mtl_override": "srp_core:models/obj/arraytowerlarge.mtl"
+}

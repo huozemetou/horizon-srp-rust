@@ -1,0 +1,15 @@
+{
+  "components": {
+    "minecraft:consumable": {
+      "animation": "eat",
+      "consume_seconds": 1.6
+    },
+    "minecraft:food": {
+      "can_always_eat": true,
+      "nutrition": 3,
+      "saturation": 0.2
+    }
+  },
+  "max_stack_size": 64,
+  "template": "minecraft:iron_nugget"
+}

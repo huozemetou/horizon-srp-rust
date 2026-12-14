@@ -1,0 +1,16 @@
+{
+  "key": {
+    "M": "srp_core:module_base",
+    "X": "srp_core:lurecomponent1"
+  },
+  "pattern": [
+    " X ",
+    "XMX",
+    " X "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_inborn"
+  },
+  "type": "minecraft:crafting_shaped"
+}

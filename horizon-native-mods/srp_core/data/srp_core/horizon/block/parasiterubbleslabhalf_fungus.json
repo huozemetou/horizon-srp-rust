@@ -1,0 +1,23 @@
+{
+  "properties": {
+    "hardness": 2.3,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": true
+  },
+  "state_properties": {
+    "half": {
+      "type": "enum",
+      "values": [
+        "top"
+      ]
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "fungus"
+      ]
+    }
+  },
+  "template": "minecraft:stone_slab"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/upper_slab",
+  "textures": {
+    "particle": "srp_core:block/consumed_wood",
+    "bottom": "srp_core:block/consumed_wood",
+    "top": "srp_core:block/consumed_wood",
+    "side": "srp_core:block/consumed_wood_side"
+  }
+}

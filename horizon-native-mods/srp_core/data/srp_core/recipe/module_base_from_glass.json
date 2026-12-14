@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": "srp_core:tissue_spike",
+    "Y": "srp_core:organ_synth",
+    "Z": "minecraft:glass"
+  },
+  "pattern": [
+    "ZXZ",
+    "XYX",
+    "ZXZ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_base"
+  },
+  "type": "minecraft:crafting_shaped"
+}

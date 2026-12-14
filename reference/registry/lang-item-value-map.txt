@@ -1,0 +1,315 @@
+item.record.discone.desc	Duality
+item.record.discthree.desc	§bSerenity
+item.record.disctwo.desc	We'll Meet Again
+item.srparasites.ada_arachnida_drop.name	§bArachnida Claw
+item.srparasites.ada_bolster_drop.name	§bBolster Husk
+item.srparasites.ada_burrower_drop.name	§cFigment
+item.srparasites.ada_devourer_drop.name	§bDevourer Tentacle
+item.srparasites.ada_longarms_drop.name	§bLongarm Armor Fragment
+item.srparasites.ada_manducater_drop.name	§bManducater Orb
+item.srparasites.ada_reeker_drop.name	§bReeker Fang
+item.srparasites.ada_summoner_drop.name	§bSummoner Core
+item.srparasites.ada_vermin_drop.name	§dCorrosive Mucus
+item.srparasites.ada_viscera_drop.name	§dChipped Motherly Membrane
+item.srparasites.ada_yelloweye_drop.name	§bYelloweye Bone
+item.srparasites.adapted_icon.name	Adapted
+item.srparasites.alveolar_fluid.name	Alveolar Fluid
+item.srparasites.alveoligrowth.name	Alveoli
+item.srparasites.armor_boots.name	§eLiving Boots
+item.srparasites.armor_boots_sentient.name	§6Sentient Boots
+item.srparasites.armor_chest.name	§eLiving Chest
+item.srparasites.armor_chest_sentient.name	§6Sentient Chest
+item.srparasites.armor_helm.name	§eLiving Helm
+item.srparasites.armor_helm_sentient.name	§6Sentient Helm
+item.srparasites.armor_pants.name	§eLiving Pants
+item.srparasites.armor_pants_sentient.name	§6Sentient Pants
+item.srparasites.assimilated_flesh.name	Infected Flesh
+item.srparasites.beckon_drop.name	§aBeckon Membrane
+item.srparasites.bloody_bone.name	Hijacked Bone
+item.srparasites.bloody_iron_ingot.name	Hijacked Iron Ingot
+item.srparasites.bloody_rod.name	Hijacked Blaze Rod
+item.srparasites.bone.name	§eStrange Bone
+item.srparasites.book_of_vengeance.name	§d§lThe Book of Vengeance
+item.srparasites.book_of_vengeance.vengeance0	§7------------------
+item.srparasites.book_of_vengeance.vengeance1	§6Domineer, Assemble, Swear Vengeance.
+item.srparasites.book_of_vengeance.vengeance3	§dBleed, Debar, Smoke Trail §8(5s)
+item.srparasites.book_of_vengeance.vengeance5	§dInteract: §7Vengeance slam chain §8(on hit)
+item.srparasites.book_of_vengeance.vengeance6	§dSneak-Use: §7Pulse knockback
+item.srparasites.bough.name	§eBough
+item.srparasites.bow_core.name	§6Living Greatbow core
+item.srparasites.bow_grip.name	§6Living Greatbow Grip
+item.srparasites.bow_lowerlimb.name	§6Living Greatbow Lower Limb
+item.srparasites.bow_string.name	§6Living Greatbow String
+item.srparasites.bow_upperlimb.name	§6Living Greatbow Upper Limb
+item.srparasites.brusewood_door.name	Bruisewood Door
+item.srparasites.colonycompass.name	§cColony Compass
+item.srparasites.consumed_door.name	Consumed Door
+item.srparasites.cosmic_structural_failure_icon.name	Cosmic Structural Failure
+item.srparasites.crude_icon.name	Crude
+item.srparasites.dark_days_icon.name	Dark Days
+item.srparasites.deadblood_fluid.name	§2Dead Blood Fluid
+item.srparasites.discone.name	Duality
+item.srparasites.discthree.name	§bSerenity
+item.srparasites.disctwo.name	We'll Meet Again
+item.srparasites.dislodgement_report.name	Dislodgement Report
+item.srparasites.dispatcher_drop.name	§cDispatcher Membrane
+item.srparasites.dried_tendons.name	§eDried Tendons
+item.srparasites.ecstasy_icon.name	Ecstasy
+item.srparasites.enemy_of_enemy_icon.name	Enemy of Enemy
+item.srparasites.evclock.name	§cDoomsday Clock
+item.srparasites.false_apple.name	False Apple
+item.srparasites.fishlin.name	Fishlin
+item.srparasites.fog_bottle.name	Fog Bottle
+item.srparasites.fog_nullifier_icon.name	Fog Nullifier
+item.srparasites.goth_door.name	Goth Door
+item.srparasites.greek_fire.name	§6Greek Fire
+item.srparasites.guerilla_icon.name	Guerilla
+item.srparasites.hardened_bone_handle.name	§eHardened Bone Handle
+item.srparasites.hellfire_chemical_warfare_icon.name	Hellfire Chemical Warfare
+item.srparasites.hijacked_drop.name	§cHijacked Growth
+item.srparasites.hijacked_iron_axe.desc	§cBleeds §ftargets. Rends parasites. Induces §crage §fon target when near death.
+item.srparasites.hijacked_iron_axe.name	§cHijacked Iron Axe
+item.srparasites.hijacked_iron_boots.name	Hijacked Iron Boots
+item.srparasites.hijacked_iron_chestpiece.name	Hijacked Iron Chestplate
+item.srparasites.hijacked_iron_helmet.name	Hijacked Iron Helmet
+item.srparasites.hijacked_iron_hoe.desc	§cBleeds §ftargets. Rends parasites. Induces §crage §fon target when near death.
+item.srparasites.hijacked_iron_hoe.name	§cHijacked Iron Hoe
+item.srparasites.hijacked_iron_leggings.name	Hijacked Iron Leggings
+item.srparasites.hijacked_iron_pickaxe.desc	§cBleeds §ftargets. Rends parasites. Induces §crage §fon target when near death.
+item.srparasites.hijacked_iron_pickaxe.name	§cHijacked Iron Pickaxe
+item.srparasites.hijacked_iron_shovel.desc	§cBleeds §ftargets. Rends parasites. Induces §crage §fon target when near death.
+item.srparasites.hijacked_iron_shovel.name	§cHijacked Iron Shovel
+item.srparasites.hijacked_iron_sword.desc	§cBleeds §ftargets. Rends parasites. Induces §crage §fon target when near death.
+item.srparasites.hijacked_iron_sword.name	§cHijacked Iron Sword
+item.srparasites.hive_scrap.name	§7Hive Scrap
+item.srparasites.hunt_season_icon.name	Hunt Season
+item.srparasites.infectious_blade_fragment.name	§eInfectious Blade Fragment
+item.srparasites.infested_bonemeal.name	Infested Bonemeal
+item.srparasites.itemassimilate.name	Assimilation Wand
+item.srparasites.itemdevolve.name	Devolution Wand
+item.srparasites.itemevolve.name	Evolution Wand
+item.srparasites.itemmobspawner_abobodies.name	Spawn Abomination Many Bodies
+item.srparasites.itemmobspawner_abohead.name	Spawn Abomination Giant Head
+item.srparasites.itemmobspawner_alafha.name	Spawn Overseer
+item.srparasites.itemmobspawner_anged.name	Spawn Vigilante
+item.srparasites.itemmobspawner_ata.name	Spawn Gnat
+item.srparasites.itemmobspawner_bano.name	Spawn Primitive Bolster
+item.srparasites.itemmobspawner_banoadapted.name	Spawn Adapted Bolster
+item.srparasites.itemmobspawner_buthol.name	Spawn Flying Carrier
+item.srparasites.itemmobspawner_canra.name	Spawn Primitive Summoner
+item.srparasites.itemmobspawner_canraadapted.name	Spawn Adapted Summoner
+item.srparasites.itemmobspawner_cruxa.name	Spawn Crux
+item.srparasites.itemmobspawner_cruxb.name	Spawn Incomplete Crux
+item.srparasites.itemmobspawner_dod.name	Spawn Dispatcher Stage I
+item.srparasites.itemmobspawner_dodsii.name	Spawn Dispatcher Stage II
+item.srparasites.itemmobspawner_dodsiii.name	Spawn Dispatcher Stage III
+item.srparasites.itemmobspawner_dodsiv.name	Spawn Dispatcher Stage IV
+item.srparasites.itemmobspawner_done.name	Spawn Dredge
+item.srparasites.itemmobspawner_dorpa.name	Spawn Assimilated Big Spider
+item.srparasites.itemmobspawner_elvia.name	Spawn Wraith
+item.srparasites.itemmobspawner_emana.name	Spawn Primitive Yelloweye
+item.srparasites.itemmobspawner_emanaadapted.name	Spawn Adapted Yelloweye
+item.srparasites.itemmobspawner_esor.name	Spawn Marauder
+item.srparasites.itemmobspawner_ferbear.name	Spawn Feral Bear
+item.srparasites.itemmobspawner_fercow.name	Spawn Feral Cow
+item.srparasites.itemmobspawner_ferenderman.name	Spawn Feral Enderman
+item.srparasites.itemmobspawner_ferhorse.name	Spawn Feral Horse
+item.srparasites.itemmobspawner_ferhuman.name	Spawn Feral Human
+item.srparasites.itemmobspawner_ferpig.name	Spawn Feral Pig
+item.srparasites.itemmobspawner_fersheep.name	Spawn Feral Sheep
+item.srparasites.itemmobspawner_fervillager.name	Spawn Feral Villager
+item.srparasites.itemmobspawner_ferwolf.name	Spawn Feral Wolf
+item.srparasites.itemmobspawner_flam.name	Spawn Succor
+item.srparasites.itemmobspawner_flog.name	Spawn Grunt
+item.srparasites.itemmobspawner_ganro.name	Spawn Warden
+item.srparasites.itemmobspawner_gim.name	Spawn Primitive Viscera
+item.srparasites.itemmobspawner_gimadapted.name	Spawn Adapted Viscera
+item.srparasites.itemmobspawner_gothol.name	Spawn Light Carrier
+item.srparasites.itemmobspawner_heblu.name	Spawn Draconite
+item.srparasites.itemmobspawner_heed.name	Spawn Heed
+item.srparasites.itemmobspawner_hiblaze.name	Spawn Hijacked Blaze
+item.srparasites.itemmobspawner_higolem.name	Spawn Hijacked Golem
+item.srparasites.itemmobspawner_hiskeleton.name	Spawn Hijacked Skeleton
+item.srparasites.itemmobspawner_host.name	Spawn Host
+item.srparasites.itemmobspawner_hostii.name	Spawn Herd
+item.srparasites.itemmobspawner_hull.name	Spawn Primitive Manducater
+item.srparasites.itemmobspawner_hulladapted.name	Spawn Adapted Manducater
+item.srparasites.itemmobspawner_iki.name	Spawn Primitive Vermin
+item.srparasites.itemmobspawner_ikiadapted.name	Spawn Adapted Vermin
+item.srparasites.itemmobspawner_infbear.name	Spawn Assimilated Bear
+item.srparasites.itemmobspawner_infcow.name	Spawn Assimilated Cow
+item.srparasites.itemmobspawner_infcowhead.name	Spawn Walking Cow Head
+item.srparasites.itemmobspawner_infdragone.name	Spawn Assimilated Ender Dragon
+item.srparasites.itemmobspawner_infdragonehead.name	Spawn Walking Ender Dragon Head
+item.srparasites.itemmobspawner_infenderman.name	Spawn Assimilated Enderman
+item.srparasites.itemmobspawner_infendermanhead.name	Spawn Walking Enderman Head
+item.srparasites.itemmobspawner_infhorse.name	Spawn Assimilated Horse
+item.srparasites.itemmobspawner_infhorsehead.name	Spawn Walking Horse Head
+item.srparasites.itemmobspawner_infhuman.name	Spawn Assimilated Human
+item.srparasites.itemmobspawner_infhumanhead.name	Spawn Walking Human Head
+item.srparasites.itemmobspawner_infpig.name	Spawn Assimilated Pig
+item.srparasites.itemmobspawner_infpighead.name	Spawn Walking Pig Head
+item.srparasites.itemmobspawner_infplayer.name	Spawn Assimilated Adventurer
+item.srparasites.itemmobspawner_infplayerhead.name	Spawn Walking Adventurer Head
+item.srparasites.itemmobspawner_infsheep.name	Spawn Assimilated Sheep
+item.srparasites.itemmobspawner_infsheephead.name	Spawn Walking Sheep Head
+item.srparasites.itemmobspawner_infsquid.name	Spawn Assimilated Squid
+item.srparasites.itemmobspawner_infvillager.name	Spawn Assimilated Villager
+item.srparasites.itemmobspawner_infvillagerhead.name	Spawn Walking Villager Head
+item.srparasites.itemmobspawner_infwolf.name	Spawn Assimilated Wolf
+item.srparasites.itemmobspawner_infwolfhead.name	Spawn Walking Wolf Head
+item.srparasites.itemmobspawner_inhoom.name	Spawn Medium Incomplete Form
+item.srparasites.itemmobspawner_inhoos.name	Spawn Small Incomplete Form
+item.srparasites.itemmobspawner_jinjo.name	Spawn Heavy Bomber
+item.srparasites.itemmobspawner_kirin.name	Spawn Kirin
+item.srparasites.itemmobspawner_leem.name	Spawn Rooter Stage I
+item.srparasites.itemmobspawner_leemsii.name	Spawn Rooter Stage II
+item.srparasites.itemmobspawner_leemsiii.name	Spawn Rooter Stage III
+item.srparasites.itemmobspawner_leemsiv.name	Spawn Rooter Stage IV
+item.srparasites.itemmobspawner_leer.name	Spawn Airscrew
+item.srparasites.itemmobspawner_lencia.name	Spawn Bogle
+item.srparasites.itemmobspawner_lesh.name	Spawn Moving Flesh
+item.srparasites.itemmobspawner_lodo.name	Spawn Buglin
+item.srparasites.itemmobspawner_lum.name	Spawn Primitive Devourer
+item.srparasites.itemmobspawner_lumadapted.name	Spawn Adapted Devourer
+item.srparasites.itemmobspawner_marbear.name	Spawn Assimara Bear
+item.srparasites.itemmobspawner_marcow.name	Spawn Assimara Cow
+item.srparasites.itemmobspawner_marenderman.name	Spawn Assimara Enderman
+item.srparasites.itemmobspawner_marhuman.name	Spawn Assimara Human
+item.srparasites.itemmobspawner_marsheep.name	Spawn Assimara Sheep
+item.srparasites.itemmobspawner_marvillager.name	Spawn Assimara Villager
+item.srparasites.itemmobspawner_mes.name	Spawn Thrall
+item.srparasites.itemmobspawner_mudo.name	Spawn Rupter
+item.srparasites.itemmobspawner_nak.name	Spawn Seizer
+item.srparasites.itemmobspawner_nogla.name	Spawn Primitive Reeker
+item.srparasites.itemmobspawner_noglaadapted.name	Spawn Adapted Reeker
+item.srparasites.itemmobspawner_nuuh.name	Spawn Mangler
+item.srparasites.itemmobspawner_omboo.name	Spawn Light Bomber
+item.srparasites.itemmobspawner_orch.name	Spawn Monarch
+item.srparasites.itemmobspawner_oronco.name	Spawn Ancient Dreadnaut
+item.srparasites.itemmobspawner_pheon.name	Spawn Haunter
+item.srparasites.itemmobspawner_pod.name	Spawn Pod
+item.srparasites.itemmobspawner_quac.name	Spawn Worm Carrier
+item.srparasites.itemmobspawner_ranrac.name	Spawn Primitive Arachnida
+item.srparasites.itemmobspawner_ranracadapted.name	Spawn Adapted Arachnida
+item.srparasites.itemmobspawner_rathol.name	Spawn Heavy Carrier
+item.srparasites.itemmobspawner_shyco.name	Spawn Primitive Longarms
+item.srparasites.itemmobspawner_shycoadapted.name	Spawn Adapted Longarms
+item.srparasites.itemmobspawner_soo.name	Spawn Seeker
+item.srparasites.itemmobspawner_tenn.name	Spawn Architect
+item.srparasites.itemmobspawner_terla.name	Spawn Ancient Overlord
+item.srparasites.itemmobspawner_tonro.name	Spawn Kyphosis
+item.srparasites.itemmobspawner_unvo.name	Spawn Sentry
+item.srparasites.itemmobspawner_venkrol.name	Spawn Beckon Stage I
+item.srparasites.itemmobspawner_venkrolsii.name	Spawn Beckon Stage II
+item.srparasites.itemmobspawner_venkrolsiii.name	Spawn Beckon Stage III
+item.srparasites.itemmobspawner_venkrolsiv.name	Spawn Beckon Stage IV
+item.srparasites.itemmobspawner_venkrolsv.name	Spawn Beckon Stage V
+item.srparasites.itemmobspawner_vesta.name	Spawn Colony Carrier
+item.srparasites.itemmobspawner_worker.name	Spawn Worker
+item.srparasites.itemmobspawner_wymo.name	Spawn Primitive Tozoon
+item.srparasites.itemmobspawner_wymoadapted.name	Spawn Adapted Tozoon
+item.srparasites.itemmobspawner_zaa.name	Spawn Primitive Burrower
+item.srparasites.itemmobspawner_zaaadapted.name	Spawn Adapted Burrower
+item.srparasites.itemtab.name	§dNULL
+item.srparasites.itemthrow.name	§6Quench
+item.srparasites.itemvariant.name	Variant Wand
+item.srparasites.levelclock.name	§bLevel Clock
+item.srparasites.living_core.name	§eLiving Core
+item.srparasites.lurecomponent1.name	§bRupter Viscera
+item.srparasites.lurecomponent10.name	§bLure Component 10
+item.srparasites.lurecomponent2.name	§bDiseased Heart
+item.srparasites.lurecomponent3.name	§bAltered Tendons
+item.srparasites.lurecomponent4.name	§bToxic Lung
+item.srparasites.lurecomponent5.name	§bNoxious Brain
+item.srparasites.lurecomponent6.name	§bTwisted Spinal Signal
+item.srparasites.lurecomponent7.name	§bLure Component 7
+item.srparasites.lurecomponent8.name	§bLure Component 8
+item.srparasites.lurecomponent9.name	§bLure Component 9
+item.srparasites.mobility_armor_boots.name	Mobility Armor Boots
+item.srparasites.mobility_armor_chestpiece.name	Mobility Armor Chestpiece
+item.srparasites.mobility_armor_helmet.name	Mobility Armor Helmet
+item.srparasites.mobility_armor_leggings.name	Mobility Armor Leggings
+item.srparasites.module_adapted.name	Adapted Module
+item.srparasites.module_ancient.name	Ancient Module
+item.srparasites.module_assimara.name	Assimara Module
+item.srparasites.module_assimilated.name	Assimilated Module
+item.srparasites.module_base.name	Module Genic Receptacle
+item.srparasites.module_crude.name	Crude Module
+item.srparasites.module_derived.name	Derived Module
+item.srparasites.module_desmoid.name	Desmoid Module
+item.srparasites.module_deterrent.name	Deterrent Module
+item.srparasites.module_dislodgement.name	Dislodgement Module
+item.srparasites.module_eschar.name	Eschar Module
+item.srparasites.module_feral.name	Feral Module
+item.srparasites.module_hijacked.name	Hijacked Module
+item.srparasites.module_ideal.name	Ideal Module
+item.srparasites.module_inborn.name	Inborn Module
+item.srparasites.module_nexus.name	Nexus Module
+item.srparasites.module_origin.name	Origin Module
+item.srparasites.module_phase.name	Phase Module
+item.srparasites.module_preeminent.name	Preeminent Module
+item.srparasites.module_primitive.name	Primitive Module
+item.srparasites.module_pure.name	Pure Module
+item.srparasites.module_resistance.name	Resistance Module
+item.srparasites.module_vectors.name	Vector Module
+item.srparasites.nodecompass.name	§cNode Compass
+item.srparasites.organ_synth.name	Module Organ Synth
+item.srparasites.origincompass.name	§cVector Compass
+item.srparasites.pearl.name	Eye of the Beholder
+item.srparasites.phase_report.name	Phase Report
+item.srparasites.potion_columbus_icon.name	Columbus
+item.srparasites.potion_stolas_icon.name	Stolas
+item.srparasites.primitive_icon.name	Primitive
+item.srparasites.pure_icon.name	Pure
+item.srparasites.relay_report.lore.global_loaded	§7Scope: §eLoaded areas (dimension-wide)§r
+item.srparasites.relay_report.lore.percent	§7Parasite percent: §e%s§r
+item.srparasites.relay_report.lore.ratio	§7Parasite ratio: §e%s§r
+item.srparasites.relay_report.lore.tier	§7- §f%s§7: §e%d§r
+item.srparasites.relay_report.lore.total_other	§7Total others: §a%d§r
+item.srparasites.relay_report.lore.total_parasites	§7Total parasites: §c%d§r
+item.srparasites.relay_report.name	§fRelay Scan Report §7(%s)§r
+item.srparasites.roots_icon.name	Roots
+item.srparasites.scan_report.dimension	Dimension: %s
+item.srparasites.scan_report.header	Relay scan results:
+item.srparasites.scan_report.name	Relay Scan Report
+item.srparasites.scan_report.percent	Parasite share: %s
+item.srparasites.scan_report.ratio	Parasite ratio: %s
+item.srparasites.scan_report.tier_line	- %s: %s
+item.srparasites.scan_report.tiers	Tiers:
+item.srparasites.scan_report.total_mobs	Total mobs: %s
+item.srparasites.scan_report.total_parasites	Parasites: %s
+item.srparasites.scythe_back.name	§6Living Scythe Back
+item.srparasites.scythe_blade.name	§6Living Scythe Blade
+item.srparasites.scythe_core.name	§6Living Scythe Core
+item.srparasites.scythe_handle.name	§6Living Scythe Handle
+item.srparasites.scythe_head.name	§6Living Scythe Head
+item.srparasites.self_destruct_icon.name	Self Destruct
+item.srparasites.semiorganic_ingot.name	Semi-organic Ingot
+item.srparasites.shrimp.name	Shrimp
+item.srparasites.srp_field_guide.name	Compendium
+item.srparasites.the_sign_charm.name	§dThe Sign
+item.srparasites.thornshade_berry.name	§5Thornshade Berry
+item.srparasites.thornshade_decanter.name	§5Thornshade Decanter
+item.srparasites.tissue_spike.name	Module Tissue Spike
+item.srparasites.vector_map.name	Vector Map
+item.srparasites.vector_report.lore.header	Current Emerging Infestation Vectors in the world (x, y, z, health, radius):
+item.srparasites.vector_report.lore.line	-> [%s, %s, %s, %s, %s]
+item.srparasites.vector_report.lore.none	-> (none)
+item.srparasites.vector_report.name	Vector Report
+item.srparasites.venkrol_boots.name	§aVenkrol Anchor Boots
+item.srparasites.vile_shell.name	§eVile Shell
+item.srparasites.weapon_axe.name	§eLiving Axe
+item.srparasites.weapon_axe_sentient.name	§6Sentient Greataxe
+item.srparasites.weapon_bow.name	§eLiving Bow
+item.srparasites.weapon_bow_sentient.name	§6Sentient Greatbow
+item.srparasites.weapon_cleaver.name	§eLiving Cleaver
+item.srparasites.weapon_cleaver_sentient.name	§6Sentient Greatcleaver
+item.srparasites.weapon_lance.name	§eLiving Lance
+item.srparasites.weapon_lance_sentient.name	§6Sentient Greatlance
+item.srparasites.weapon_maul.name	§eLiving Maul
+item.srparasites.weapon_maul_sentient.name	§6Sentient Greatmaul
+item.srparasites.weapon_scythe.name	§eLiving Scythe
+item.srparasites.weapon_scythe_sentient.name	§6Sentient Greatscythe
+item.srparasites.weapon_sword.name	§eLiving Sword
+item.srparasites.weapon_sword_sentient.name	§6Sentient Greatsword

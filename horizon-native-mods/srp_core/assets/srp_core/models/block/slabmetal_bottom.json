@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/half_slab",
+  "textures": {
+    "particle": "srp_core:block/hivesteel",
+    "bottom": "srp_core:block/hivesteel",
+    "top": "srp_core:block/hivesteel",
+    "side": "srp_core:block/hivesteel"
+  }
+}

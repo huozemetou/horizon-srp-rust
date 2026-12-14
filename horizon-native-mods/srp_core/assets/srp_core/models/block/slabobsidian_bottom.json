@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/half_slab",
+  "textures": {
+    "particle": "srp_core:block/bleeding_obsidian",
+    "bottom": "srp_core:block/bleeding_obsidian",
+    "top": "srp_core:block/bleeding_obsidian",
+    "side": "srp_core:block/bleeding_obsidian"
+  }
+}

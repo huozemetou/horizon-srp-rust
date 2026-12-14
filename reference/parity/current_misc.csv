@@ -1,0 +1,247 @@
+category,id,detail
+loot_table,data/srp_core/loot_table/entities/adapted_arachnid,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/adapted_bolster,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/adapted_enderman,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/adapted_human,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/adapted_longarms,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/adapted_manducater,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/adapted_reeker,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/adapted_summoner,"{""type"":""minecraft:entity"",""pools"":3}"
+loot_table,data/srp_core/loot_table/entities/ancient_dreadnaut,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/ancient_overlord,"{""type"":""minecraft:entity"",""pools"":3}"
+loot_table,data/srp_core/loot_table/entities/assimilated_bear,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_beast,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_cow,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_enderman,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_human,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_pig,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_raider,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_sheep,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_skeleton,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_villager,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_witch,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/assimilated_wolf,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/beckon_stage1,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/beckon_stage2,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/beckon_stage3,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/beckon_stage4,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/dispatcher_stage1,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/dispatcher_stage2,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/dispatcher_stage3,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/dispatcher_tentacle,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/feral_predator,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/flying_carrier,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/heavy_carrier,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/moving_flesh,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/primitive_arachnid,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/primitive_bolster,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/primitive_devourer,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/primitive_longarms,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/primitive_manducater,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/primitive_reeker,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/primitive_summoner,"{""type"":""minecraft:entity"",""pools"":1}"
+loot_table,data/srp_core/loot_table/entities/primitive_vermin,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/pure_arachnid,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/pure_human,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/rupter_stand_in,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/volatile_carrier,"{""type"":""minecraft:entity"",""pools"":2}"
+loot_table,data/srp_core/loot_table/entities/worker_parasite,"{""type"":""minecraft:entity"",""pools"":2}"
+recipe,data/srp_core/recipe/assimilated_core,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:assimilated_core""}"
+recipe,data/srp_core/recipe/beckon_shard,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:beckon_shard""}"
+recipe,data/srp_core/recipe/chitin_to_hardened,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:hardened_chitin""}"
+recipe,data/srp_core/recipe/cured_flesh,"{""type"":""minecraft:smelting"",""result"":""srp_core:cured_flesh""}"
+recipe,data/srp_core/recipe/evolution_core,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:evolution_core""}"
+recipe,data/srp_core/recipe/hardened_shell,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:hardened_parasite_shell""}"
+recipe,data/srp_core/recipe/infected_flesh_from_sample,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:infected_flesh""}"
+recipe,data/srp_core/recipe/living_axe,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:living_axe""}"
+recipe,data/srp_core/recipe/living_boots,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:living_boots""}"
+recipe,data/srp_core/recipe/living_chest,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:living_chest""}"
+recipe,data/srp_core/recipe/living_helm,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:living_helm""}"
+recipe,data/srp_core/recipe/living_legs,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:living_legs""}"
+recipe,data/srp_core/recipe/living_sword,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:living_sword""}"
+recipe,data/srp_core/recipe/lure_sac,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:lure_sac""}"
+recipe,data/srp_core/recipe/node_fragment,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:node_fragment""}"
+recipe,data/srp_core/recipe/parasitic_essence,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:parasitic_essence""}"
+recipe,data/srp_core/recipe/scent_marker,"{""type"":""minecraft:crafting_shapeless"",""result"":""srp_core:scent_marker""}"
+recipe,data/srp_core/recipe/sentient_axe,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:sentient_axe""}"
+recipe,data/srp_core/recipe/sentient_greatsword,"{""type"":""minecraft:crafting_shaped"",""result"":""srp_core:sentient_greatsword""}"
+lang,block.srp_core.infested_stone,Infested Stone
+lang,block.srp_core.infested_dirt,Infested Dirt
+lang,block.srp_core.parasitic_log,Parasitic Log
+lang,block.srp_core.parasitic_leaves,Parasitic Leaves
+lang,block.srp_core.parasite_nest,Parasite Nest
+lang,block.srp_core.infected_flesh_block,Infected Flesh Block
+lang,block.srp_core.noxious_slime,Noxious Slime
+lang,block.srp_core.hardened_parasite_shell,Hardened Parasite Shell
+lang,block.srp_core.evolution_node,Evolution Node
+lang,block.srp_core.assimilated_sand,Assimilated Sand
+lang,item.srp_core.parasite_sample,Parasite Sample
+lang,item.srp_core.infected_flesh,Infected Flesh
+lang,item.srp_core.evolution_core,Evolution Core
+lang,item.srp_core.noxious_gland,Noxious Gland
+lang,item.srp_core.assimilated_bone,Assimilated Bone
+lang,item.srp_core.parasite_tooth,Parasite Tooth
+lang,item.srp_core.hardened_shell_fragment,Hardened Shell Fragment
+lang,item.srp_core.beckon_essence,Beckon Essence
+lang,item.srp_core.lure_sac,Lure Sac
+lang,item.srp_core.parasitic_tendril,Parasitic Tendril
+lang,entity.srp_core.assimilated_human,Assimilated Human
+lang,entity.srp_core.assimilated_skeleton,Assimilated Skeleton
+lang,entity.srp_core.assimilated_enderman,Assimilated Enderman
+lang,entity.srp_core.assimilated_raider,Assimilated Raider
+lang,entity.srp_core.assimilated_beast,Assimilated Beast
+lang,entity.srp_core.assimilated_villager,Assimilated Villager
+lang,entity.srp_core.assimilated_witch,Assimilated Witch
+lang,entity.srp_core.assimilated_pig,Assimilated Pig
+lang,entity.srp_core.assimilated_cow,Assimilated Cow
+lang,entity.srp_core.assimilated_wolf,Assimilated Wolf
+lang,entity.srp_core.assimilated_bear,Assimilated Bear
+lang,entity.srp_core.assimilated_sheep,Assimilated Sheep
+lang,entity.srp_core.primitive_vermin,Primitive Vermin
+lang,entity.srp_core.primitive_arachnid,Primitive Arachnid
+lang,entity.srp_core.primitive_longarms,Primitive Longarms
+lang,entity.srp_core.primitive_manducater,Primitive Manducater
+lang,entity.srp_core.primitive_summoner,Primitive Summoner
+lang,entity.srp_core.primitive_reeker,Primitive Reeker
+lang,entity.srp_core.primitive_bolster,Primitive Bolster
+lang,entity.srp_core.primitive_devourer,Primitive Devourer
+lang,entity.srp_core.adapted_arachnid,Adapted Arachnid
+lang,entity.srp_core.adapted_human,Adapted Human
+lang,entity.srp_core.adapted_enderman,Adapted Enderman
+lang,entity.srp_core.adapted_summoner,Adapted Summoner
+lang,entity.srp_core.adapted_manducater,Adapted Manducater
+lang,entity.srp_core.adapted_reeker,Adapted Reeker
+lang,entity.srp_core.adapted_bolster,Adapted Bolster
+lang,entity.srp_core.adapted_longarms,Adapted Longarms
+lang,entity.srp_core.pure_arachnid,Pure Arachnid
+lang,entity.srp_core.pure_human,Pure Human
+lang,entity.srp_core.ancient_dreadnaut,Ancient Dreadnaut
+lang,entity.srp_core.ancient_overlord,Ancient Overlord
+lang,entity.srp_core.volatile_carrier,Volatile Carrier
+lang,entity.srp_core.rupter_stand_in,Rupter
+lang,entity.srp_core.feral_predator,Feral Predator
+lang,entity.srp_core.flying_carrier,Flying Carrier
+lang,entity.srp_core.heavy_carrier,Heavy Carrier
+lang,entity.srp_core.worker_parasite,Worker Parasite
+lang,entity.srp_core.moving_flesh,Moving Flesh
+lang,entity.srp_core.dispatcher_tentacle,Dispatcher Tentacle
+lang,entity.srp_core.beckon_stage1,Beckon Stage I
+lang,entity.srp_core.beckon_stage2,Beckon Stage II
+lang,entity.srp_core.beckon_stage3,Beckon Stage III
+lang,entity.srp_core.beckon_stage4,Beckon Stage IV
+lang,entity.srp_core.dispatcher_stage1,Dispatcher Stage I
+lang,entity.srp_core.dispatcher_stage2,Dispatcher Stage II
+lang,entity.srp_core.dispatcher_stage3,Dispatcher Stage III
+lang,block.srp_core.parasitic_dirt,Parasitic Dirt
+lang,block.srp_core.gore_block,Gore Block
+lang,block.srp_core.parasitic_tendril_block,Parasitic Tendril Block
+lang,block.srp_core.reinforced_parasite_shell,Reinforced Parasite Shell
+lang,block.srp_core.beckon_membrane,Beckon Membrane
+lang,item.srp_core.rupter_viscera,Rupter Viscera
+lang,item.srp_core.longarms_armor_fragment,Longarms Armor Fragment
+lang,item.srp_core.manducater_orb,Manducater Orb
+lang,item.srp_core.summoner_core,Summoner Core
+lang,item.srp_core.dispatcher_membrane,Dispatcher Membrane
+lang,item.srp_core.living_core,Living Core
+lang,block.srp_core.infested_grass,Infested Grass
+lang,block.srp_core.infested_sand,Infested Sand
+lang,block.srp_core.infested_gravel,Infested Gravel
+lang,block.srp_core.infested_netherrack,Infested Netherrack
+lang,block.srp_core.infested_end_stone,Infested End Stone
+lang,block.srp_core.infested_obsidian,Infested Obsidian
+lang,block.srp_core.infested_deepslate,Infested Deepslate
+lang,block.srp_core.parasitic_grass,Parasitic Grass
+lang,block.srp_core.parasitic_stone,Parasitic Stone
+lang,block.srp_core.parasitic_sand,Parasitic Sand
+lang,block.srp_core.parasitic_clay,Parasitic Clay
+lang,block.srp_core.parasitic_ice,Parasitic Ice
+lang,block.srp_core.parasitic_netherrack,Parasitic Netherrack
+lang,block.srp_core.parasite_nest_core,Parasite Nest Core
+lang,block.srp_core.parasite_nest_wall,Parasite Nest Wall
+lang,block.srp_core.hive_resin,Hive Resin
+lang,block.srp_core.hardened_hive_resin,Hardened Hive Resin
+lang,block.srp_core.parasite_trunk,Parasite Trunk
+lang,block.srp_core.parasite_mouth,Parasite Mouth
+lang,block.srp_core.parasitic_bush,Parasitic Bush
+lang,block.srp_core.parasitic_tall_grass,Parasitic Tall Grass
+lang,block.srp_core.gore_pile,Gore Pile
+lang,block.srp_core.bloody_residue,Bloody Residue
+lang,block.srp_core.bone_pile,Bone Pile
+lang,block.srp_core.beckon_nodule,Beckon Nodule
+lang,block.srp_core.dispatcher_nodule,Dispatcher Nodule
+lang,block.srp_core.node_core,Node Core
+lang,block.srp_core.scent_gland_block,Scent Gland Block
+lang,block.srp_core.compressor_block,Compressor Block
+lang,block.srp_core.factory_block,Factory Block
+lang,item.srp_core.parasitic_heart,Parasitic Heart
+lang,item.srp_core.adaptation_core,Adaptation Core
+lang,item.srp_core.parasitic_muscle,Parasitic Muscle
+lang,item.srp_core.parasitic_nerve,Parasitic Nerve
+lang,item.srp_core.parasitic_bone_shard,Parasitic Bone Shard
+lang,item.srp_core.parasitic_chitin,Parasitic Chitin
+lang,item.srp_core.hardened_chitin,Hardened Chitin
+lang,item.srp_core.venom_sac,Venom Sac
+lang,item.srp_core.reeker_gland,Reeker Gland
+lang,item.srp_core.summoner_tentacle,Summoner Tentacle
+lang,item.srp_core.manducater_spine,Manducater Spine
+lang,item.srp_core.bolster_husk,Bolster Husk
+lang,item.srp_core.devourer_tusk,Devourer Tusk
+lang,item.srp_core.longarms_claw,Longarms Claw
+lang,item.srp_core.beckon_membrane_piece,Beckon Membrane Piece
+lang,item.srp_core.dispatcher_tendril,Dispatcher Tendril
+lang,item.srp_core.node_fragment,Node Fragment
+lang,item.srp_core.scent_marker,Scent Marker
+lang,item.srp_core.living_sword,Living Sword
+lang,item.srp_core.living_axe,Living Axe
+lang,item.srp_core.living_bow,Living Bow
+lang,item.srp_core.living_helm,Living Helm
+lang,item.srp_core.living_chest,Living Chest
+lang,item.srp_core.living_legs,Living Legs
+lang,item.srp_core.living_boots,Living Boots
+lang,item.srp_core.sentient_greatsword,Sentient Greatsword
+lang,item.srp_core.sentient_axe,Sentient Axe
+lang,item.srp_core.sentient_bow,Sentient Bow
+lang,item.srp_core.cured_flesh,Cured Flesh
+lang,item.srp_core.parasitic_roe,Parasitic Roe
+lang,item.srp_core.lure_component,Lure Component
+lang,block.srp_core.infested_cobblestone,Infested Cobblestone
+lang,block.srp_core.infested_bricks,Infested Bricks
+lang,block.srp_core.parasitic_cobblestone,Parasitic Cobblestone
+lang,block.srp_core.parasitic_planks,Parasitic Planks
+lang,block.srp_core.infested_log,Infested Log
+lang,block.srp_core.infested_leaves,Infested Leaves
+lang,block.srp_core.parasite_rubble,Parasite Rubble
+lang,block.srp_core.infected_clay,Infected Clay
+lang,block.srp_core.parasitic_vein,Parasitic Vein
+lang,block.srp_core.node_shell,Node Shell
+lang,item.srp_core.parasitic_essence,Parasitic Essence
+lang,item.srp_core.assimilated_core,Assimilated Core
+lang,item.srp_core.beckon_shard,Beckon Shard
+lang,item.srp_core.dispatcher_core,Dispatcher Core
+lang,item.srp_core.rupter_claw,Rupter Claw
+lang,item.srp_core.carapace_fragment,Carapace Fragment
+lang,item.srp_core.parasitic_sinew,Parasitic Sinew
+lang,item.srp_core.infected_hide,Infected Hide
+lang,item.srp_core.evolution_gland,Evolution Gland
+lang,item.srp_core.primordial_fragment,Primordial Fragment
+command,srp status,src/lib.rs:1381
+command,srp phase,src/lib.rs:1382
+command,srp nodes,src/lib.rs:1383
+command,srp setphase <n:integer>,src/lib.rs:1384
+command,srp setkp <n:integer>,src/lib.rs:1385
+command,srp ep <n:integer>,src/lib.rs:1386
+command,srp summon <type:word>,src/lib.rs:1387
+command,srp wave,src/lib.rs:1388
+command,srp scent,src/lib.rs:1389
+command,srp scent <n:integer>,src/lib.rs:1390
+command,srp purge,src/lib.rs:1391
+command,srp help,src/lib.rs:1392
+hook,register,src/lib.rs:918
+hook,finalize_spawn,src/lib.rs:966
+hook,server_tick,src/lib.rs:997
+hook,living_damage_pre,src/lib.rs:1172
+hook,living_death,src/lib.rs:1247
+hook,register_commands,src/lib.rs:1379
+hook,run_mod_command,src/lib.rs:1396
+hook,player_logged_in,src/lib.rs:1548
+hook,break_block,src/lib.rs:1559

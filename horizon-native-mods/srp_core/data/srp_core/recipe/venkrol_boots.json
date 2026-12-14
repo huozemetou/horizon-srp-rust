@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": "minecraft:diamond_boots",
+    "Y": "srp_core:beckon_drop"
+  },
+  "pattern": [
+    " Y ",
+    "YXY",
+    " Y "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:venkrol_boots"
+  },
+  "type": "minecraft:crafting_shaped"
+}

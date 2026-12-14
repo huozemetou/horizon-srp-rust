@@ -1,0 +1,21 @@
+{
+  "properties": {
+    "hardness": 1.5,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": true
+  },
+  "shapes": {
+    "default": [
+      [
+        0.1,
+        0.0,
+        0.1,
+        0.9,
+        0.55,
+        0.9
+      ]
+    ]
+  },
+  "template": "minecraft:stone"
+}

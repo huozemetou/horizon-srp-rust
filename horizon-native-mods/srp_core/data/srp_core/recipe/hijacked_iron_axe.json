@@ -1,0 +1,16 @@
+{
+  "key": {
+    "S": "minecraft:stick",
+    "X": "srp_core:bloody_iron_ingot"
+  },
+  "pattern": [
+    "XX",
+    "XS",
+    " S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:hijacked_iron_axe"
+  },
+  "type": "minecraft:crafting_shaped"
+}

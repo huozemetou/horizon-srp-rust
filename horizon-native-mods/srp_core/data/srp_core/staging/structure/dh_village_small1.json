@@ -1,0 +1,87 @@
+{
+  "blocks_count": 99,
+  "bytes": 697,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:dh_village_small1",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "weathb"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "weathfs"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "y",
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "srparasites:parasiteplank",
+      "Properties": {
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "srparasites:shrouded_glass_pane",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:wheathered_bricks_stairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_fence",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "minecraft:air",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:deadhead_pressure_plate",
+      "Properties": {
+        "powered": "false"
+      }
+    }
+  ],
+  "size": [
+    6,
+    5,
+    4
+  ],
+  "source_path": "assets/srparasites/structures/dh_village_small1.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

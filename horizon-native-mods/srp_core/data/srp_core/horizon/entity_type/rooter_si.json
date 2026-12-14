@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 25.0,
+    "minecraft:movement_speed": 0.0,
+    "minecraft:attack_damage": 2.5
+  },
+  "model": "srp_core:monster/leem",
+  "texture": "srp_core:entity/monster/leem",
+  "sounds": {
+    "ambient": "srp_core:mob.silence",
+    "hurt": "srp_core:mob.silence",
+    "death": "srp_core:mob.silence"
+  }
+}

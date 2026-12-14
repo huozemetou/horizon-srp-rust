@@ -1,0 +1,10 @@
+{
+  "properties": {
+    "hardness": 3.0,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:oak_planks"
+  },
+  "template": "minecraft:oak_door"
+}

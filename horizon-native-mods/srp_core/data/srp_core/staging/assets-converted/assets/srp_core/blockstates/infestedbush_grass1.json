@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "end=false,node=false,variant=grass1": [
+      {
+        "model": "srp_core:block/infestedbush_grass1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 270
+      }
+    ]
+  }
+}

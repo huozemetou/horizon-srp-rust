@@ -1,0 +1,25 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/tunnel"
+  },
+  "variants": {
+    "": [
+      {
+        "model": "srp_core:block/tunnel"
+      },
+      {
+        "model": "srp_core:block/tunnel",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/tunnel",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/tunnel",
+        "y": 270
+      }
+    ]
+  }
+}

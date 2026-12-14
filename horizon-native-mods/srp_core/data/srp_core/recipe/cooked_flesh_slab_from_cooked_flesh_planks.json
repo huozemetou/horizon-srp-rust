@@ -1,0 +1,13 @@
+{
+  "key": {
+    "X": "srp_core:cooked_flesh_planks"
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "count": 6,
+    "id": "srp_core:cooked_flesh_slab"
+  },
+  "type": "minecraft:crafting_shaped"
+}

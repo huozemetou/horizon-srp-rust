@@ -1,0 +1,11 @@
+{
+  "properties": {
+    "explosion_resistance": 5.0,
+    "hardness": 2.0,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": false,
+    "sounds": "minecraft:iron_block"
+  },
+  "template": "minecraft:orange_stained_glass"
+}

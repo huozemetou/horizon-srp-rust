@@ -1,0 +1,4 @@
+[patch."crates-io"]
+"wgpu-hal" = { path = "patches/wgpu-hal" }
+"naga" = { path = "patches/naga" }
+"libmimalloc-sys" = { path = "patches/libmimalloc-sys" }

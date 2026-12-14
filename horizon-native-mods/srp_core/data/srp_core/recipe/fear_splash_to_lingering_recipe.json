@@ -1,0 +1,39 @@
+{
+  "facts": [
+    "Recipe.java:60,65-85 splash_potion(fear) + Items.field_185157_bK -> lingering_potion(Items.field_185156_bI) with fear"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:recipe_9",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "minecraft:splash_potion",
+      "potion_type": "srparasites:fear",
+      "reference": "Items.field_185155_bH (Recipe.java:74)",
+      "role": "input"
+    },
+    {
+      "count": 1,
+      "id": "minecraft:dragon_breath",
+      "reference": "Items.field_185157_bK = DRAGON_BREATH (Recipe.java:78)",
+      "role": "reagent"
+    }
+  ],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "forge_IBrewingRecipe/FearSplashToLingeringRecipe",
+  "registered_count": 1,
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:lingering_potion",
+      "potion_type": "srparasites:fear",
+      "reference": "Items.field_185156_bI (Recipe.java:83)",
+      "role": "output"
+    }
+  ],
+  "source": "/potion/Recipe.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+}

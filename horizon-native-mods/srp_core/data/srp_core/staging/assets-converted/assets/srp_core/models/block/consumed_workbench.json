@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "srp_core:block/consumed_crafting_table_side",
+    "down": "srp_core:block/consumed_planks",
+    "up": "srp_core:block/consumed_crafting_table_top",
+    "north": "srp_core:block/consumed_crafting_table_front",
+    "south": "srp_core:block/consumed_crafting_table_front",
+    "west": "srp_core:block/consumed_crafting_table_side",
+    "east": "srp_core:block/consumed_crafting_table_side"
+  }
+}

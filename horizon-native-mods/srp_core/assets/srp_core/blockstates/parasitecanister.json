@@ -1,0 +1,76 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/parasitecanister_cyst"
+  },
+  "variants": {
+    "variant=bag": [
+      {
+        "model": "srp_core:block/parasitecanister_bag"
+      },
+      {
+        "model": "srp_core:block/parasitecanister_bag",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitecanister_bag",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitecanister_bag",
+        "y": 270
+      }
+    ],
+    "variant=cyst": [
+      {
+        "model": "srp_core:block/parasitecanister_cyst"
+      },
+      {
+        "model": "srp_core:block/parasitecanister_cyst",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitecanister_cyst",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitecanister_cyst",
+        "y": 270
+      }
+    ],
+    "variant=lump": [
+      {
+        "model": "srp_core:block/parasitecanister_lump"
+      },
+      {
+        "model": "srp_core:block/parasitecanister_lump",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitecanister_lump",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitecanister_lump",
+        "y": 270
+      }
+    ],
+    "variant=sac": [
+      {
+        "model": "srp_core:block/parasitecanister_sac"
+      },
+      {
+        "model": "srp_core:block/parasitecanister_sac",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitecanister_sac",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitecanister_sac",
+        "y": 270
+      }
+    ]
+  }
+}

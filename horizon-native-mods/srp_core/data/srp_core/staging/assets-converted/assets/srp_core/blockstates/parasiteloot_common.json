@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=common": [
+      {
+        "model": "srp_core:block/parasiteloot_common"
+      },
+      {
+        "model": "srp_core:block/parasiteloot_common",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiteloot_common",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiteloot_common",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,2724 @@
+[
+  {
+    "id": "abo_bodies",
+    "entity_class": "EntityAboBodies",
+    "render_class": "RenderAboFaces",
+    "model_class": "ModelAboBodies",
+    "texture": "textures/entity/monster/abobodies.png",
+    "textures": [
+      "textures/entity/monster/abobodies.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/abomination/RenderAboFaces.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/abomination/ModelAboBodies.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "abo_head",
+    "entity_class": "EntityAboHead",
+    "render_class": "RenderAboHead",
+    "model_class": "ModelAboHead",
+    "texture": "textures/entity/monster/abohead.png",
+    "textures": [
+      "textures/entity/monster/abohead.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": null,
+    "render_file": null,
+    "model_args": null,
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/abomination/ModelAboHead.java",
+    "status": "ok",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0
+  },
+  {
+    "id": "ada_arachnida",
+    "entity_class": "EntityRanracAdapted",
+    "render_class": "RenderRanracAdapted",
+    "model_class": "ModelRanracAdapted",
+    "texture": "textures/entity/monster/ranraca.png",
+    "textures": [
+      "textures/entity/monster/ranraca.png",
+      "textures/entity/monster/ranracav.png",
+      "textures/entity/monster/ranracab.png",
+      "textures/entity/monster/ranracah.png",
+      "textures/entity/monster/snowvariants/test.png",
+      "textures/entity/guardian_beam.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderRanracAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelRanracAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_bolster",
+    "entity_class": "EntityBanoAdapted",
+    "render_class": "RenderBanoAdapted",
+    "model_class": "ModelBanoAdapted",
+    "texture": "textures/entity/monster/banoa.png",
+    "textures": [
+      "textures/entity/monster/banoa.png",
+      "textures/entity/monster/banoav.png",
+      "textures/entity/monster/banoab.png",
+      "textures/entity/monster/banoah.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderBanoAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelBanoAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_burrower",
+    "entity_class": "EntityZaaAdapted",
+    "render_class": "RenderZaaAdapted",
+    "model_class": "ModelZaaAdapted",
+    "texture": "textures/entity/monster/zaaa.png",
+    "textures": [
+      "textures/entity/monster/zaaa.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderZaaAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelZaaAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_devourer",
+    "entity_class": "EntityLumAdapted",
+    "render_class": "RenderLumAdapted",
+    "model_class": "ModelLumAdapted",
+    "texture": "textures/entity/monster/luma.png",
+    "textures": [
+      "textures/entity/monster/luma.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderLumAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelLumAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_longarms",
+    "entity_class": "EntityShycoAdapted",
+    "render_class": "RenderShycoAdapted",
+    "model_class": "ModelShycoAdapted",
+    "texture": "textures/entity/monster/shycoa.png",
+    "textures": [
+      "textures/entity/monster/shycoa.png",
+      "textures/entity/monster/shycoatyrant.png",
+      "textures/entity/monster/shycoalovecraft.png",
+      "textures/entity/monster/shycoaabyss.png",
+      "textures/entity/monster/shycoav.png",
+      "textures/entity/monster/shycoab.png",
+      "textures/entity/monster/shycoah.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderShycoAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelShycoAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_manducater",
+    "entity_class": "EntityHullAdapted",
+    "render_class": "RenderHullAdapted",
+    "model_class": "ModelHullAdapted",
+    "texture": "textures/entity/monster/hulla_old.png",
+    "textures": [
+      "textures/entity/monster/hulla_old.png",
+      "textures/entity/monster/hullah_old.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderHullAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelHullAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_reeker",
+    "entity_class": "EntityNoglaAdapted",
+    "render_class": "RenderNoglaAdapted",
+    "model_class": "ModelNoglaAdapted",
+    "texture": "textures/entity/monster/noglaa.png",
+    "textures": [
+      "textures/entity/monster/noglaa.png",
+      "textures/entity/monster/noglaav.png",
+      "textures/entity/monster/noglaab.png",
+      "textures/entity/monster/noglaah.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderNoglaAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelNoglaAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_summoner",
+    "entity_class": "EntityCanraAdapted",
+    "render_class": "RenderCanraAdapted",
+    "model_class": "ModelCanraAdapted",
+    "texture": "textures/entity/monster/canraa.png",
+    "textures": [
+      "textures/entity/monster/canraa.png",
+      "textures/entity/monster/canraav.png",
+      "textures/entity/monster/canraab.png",
+      "textures/entity/monster/canraah.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderCanraAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelCanraAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_tozoon",
+    "entity_class": "EntityWymoAdapted",
+    "render_class": "RenderWymoAdapted",
+    "model_class": "ModelWymoAdapted",
+    "texture": "textures/entity/monster/wymoa.png",
+    "textures": [
+      "textures/entity/monster/wymoa.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderWymoAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelWymoAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_vermin",
+    "entity_class": "EntityIkiAdapted",
+    "render_class": "RenderIkiAdapted",
+    "model_class": "ModelIkiAdapted",
+    "texture": "textures/entity/monster/ikia.png",
+    "textures": [
+      "textures/entity/monster/ikia.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderIkiAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelIkiAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_viscera",
+    "entity_class": "EntityGimAdapted",
+    "render_class": "RenderGimAdapted",
+    "model_class": "ModelGimAdapted",
+    "texture": "textures/entity/monster/gima.png",
+    "textures": [
+      "textures/entity/monster/gima.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderGimAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelGimAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "ada_yelloweye",
+    "entity_class": "EntityEmanaAdapted",
+    "render_class": "RenderEmanaAdapted",
+    "model_class": "ModelEmanaAdapted",
+    "texture": "textures/entity/monster/emanaa.png",
+    "textures": [
+      "textures/entity/monster/emanaa.png",
+      "textures/entity/monster/emanaah.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/adapted/RenderEmanaAdapted.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/adapted/ModelEmanaAdapted.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "airscrew",
+    "entity_class": "EntityLeer",
+    "render_class": "RenderLeer",
+    "model_class": "ModelLeer",
+    "texture": "textures/entity/monster/leer.png",
+    "textures": [
+      "textures/entity/monster/leer.png",
+      "textures/entity/monster/test.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderLeer.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelLeer.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "anc_dreadnaut",
+    "entity_class": "EntityOronco",
+    "render_class": "RenderOronco",
+    "model_class": "ModelOronco",
+    "texture": "textures/entity/monster/oronco.png",
+    "textures": [
+      "textures/entity/monster/oronco.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/ancient/RenderOronco.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/ancient/ModelOronco.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "anc_dreadnaut_ten",
+    "entity_class": "EntityOroncoTen",
+    "render_class": "RenderOroncoTen",
+    "model_class": "ModelOroncoTen",
+    "texture": "textures/entity/monster/oroncoten0.png",
+    "textures": [
+      "textures/entity/monster/oroncoten0.png",
+      "textures/entity/monster/oroncoten1.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/ancient/RenderOroncoTen.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/ancient/ModelOroncoTen.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "anc_overlord",
+    "entity_class": "EntityTerla",
+    "render_class": "RenderTerla",
+    "model_class": "ModelTerla",
+    "texture": "textures/entity/monster/terla.png",
+    "textures": [
+      "textures/entity/monster/terla.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/ancient/RenderTerla.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/ancient/ModelTerla.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "anc_pod",
+    "entity_class": "EntityDropPod",
+    "render_class": "RenderAncientPod",
+    "model_class": "ModelDropPod",
+    "texture": "textures/entity/monster/ancientpod.png",
+    "textures": [
+      "textures/entity/monster/ancientpod.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/ancient/RenderAncientPod.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/projectile/ModelDropPod.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "architect",
+    "entity_class": "EntityTenn",
+    "render_class": "RenderTenn",
+    "model_class": "ModelTenn",
+    "texture": "textures/entity/monster/test.png",
+    "textures": [
+      "textures/entity/monster/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/preeminent/RenderTenn.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/preeminent/ModelTenn.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "beckon_si",
+    "entity_class": "EntityVenkrol",
+    "render_class": "RenderVenkrol",
+    "model_class": "ModelVenkrol",
+    "texture": "textures/entity/monster/venkrol.png",
+    "textures": [
+      "textures/entity/monster/venkrol.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderVenkrol.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelVenkrol.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "beckon_sii",
+    "entity_class": "EntityVenkrolSII",
+    "render_class": "RenderVenkrolSII",
+    "model_class": "ModelVenkrolSII",
+    "texture": "textures/entity/monster/venkrolsii.png",
+    "textures": [
+      "textures/entity/monster/venkrolsii.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderVenkrolSII.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelVenkrolSII.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "beckon_siii",
+    "entity_class": "EntityVenkrolSIII",
+    "render_class": "RenderVenkrolSIII",
+    "model_class": "ModelVenkrolSIII",
+    "texture": "textures/entity/monster/venkrolsiii.png",
+    "textures": [
+      "textures/entity/monster/venkrolsiii.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderVenkrolSIII.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelVenkrolSIII.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "beckon_siv",
+    "entity_class": "EntityVenkrolSIV",
+    "render_class": "RenderVenkrolSIV",
+    "model_class": "ModelVenkrolSIV",
+    "texture": "textures/entity/monster/venkrolsiv.png",
+    "textures": [
+      "textures/entity/monster/venkrolsiv.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderVenkrolSIV.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelVenkrolSIV.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "beckon_sv",
+    "entity_class": "EntityVenkrolSV",
+    "render_class": "RenderVenkrolSV",
+    "model_class": "ModelVenkrolSVMid",
+    "texture": "textures/entity/monster/venkrolsvmid.png",
+    "textures": [
+      "textures/entity/monster/venkrolsvmid.png",
+      "textures/entity/monster/snowvariants/svenkrolsvmid.png"
+    ],
+    "render_extends": null,
+    "render_file": null,
+    "model_args": null,
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelVenkrolSVMid.java",
+    "status": "ok",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0
+  },
+  {
+    "id": "biomass",
+    "entity_class": "EntityBiomass",
+    "render_class": "RenderBiomass",
+    "model_class": "ModelBiomassVenkrol",
+    "texture": "textures/entity/monster/biomassvenkrol.png",
+    "textures": [
+      "textures/entity/monster/biomassvenkrol.png",
+      "textures/entity/monster/biomasspod.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderBiomass.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelBiomassVenkrol.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "bogle",
+    "entity_class": "EntityLencia",
+    "render_class": "RenderLencia",
+    "model_class": "ModelLencia",
+    "texture": "textures/entity/monster/lencia.png",
+    "textures": [
+      "textures/entity/monster/lencia.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/preeminent/RenderLencia.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/preeminent/ModelLencia.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "bomb",
+    "entity_class": "EntityBomb",
+    "render_class": "RenderBomb",
+    "model_class": "ModelBombOmboo",
+    "texture": "textures/entity/monster/bombo.png",
+    "textures": [
+      "textures/entity/monster/bombo.png",
+      "textures/entity/monster/bombh.png",
+      "textures/entity/monster/bombj.png"
+    ],
+    "render_extends": "Render",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderBomb.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelBombOmboo.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "bomber_heavy",
+    "entity_class": "EntityJinjo",
+    "render_class": "RenderJinjo",
+    "model_class": "ModelJinjo",
+    "texture": "textures/entity/monster/jinjo.png",
+    "textures": [
+      "textures/entity/monster/jinjo.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/preeminent/RenderJinjo.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/preeminent/ModelJinjo.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "bomber_light",
+    "entity_class": "EntityOmboo",
+    "render_class": "RenderOmboo",
+    "model_class": "ModelOmboo",
+    "texture": "textures/entity/monster/omboo.png",
+    "textures": [
+      "textures/entity/monster/omboo.png",
+      "textures/entity/monster/ombooh.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/RenderOmboo.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/ModelOmboo.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "buglin",
+    "entity_class": "EntityLodo",
+    "render_class": "RenderLodo",
+    "model_class": "ModelLodo",
+    "texture": "textures/entity/monster/lodo.png",
+    "textures": [
+      "textures/entity/monster/lodo.png",
+      "textures/entity/monster/slodo.png"
+    ],
+    "render_extends": "RenderLiving",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderLodo.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelLodo.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "carrier_colony",
+    "entity_class": "EntityVesta",
+    "render_class": "RenderVesta",
+    "model_class": "ModelVesta",
+    "texture": "textures/entity/monster/vesta.png",
+    "textures": [
+      "textures/entity/monster/vesta.png",
+      "textures/entity/monster/vestare.png",
+      "textures/entity/layer/vestasnow.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/preeminent/RenderVesta.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/preeminent/ModelVesta.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "carrier_flying",
+    "entity_class": "EntityButhol",
+    "render_class": "RenderButhol",
+    "model_class": "ModelButhol",
+    "texture": "textures/entity/monster/buthol.png",
+    "textures": [
+      "textures/entity/monster/buthol.png",
+      "textures/entity/monster/butholone.png",
+      "textures/entity/monster/sbuthol.png"
+    ],
+    "render_extends": "RenderLiving",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderButhol.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelButhol.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "carrier_heavy",
+    "entity_class": "EntityRathol",
+    "render_class": "RenderRathol",
+    "model_class": "ModelRathol",
+    "texture": "textures/entity/monster/rathol.png",
+    "textures": [
+      "textures/entity/monster/rathol.png",
+      "textures/entity/monster/ratholone.png",
+      "textures/entity/monster/srathol.png"
+    ],
+    "render_extends": "RenderLiving",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderRathol.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelRathol.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "carrier_light",
+    "entity_class": "EntityGothol",
+    "render_class": "RenderGothol",
+    "model_class": "ModelGothol",
+    "texture": "textures/entity/monster/gothol.png",
+    "textures": [
+      "textures/entity/monster/gothol.png",
+      "textures/entity/monster/test.png",
+      "textures/entity/monster/sgothol.png"
+    ],
+    "render_extends": "RenderLiving",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderGothol.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelGothol.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "carrier_worm",
+    "entity_class": "EntityQuac",
+    "render_class": "RenderQuac",
+    "model_class": "ModelQuac",
+    "texture": "textures/entity/monster/quac.png",
+    "textures": [
+      "textures/entity/monster/quac.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": null,
+    "render_file": null,
+    "model_args": null,
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelQuac.java",
+    "status": "ok",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0
+  },
+  {
+    "id": "cloudtoxic",
+    "entity_class": "EntityToxicCloud",
+    "render_class": "RenderTCloud",
+    "model_class": null,
+    "texture": "textures/entity/illager/fangs.png",
+    "textures": [
+      "textures/entity/illager/fangs.png"
+    ],
+    "render_extends": "Render",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/RenderTCloud.java",
+    "model_args": null,
+    "model_file": null,
+    "status": "no_model_effect",
+    "note": "effect entity; RenderTCloud uses vanilla fangs texture, no ModelBase"
+  },
+  {
+    "id": "crux",
+    "entity_class": "EntityCruxA",
+    "render_class": "RenderCruxA",
+    "model_class": "ModelCruxA",
+    "texture": "textures/entity/monster/cruxa.png",
+    "textures": [
+      "textures/entity/monster/cruxa.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderCruxA.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelCruxA.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "crux_incomplete",
+    "entity_class": "EntityCruxB",
+    "render_class": "RenderCruxB",
+    "model_class": "ModelCruxB",
+    "texture": "textures/entity/monster/cruxb.png",
+    "textures": [
+      "textures/entity/monster/cruxb.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderCruxB.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelCruxB.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "dispatcher_si",
+    "entity_class": "EntityDod",
+    "render_class": "RenderDod",
+    "model_class": "ModelDod",
+    "texture": "textures/entity/monster/dod.png",
+    "textures": [
+      "textures/entity/monster/dod.png",
+      "textures/entity/monster/snowvariants/dispatcher1snowy.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderDod.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelDod.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "dispatcher_sii",
+    "entity_class": "EntityDodSII",
+    "render_class": "RenderDodSII",
+    "model_class": "ModelDodSII",
+    "texture": "textures/entity/monster/dodsii.png",
+    "textures": [
+      "textures/entity/monster/dodsii.png",
+      "textures/entity/monster/snowvariants/dispatcher2snowy.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderDodSII.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelDodSII.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "dispatcher_siii",
+    "entity_class": "EntityDodSIII",
+    "render_class": "RenderDodSIII",
+    "model_class": "ModelDodSIII",
+    "texture": "textures/entity/monster/dodsiii.png",
+    "textures": [
+      "textures/entity/monster/dodsiii.png",
+      "textures/entity/monster/snowvariants/dispatcher3snowy.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderDodSIII.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelDodSIII.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "dispatcher_siv",
+    "entity_class": "EntityDodSIV",
+    "render_class": "RenderDodSIV",
+    "model_class": "ModelDodSIV",
+    "texture": "textures/entity/monster/dodsiv.png",
+    "textures": [
+      "textures/entity/monster/dodsiv.png",
+      "textures/entity/monster/snowvariants/dispatcher4snowy.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderDodSIV.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelDodSIV.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "dispatcherten",
+    "entity_class": "EntityDodT",
+    "render_class": "RenderDodT",
+    "model_class": "ModelDodT",
+    "texture": "textures/entity/monster/dodt.png",
+    "textures": [
+      "textures/entity/monster/dodt.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/RenderDodT.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/ModelDodT.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "done",
+    "entity_class": null,
+    "status": "no_ref_entity",
+    "note": "port-only stub; EntityDone is registered as dredge in ref"
+  },
+  {
+    "id": "draconite",
+    "entity_class": "EntityHeblu",
+    "render_class": "RenderHeblu",
+    "model_class": "ModelHeblu",
+    "texture": "textures/entity/monster/heblu.png",
+    "textures": [
+      "textures/entity/monster/heblu.png",
+      "textures/entity/monster/heblumc.png"
+    ],
+    "render_extends": "RenderCosmical",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/derived/RenderHeblu.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/derived/ModelHeblu.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "dredge",
+    "entity_class": "EntityDone",
+    "render_class": "RenderDone",
+    "model_class": "ModelDone",
+    "texture": "textures/entity/monster/done.png",
+    "textures": [
+      "textures/entity/monster/done.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderDone.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelDone.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_bear",
+    "entity_class": "EntityFerBear",
+    "render_class": "RenderFerBear",
+    "model_class": "ModelFerBear",
+    "texture": "textures/entity/monster/ferbear.png",
+    "textures": [
+      "textures/entity/monster/ferbear.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerBear.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerBear.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_cow",
+    "entity_class": "EntityFerCow",
+    "render_class": "RenderFerCow",
+    "model_class": "ModelFerCow",
+    "texture": "textures/entity/monster/fercow.png",
+    "textures": [
+      "textures/entity/monster/fercow.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerCow.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerCow.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_enderman",
+    "entity_class": "EntityFerEnderman",
+    "render_class": "RenderFerEnderman",
+    "model_class": "ModelFerEnderman",
+    "texture": "textures/entity/monster/ferenderman.png",
+    "textures": [
+      "textures/entity/monster/ferenderman.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerEnderman.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerEnderman.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_horse",
+    "entity_class": "EntityFerHorse",
+    "render_class": "RenderFerHorse",
+    "model_class": "ModelFerHorse",
+    "texture": "textures/entity/monster/ferhorse.png",
+    "textures": [
+      "textures/entity/monster/ferhorse.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerHorse.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerHorse.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_human",
+    "entity_class": "EntityFerHuman",
+    "render_class": "RenderFerHuman",
+    "model_class": "ModelFerHuman",
+    "texture": "textures/entity/monster/ferhuman.png",
+    "textures": [
+      "textures/entity/monster/ferhuman.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerHuman.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerHuman.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_pig",
+    "entity_class": "EntityFerPig",
+    "render_class": "RenderFerPig",
+    "model_class": "ModelFerPig",
+    "texture": "textures/entity/monster/ferpig.png",
+    "textures": [
+      "textures/entity/monster/ferpig.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerPig.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerPig.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_sheep",
+    "entity_class": "EntityFerSheep",
+    "render_class": "RenderFerSheep",
+    "model_class": "ModelFerSheep",
+    "texture": "textures/entity/monster/fersheep.png",
+    "textures": [
+      "textures/entity/monster/fersheep.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerSheep.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerSheep.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_villager",
+    "entity_class": "EntityFerVillager",
+    "render_class": "RenderFerVillager",
+    "model_class": "ModelFerVillager",
+    "texture": "textures/entity/monster/fervillager.png",
+    "textures": [
+      "textures/entity/monster/fervillager.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerVillager.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerVillager.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "fer_wolf",
+    "entity_class": "EntityFerWolf",
+    "render_class": "RenderFerWolf",
+    "model_class": "ModelFerWolf",
+    "texture": "textures/entity/monster/ferwolf.png",
+    "textures": [
+      "textures/entity/monster/ferwolf.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/feral/RenderFerWolf.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/feral/ModelFerWolf.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "gnat",
+    "entity_class": "EntityAta",
+    "render_class": "RenderAta",
+    "model_class": "ModelAta",
+    "texture": "textures/entity/monster/gnat.png",
+    "textures": [
+      "textures/entity/monster/gnat.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderAta.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelAta.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "gore",
+    "entity_class": "EntityGore",
+    "render_class": "RenderGore",
+    "model_class": "ModelGore",
+    "texture": "textures/entity/monster/gore.png",
+    "textures": [
+      "textures/entity/monster/gore.png"
+    ],
+    "render_extends": "Render",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderGore.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelGore.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "grunt",
+    "entity_class": "EntityFlog",
+    "render_class": "RenderFlog",
+    "model_class": "ModelFlog",
+    "texture": "textures/entity/monster/flog.png",
+    "textures": [
+      "textures/entity/monster/flog.png",
+      "textures/entity/monster/flogv.png",
+      "textures/entity/monster/flogb.png",
+      "textures/entity/monster/flogh.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/RenderFlog.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/ModelFlog.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "haunter",
+    "entity_class": "EntityPheon",
+    "render_class": "RenderPheon",
+    "model_class": "ModelPheon",
+    "texture": "textures/entity/monster/pheon.png",
+    "textures": [
+      "textures/entity/monster/pheon.png",
+      "textures/entity/monster/pheonsp1.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/preeminent/RenderPheon.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/preeminent/ModelPheon.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "heed",
+    "entity_class": "EntityHeed",
+    "render_class": "RenderHeed",
+    "model_class": "ModelHeed",
+    "texture": "textures/entity/monster/heed.png",
+    "textures": [
+      "textures/entity/monster/heed.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderHeed.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelHeed.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "hi_blaze",
+    "entity_class": "EntityHiBlaze",
+    "render_class": "RenderHiBlaze",
+    "model_class": "ModelHiBlaze",
+    "texture": "textures/entity/monster/hiblaze.png",
+    "textures": [
+      "textures/entity/monster/hiblaze.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/hijacked/RenderHiBlaze.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/hijacked/ModelHiBlaze.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "hi_golem",
+    "entity_class": "EntityHiGolem",
+    "render_class": "RenderHiGolem",
+    "model_class": "ModelHiGolem",
+    "texture": "textures/entity/monster/higolem.png",
+    "textures": [
+      "textures/entity/monster/higolem.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/hijacked/RenderHiGolem.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/hijacked/ModelHiGolem.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "hi_skeleton",
+    "entity_class": "EntityHiSkeleton",
+    "render_class": "RenderHiSkeleton",
+    "model_class": "ModelHiSkeleton",
+    "texture": "textures/entity/monster/hiskeleton.png",
+    "textures": [
+      "textures/entity/monster/hiskeleton.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/hijacked/RenderHiSkeleton.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/hijacked/ModelHiSkeleton.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "host",
+    "entity_class": "EntityHost",
+    "render_class": "RenderHost",
+    "model_class": "ModelHost",
+    "texture": "textures/entity/monster/host.png",
+    "textures": [
+      "textures/entity/monster/host.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderHost.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelHost.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "hostii",
+    "entity_class": "EntityHostII",
+    "render_class": "RenderHostII",
+    "model_class": "ModelHostII",
+    "texture": "textures/entity/monster/hostii.png",
+    "textures": [
+      "textures/entity/monster/hostii.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderHostII.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelHostII.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "incompleteform_medium",
+    "entity_class": "EntityInhooM",
+    "render_class": "RenderInhooM",
+    "model_class": "ModelInhooM",
+    "texture": "textures/entity/monster/inhoom.png",
+    "textures": [
+      "textures/entity/monster/inhoom.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderInhooM.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelInhooM.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "incompleteform_small",
+    "entity_class": "EntityInhooS",
+    "render_class": "RenderInhooS",
+    "model_class": "ModelInhooS",
+    "texture": "textures/entity/monster/inhoos.png",
+    "textures": [
+      "textures/entity/monster/inhoos.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderInhooS.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelInhooS.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "kirin",
+    "entity_class": "EntityKirin",
+    "render_class": "RenderKirin",
+    "model_class": "ModelKirin",
+    "texture": "textures/entity/monster/kirin.png",
+    "textures": [
+      "textures/entity/monster/kirin.png",
+      "textures/entity/monster/testb.png"
+    ],
+    "render_extends": "RenderCosmical",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/derived/RenderKirin.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/derived/ModelKirin.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "kyphosis",
+    "entity_class": "EntityTonro",
+    "render_class": "RenderTonro",
+    "model_class": "ModelTonro",
+    "texture": "textures/entity/monster/tonro.png",
+    "textures": [
+      "textures/entity/monster/tonro.png",
+      "textures/entity/monster/snowvariants/kyphosisfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/RenderTonro.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/ModelTonro.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "lice",
+    "entity_class": "EntityViin",
+    "render_class": "RenderViin",
+    "model_class": "ModelViin",
+    "texture": "textures/entity/monster/lice.png",
+    "textures": [
+      "textures/entity/monster/lice.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderViin.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelViin.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "mangler",
+    "entity_class": "EntityNuuh",
+    "render_class": "RenderNuuh",
+    "model_class": "ModelNuuh",
+    "texture": "textures/entity/monster/nuuh.png",
+    "textures": [
+      "textures/entity/monster/nuuh.png",
+      "textures/entity/monster/nuuhv.png",
+      "textures/entity/monster/nuuhb.png",
+      "textures/entity/monster/snuuh.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderNuuh.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelNuuh.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "mar_bear",
+    "entity_class": "EntitySpeBear",
+    "render_class": "RenderSpeBear",
+    "model_class": "ModelSpeBear",
+    "texture": "textures/entity/monster/spebear.png",
+    "textures": [
+      "textures/entity/monster/spebear.png",
+      "textures/entity/monster/test.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/special/RenderSpeBear.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/special/ModelSpeBear.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "mar_cow",
+    "entity_class": "EntitySpeCow",
+    "render_class": "RenderSpeCow",
+    "model_class": "ModelSpeCow",
+    "texture": "textures/entity/monster/specow.png",
+    "textures": [
+      "textures/entity/monster/specow.png",
+      "textures/entity/monster/specow1.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/special/RenderSpeCow.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/special/ModelSpeCow.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "mar_enderman",
+    "entity_class": "EntitySpeEnderman",
+    "render_class": "RenderSpeEnderman",
+    "model_class": "ModelSpeEnderman",
+    "texture": "textures/entity/monster/speenderman.png",
+    "textures": [
+      "textures/entity/monster/speenderman.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/special/RenderSpeEnderman.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/special/ModelSpeEnderman.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "mar_human",
+    "entity_class": "EntitySpeHuman",
+    "render_class": "RenderSpeHuman",
+    "model_class": "ModelSpeHuman",
+    "texture": "textures/entity/monster/spehuman.png",
+    "textures": [
+      "textures/entity/monster/spehuman.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/special/RenderSpeHuman.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/special/ModelSpeHuman.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "mar_sheep",
+    "entity_class": "EntitySpeSheep",
+    "render_class": "RenderSpeSheep",
+    "model_class": "ModelSpeSheep",
+    "texture": "textures/entity/monster/spesheep.png",
+    "textures": [
+      "textures/entity/monster/spesheep.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/special/RenderSpeSheep.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/special/ModelSpeSheep.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "mar_villager",
+    "entity_class": "EntitySpeVillager",
+    "render_class": "RenderSpeVillager",
+    "model_class": "ModelSpeVillager",
+    "texture": "textures/entity/monster/spevillager.png",
+    "textures": [
+      "textures/entity/monster/spevillager.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/special/RenderSpeVillager.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/special/ModelSpeVillager.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "marauder",
+    "entity_class": "EntityEsor",
+    "render_class": "RenderEsor",
+    "model_class": "ModelEsor",
+    "texture": "textures/entity/monster/esor.png",
+    "textures": [
+      "textures/entity/monster/esor.png",
+      "textures/entity/monster/esorh.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/RenderEsor.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/ModelEsor.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "meteor",
+    "entity_class": "EntityMeteor",
+    "render_class": "RenderMeteor",
+    "model_class": "ModelMeteor",
+    "texture": "textures/entity/projectile/meteor.png",
+    "textures": [
+      "textures/entity/projectile/meteor.png"
+    ],
+    "render_extends": "Render",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderMeteor.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelMeteor.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "monarch",
+    "entity_class": "EntityOrch",
+    "render_class": "RenderOrch",
+    "model_class": "ModelOrch",
+    "texture": "textures/entity/monster/orch.png",
+    "textures": [
+      "textures/entity/monster/orch.png",
+      "textures/entity/monster/orchsp1.png",
+      "textures/entity/monster/orchh.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/RenderOrch.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/ModelOrch.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "movingflesh",
+    "entity_class": "EntityLesh",
+    "render_class": "RenderLesh",
+    "model_class": "ModelLesh",
+    "texture": "textures/entity/monster/lesh.png",
+    "textures": [
+      "textures/entity/monster/lesh.png"
+    ],
+    "render_extends": "RenderLiving",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderLesh.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelLesh.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "orbboom",
+    "entity_class": "EntityOrbBoom",
+    "render_class": "RenderOrbBoom",
+    "model_class": "ModelOrbScary",
+    "texture": "textures/entity/monster/orbboom.png",
+    "textures": [
+      "textures/entity/monster/orbboom.png",
+      "textures/entity/monster/orbboom_armor.png"
+    ],
+    "render_extends": "Render",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbBoom.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbScary.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "orbscary",
+    "entity_class": "EntityOrbScary",
+    "render_class": "RenderOrbScary",
+    "model_class": "ModelOrbScary",
+    "texture": "textures/entity/monster/orbscary.png",
+    "textures": [
+      "textures/entity/monster/orbscary.png",
+      "textures/entity/monster/orbscary_armor.png"
+    ],
+    "render_extends": "Render",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbScary.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbScary.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "orbvoid",
+    "entity_class": "EntityOrbVoid",
+    "render_class": "RenderOrbVoid",
+    "model_class": "ModelOrbScary",
+    "texture": "textures/entity/monster/orbvoid.png",
+    "textures": [
+      "textures/entity/monster/orbvoid.png",
+      "textures/entity/monster/orbvoid_armor.png"
+    ],
+    "render_extends": "Render",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbVoid.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbScary.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "overseer",
+    "entity_class": "EntityAlafha",
+    "render_class": "RenderAlafha",
+    "model_class": "ModelAlafha",
+    "texture": "textures/entity/monster/alafha.png",
+    "textures": [
+      "textures/entity/monster/alafha.png",
+      "textures/entity/monster/alafhah.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/RenderAlafha.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/ModelAlafha.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_arachnida",
+    "entity_class": "EntityRanrac",
+    "render_class": "RenderRanrac",
+    "model_class": "ModelRanrac",
+    "texture": "textures/entity/monster/ranrac.png",
+    "textures": [
+      "textures/entity/monster/ranrac.png",
+      "textures/entity/monster/ranracv.png",
+      "textures/entity/monster/ranracb.png",
+      "textures/entity/monster/ranrach.png",
+      "textures/entity/guardian_beam.png",
+      "textures/entity/monster/sranrac.png",
+      "textures/entity/monster/snowvariants/primitivearacfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderRanrac.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelRanrac.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_bolster",
+    "entity_class": "EntityBano",
+    "render_class": "RenderBano",
+    "model_class": "ModelBano",
+    "texture": "textures/entity/monster/bano.png",
+    "textures": [
+      "textures/entity/monster/bano.png",
+      "textures/entity/monster/banov.png",
+      "textures/entity/monster/banoh.png",
+      "textures/entity/monster/sbano.png",
+      "textures/entity/monster/snowvariants/primitivebolsterfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderBano.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelBano.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_burrower",
+    "entity_class": "EntityZaa",
+    "render_class": "RenderZaa",
+    "model_class": "ModelZaa",
+    "texture": "textures/entity/monster/zaa.png",
+    "textures": [
+      "textures/entity/monster/zaa.png",
+      "textures/entity/monster/snowvariants/primitiveburrowerfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderZaa.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelZaa.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_devourer",
+    "entity_class": "EntityLum",
+    "render_class": "RenderLum",
+    "model_class": "ModelLum",
+    "texture": "textures/entity/monster/lum.png",
+    "textures": [
+      "textures/entity/monster/lum.png",
+      "textures/entity/monster/lumh.png",
+      "textures/entity/monster/slum.png",
+      "textures/entity/monster/snowvariants/primitivedevourerfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderLum.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelLum.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_longarms",
+    "entity_class": "EntityShyco",
+    "render_class": "RenderShyco",
+    "model_class": "ModelShyco",
+    "texture": "textures/entity/monster/shyco.png",
+    "textures": [
+      "textures/entity/monster/shyco.png",
+      "textures/entity/monster/shycov.png",
+      "textures/entity/monster/shycob.png",
+      "textures/entity/monster/shycoh.png",
+      "textures/entity/monster/sshyco.png",
+      "textures/entity/monster/snowvariants/primitivelongarmsfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderShyco.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelShyco.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_manducater",
+    "entity_class": "EntityHull",
+    "render_class": "RenderHull",
+    "model_class": "ModelHull",
+    "texture": "textures/entity/monster/hull.png",
+    "textures": [
+      "textures/entity/monster/hull.png",
+      "textures/entity/monster/hullh.png",
+      "textures/entity/monster/shull.png",
+      "textures/entity/monster/snowvariants/primitivemanducatorfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderHull.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelHull.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_reeker",
+    "entity_class": "EntityNogla",
+    "render_class": "RenderNogla",
+    "model_class": "ModelNogla",
+    "texture": "textures/entity/monster/nogla.png",
+    "textures": [
+      "textures/entity/monster/nogla.png",
+      "textures/entity/monster/noglasp1.png",
+      "textures/entity/monster/noglav.png",
+      "textures/entity/monster/noglab.png",
+      "textures/entity/monster/noglah.png",
+      "textures/entity/monster/snogla.png",
+      "textures/entity/monster/ricardo.png",
+      "textures/entity/monster/ricardo_bald.png",
+      "textures/entity/monster/snowvariants/primitivereekerfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderNogla.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelNogla.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_summoner",
+    "entity_class": "EntityCanra",
+    "render_class": "RenderCanra",
+    "model_class": "ModelCanra",
+    "texture": "textures/entity/monster/canra.png",
+    "textures": [
+      "textures/entity/monster/canra.png",
+      "textures/entity/monster/canrav.png",
+      "textures/entity/monster/canrab.png",
+      "textures/entity/monster/canrah.png",
+      "textures/entity/monster/scanra.png",
+      "textures/entity/monster/snowvariants/primitivesummonerfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderCanra.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelCanra.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_tozoon",
+    "entity_class": "EntityWymo",
+    "render_class": "RenderWymo",
+    "model_class": "ModelWymo",
+    "texture": "textures/entity/monster/wymo.png",
+    "textures": [
+      "textures/entity/monster/wymo.png",
+      "textures/entity/monster/snowvariants/primitivetozoonfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderWymo.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelWymo.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_vermin",
+    "entity_class": "EntityIki",
+    "render_class": "RenderIki",
+    "model_class": "ModelIki",
+    "texture": "textures/entity/monster/vermin.png",
+    "textures": [
+      "textures/entity/monster/vermin.png",
+      "textures/entity/monster/snowvariants/primitiveverminfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderIki.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelIki.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_viscera",
+    "entity_class": "EntityGim",
+    "render_class": "RenderGim",
+    "model_class": "ModelGim",
+    "texture": "textures/entity/monster/gim.png",
+    "textures": [
+      "textures/entity/monster/gim.png",
+      "textures/entity/monster/snowvariants/primitiveviscerafrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderGim.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelGim.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "pri_yelloweye",
+    "entity_class": "EntityEmana",
+    "render_class": "RenderEmana",
+    "model_class": "ModelEmana",
+    "texture": "textures/entity/monster/emana.png",
+    "textures": [
+      "textures/entity/monster/emana.png",
+      "textures/entity/monster/emanah.png",
+      "textures/entity/monster/semana.png",
+      "textures/entity/monster/snowvariants/primitiveyelloweyefrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/primitive/RenderEmana.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/primitive/ModelEmana.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "remain",
+    "entity_class": "EntityRemain",
+    "render_class": null,
+    "model_class": null,
+    "texture": null,
+    "textures": [],
+    "render_extends": null,
+    "render_file": null,
+    "model_args": null,
+    "model_file": null,
+    "status": "no_model_effect",
+    "note": "effect entity; RenderRemain uses vanilla fangs texture, no ModelBase"
+  },
+  {
+    "id": "rooter_si",
+    "entity_class": "EntityLeem",
+    "render_class": "RenderLeem",
+    "model_class": "ModelLeem",
+    "texture": "textures/entity/monster/leem.png",
+    "textures": [
+      "textures/entity/monster/leem.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderLeem.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelLeem.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "rooter_sii",
+    "entity_class": "EntityLeemSII",
+    "render_class": "RenderLeemSII",
+    "model_class": "ModelLeemSII",
+    "texture": "textures/entity/monster/leemsii.png",
+    "textures": [
+      "textures/entity/monster/leemsii.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderLeemSII.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelLeemSII.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "rooter_siii",
+    "entity_class": "EntityLeemSIII",
+    "render_class": "RenderLeemSIII",
+    "model_class": "ModelLeemSIII",
+    "texture": "textures/entity/monster/leemsiii.png",
+    "textures": [
+      "textures/entity/monster/leemsiii.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderLeemSIII.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelLeemSIII.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "rooter_siv",
+    "entity_class": "EntityLeemSIV",
+    "render_class": "RenderLeemSIV",
+    "model_class": "ModelLeemSIV",
+    "texture": "textures/entity/monster/leemsiv.png",
+    "textures": [
+      "textures/entity/monster/leemsiv.png",
+      "textures/entity/monster/snowvariants/test.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/nexus/RenderLeemSIV.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/nexus/ModelLeemSIV.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "rooterball",
+    "entity_class": "EntityLeemB",
+    "render_class": "RenderLeemB",
+    "model_class": "ModelLeemB",
+    "texture": "textures/entity/monster/leemb.png",
+    "textures": [
+      "textures/entity/monster/leemb.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/RenderLeemB.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/ModelLeemB.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "rupter",
+    "entity_class": "EntityMudo",
+    "render_class": "RenderMudo",
+    "model_class": "ModelMudo",
+    "texture": "textures/entity/monster/mudo.png",
+    "textures": [
+      "textures/entity/monster/mudo.png",
+      "textures/entity/monster/mudov.png",
+      "textures/entity/monster/mudob.png",
+      "textures/entity/monster/mudo_snowy.png",
+      "textures/entity/monster/mudo_classic.png",
+      "textures/entity/monster/mudo_golden.png",
+      "textures/entity/monster/mudo_striped.png",
+      "textures/entity/monster/mudo_fluffy.png",
+      "textures/entity/monster/mudo_weird.png"
+    ],
+    "render_extends": "RenderLiving",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderMudo.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelMudo.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "scent",
+    "entity_class": "EntityParasiticScent",
+    "render_class": "RenderScent",
+    "model_class": null,
+    "texture": "textures/entity/illager/fangs.png",
+    "textures": [
+      "textures/entity/illager/fangs.png"
+    ],
+    "render_extends": "Render",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/RenderScent.java",
+    "model_args": null,
+    "model_file": null,
+    "status": "no_model_effect",
+    "note": "effect entity; RenderScent uses vanilla fangs texture, no ModelBase"
+  },
+  {
+    "id": "seeker",
+    "entity_class": "EntitySoo",
+    "render_class": null,
+    "model_class": null,
+    "texture": null,
+    "textures": [],
+    "render_extends": null,
+    "render_file": null,
+    "model_args": null,
+    "model_file": null,
+    "status": "no_model_effect",
+    "note": "utility entity (EntitySoo); no renderer/model found in ref"
+  },
+  {
+    "id": "seizer",
+    "entity_class": "EntityNak",
+    "render_class": "RenderNak",
+    "model_class": "ModelNak",
+    "texture": "textures/entity/monster/nak.png",
+    "textures": [
+      "textures/entity/monster/nak.png",
+      "textures/entity/monster/snowvariants/seizerfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/RenderNak.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/ModelNak.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sentry",
+    "entity_class": "EntityUnvo",
+    "render_class": "RenderUnvo",
+    "model_class": "ModelUnvo",
+    "texture": "textures/entity/monster/unvo.png",
+    "textures": [
+      "textures/entity/monster/unvo.png",
+      "textures/entity/monster/snowvariants/sentryfrozen.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/RenderUnvo.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/ModelUnvo.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_adventurer",
+    "entity_class": "EntityInfPlayer",
+    "render_class": "RenderInfPlayer",
+    "model_class": "ModelInfPlayer",
+    "texture": "textures/entity/monster/infplayer.png",
+    "textures": [
+      "textures/entity/monster/infplayer.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfPlayer.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfPlayer.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_adventurerhead",
+    "entity_class": "EntityInfPlayerHead",
+    "render_class": "RenderInfPlayerHead",
+    "model_class": "ModelInfPlayerHead",
+    "texture": "textures/entity/monster/playerh.png",
+    "textures": [
+      "textures/entity/monster/playerh.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfPlayerHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfPlayerHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_bear",
+    "entity_class": "EntityInfBear",
+    "render_class": "RenderInfBear",
+    "model_class": "ModelInfBear",
+    "texture": "textures/entity/monster/infbear.png",
+    "textures": [
+      "textures/entity/monster/infbear.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfBear.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfBear.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_bigspider",
+    "entity_class": "EntityDorpa",
+    "render_class": "RenderDorpa",
+    "model_class": "ModelDorpa",
+    "texture": "textures/entity/monster/dorpa.png",
+    "textures": [
+      "textures/entity/monster/dorpa.png",
+      "textures/entity/monster/dorpa2.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderDorpa.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelDorpa.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_cow",
+    "entity_class": "EntityInfCow",
+    "render_class": "RenderInfCow",
+    "model_class": "ModelInfCow",
+    "texture": "textures/entity/monster/cow.png",
+    "textures": [
+      "textures/entity/monster/cow.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfCow.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfCow.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_cowhead",
+    "entity_class": "EntityInfCowHead",
+    "render_class": "RenderInfCowHead",
+    "model_class": "ModelInfCowHead",
+    "texture": "textures/entity/monster/cowh.png",
+    "textures": [
+      "textures/entity/monster/cowh.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfCowHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfCowHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_dragone",
+    "entity_class": "EntityInfDragonE",
+    "render_class": "RenderInfDragonE",
+    "model_class": "ModelInfDragonE",
+    "texture": "textures/entity/monster/infdragone.png",
+    "textures": [
+      "textures/entity/monster/infdragone.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfDragonE.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfDragonE.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_dragonehead",
+    "entity_class": "EntityInfDragonEHead",
+    "render_class": "RenderInfDragonEHead",
+    "model_class": "ModelInfDragonEHead",
+    "texture": "textures/entity/monster/dragoneh.png",
+    "textures": [
+      "textures/entity/monster/dragoneh.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfDragonEHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfDragonEHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_dragonhead",
+    "entity_class": "EntityInfDragonEHead",
+    "render_class": "RenderInfDragonEHead",
+    "model_class": "ModelInfDragonEHead",
+    "texture": "textures/entity/monster/dragoneh.png",
+    "textures": [
+      "textures/entity/monster/dragoneh.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfDragonEHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfDragonEHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_enderman",
+    "entity_class": "EntityInfEnderman",
+    "render_class": "RenderInfEnderman",
+    "model_class": "ModelInfEnderman",
+    "texture": "textures/entity/monster/infenderman.png",
+    "textures": [
+      "textures/entity/monster/infenderman.png",
+      "textures/entity/monster/infenderman1.png",
+      "textures/entity/monster/infenderman_ariral.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfEnderman.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfEnderman.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_endermanhead",
+    "entity_class": "EntityInfEndermanHead",
+    "render_class": "RenderInfEndermanHead",
+    "model_class": "ModelInfEndermanHead",
+    "texture": "textures/entity/monster/endermanh.png",
+    "textures": [
+      "textures/entity/monster/endermanh.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfEndermanHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfEndermanHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_horse",
+    "entity_class": "EntityInfHorse",
+    "render_class": "RenderInfHorse",
+    "model_class": "ModelInfHorse",
+    "texture": "textures/entity/monster/infhorse.png",
+    "textures": [
+      "textures/entity/monster/infhorse.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfHorse.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfHorse.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_horsehead",
+    "entity_class": "EntityInfHorseHead",
+    "render_class": "RenderInfHorseHead",
+    "model_class": "ModelInfHorseHead",
+    "texture": "textures/entity/monster/horseh.png",
+    "textures": [
+      "textures/entity/monster/horseh.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfHorseHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfHorseHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_human",
+    "entity_class": "EntityInfHuman",
+    "render_class": "RenderInfHuman",
+    "model_class": "ModelInfHuman",
+    "texture": "textures/entity/monster/human.png",
+    "textures": [
+      "textures/entity/monster/human.png",
+      "textures/entity/monster/human1.png",
+      "textures/entity/monster/snowvariants/humanfrozen.png",
+      "textures/entity/monster/humaneaten.png",
+      "textures/entity/monster/humanflood.png",
+      "textures/entity/monster/humanforge.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfHuman.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfHuman.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_humanhead",
+    "entity_class": "EntityInfHumanHead",
+    "render_class": "RenderInfHumanHead",
+    "model_class": "ModelInfHumanHead",
+    "texture": "textures/entity/monster/humanh.png",
+    "textures": [
+      "textures/entity/monster/humanh.png",
+      "textures/entity/monster/humanh1.png",
+      "textures/entity/monster/humanh2.png",
+      "textures/entity/monster/humanhnocturn.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfHumanHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfHumanHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_pig",
+    "entity_class": "EntityInfPig",
+    "render_class": "RenderInfPig",
+    "model_class": "ModelInfPig",
+    "texture": "textures/entity/monster/pig.png",
+    "textures": [
+      "textures/entity/monster/pig.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfPig.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfPig.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_pighead",
+    "entity_class": "EntityInfPigHead",
+    "render_class": "RenderInfPigHead",
+    "model_class": "ModelInfPigHead",
+    "texture": "textures/entity/monster/pigh.png",
+    "textures": [
+      "textures/entity/monster/pigh.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfPigHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfPigHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_sheep",
+    "entity_class": "EntityInfSheep",
+    "render_class": "RenderInfSheep",
+    "model_class": "ModelInfSheep",
+    "texture": "textures/entity/monster/sheep.png",
+    "textures": [
+      "textures/entity/monster/sheep.png",
+      "textures/entity/monster/sheep_grey.png",
+      "textures/entity/monster/sheep_black.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfSheep.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfSheep.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_sheephead",
+    "entity_class": "EntityInfSheepHead",
+    "render_class": "RenderInfSheepHead",
+    "model_class": "ModelInfSheepHead",
+    "texture": "textures/entity/monster/sheeph.png",
+    "textures": [
+      "textures/entity/monster/sheeph.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfSheepHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfSheepHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_squid",
+    "entity_class": "EntityInfSquid",
+    "render_class": "RenderInfSquid",
+    "model_class": "ModelInfSquid",
+    "texture": "textures/entity/monster/squid.png",
+    "textures": [
+      "textures/entity/monster/squid.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfSquid.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfSquid.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_villager",
+    "entity_class": "EntityInfVillager",
+    "render_class": "RenderInfVillager",
+    "model_class": "ModelInfVillager",
+    "texture": "textures/entity/monster/villager.png",
+    "textures": [
+      "textures/entity/monster/villager.png",
+      "textures/entity/monster/villager1.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfVillager.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfVillager.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_villagerhead",
+    "entity_class": "EntityInfVillagerHead",
+    "render_class": "RenderInfVillagerHead",
+    "model_class": "ModelInfVillagerHead",
+    "texture": "textures/entity/monster/villagerh.png",
+    "textures": [
+      "textures/entity/monster/villagerh.png",
+      "textures/entity/monster/villagerh1.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfVillagerHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfVillagerHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_wolf",
+    "entity_class": "EntityInfWolf",
+    "render_class": "RenderInfWolf",
+    "model_class": "ModelInfWolf",
+    "texture": "textures/entity/monster/wolf.png",
+    "textures": [
+      "textures/entity/monster/wolf.png",
+      "textures/entity/monster/wolftamed.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/RenderInfWolf.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/ModelInfWolf.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "sim_wolfhead",
+    "entity_class": "EntityInfWolfHead",
+    "render_class": "RenderInfWolfHead",
+    "model_class": "ModelInfWolfHead",
+    "texture": "textures/entity/monster/wolfh.png",
+    "textures": [
+      "textures/entity/monster/wolfh.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/infected/head/RenderInfWolfHead.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/infected/head/ModelInfWolfHead.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "succor",
+    "entity_class": "EntityFlam",
+    "render_class": "RenderFlam",
+    "model_class": "ModelFlam",
+    "texture": "textures/entity/monster/flam.png",
+    "textures": [
+      "textures/entity/monster/flam.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/preeminent/RenderFlam.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/preeminent/ModelFlam.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "tendril",
+    "entity_class": "EntityTendril",
+    "render_class": "RenderTendril",
+    "model_class": "ModelTendrilShyco",
+    "texture": "textures/entity/monster/tendrilshyco.png",
+    "textures": [
+      "textures/entity/monster/tendrilshyco.png",
+      "textures/entity/monster/tendrilnogla.png",
+      "textures/entity/monster/tendrilbano.png",
+      "textures/entity/monster/tendrilcanra.png",
+      "textures/entity/monster/tendrilesor.png",
+      "textures/entity/monster/tendrilanged.png",
+      "textures/entity/monster/tendrildragonelw.png",
+      "textures/entity/monster/tendrildragonerw.png"
+    ],
+    "render_extends": "RenderSRP",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderTendril.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilShyco.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "thrall",
+    "entity_class": "EntityMes",
+    "render_class": "RenderMes",
+    "model_class": "ModelMes",
+    "texture": "textures/entity/monster/mes.png",
+    "textures": [
+      "textures/entity/monster/mes.png",
+      "textures/entity/monster/mes1.png",
+      "textures/entity/monster/smes1.png",
+      "textures/entity/monster/smes2.png",
+      "textures/entity/monster/smes3.png",
+      "textures/entity/monster/smes4.png",
+      "textures/entity/monster/smes5.png",
+      "textures/entity/layer/messnow.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/crude/RenderMes.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/crude/ModelMes.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "vigilante",
+    "entity_class": "EntityAnged",
+    "render_class": "RenderAnged",
+    "model_class": "ModelAnged",
+    "texture": "textures/entity/monster/anged.png",
+    "textures": [
+      "textures/entity/monster/anged.png",
+      "textures/entity/monster/angedh.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/RenderAnged.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/ModelAnged.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "warden",
+    "entity_class": "EntityGanro",
+    "render_class": "RenderGanro",
+    "model_class": "ModelGanro",
+    "texture": "textures/entity/monster/ganro.png",
+    "textures": [
+      "textures/entity/monster/ganro.png",
+      "textures/entity/monster/ganroh.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/RenderGanro.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/ModelGanro.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "wave",
+    "entity_class": "EntityWave",
+    "render_class": "RenderWave",
+    "model_class": "ModelNULL",
+    "texture": "textures/entity/monster/tendrilshyco.png",
+    "textures": [
+      "textures/entity/monster/tendrilshyco.png"
+    ],
+    "render_extends": "RenderLiving",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderWave.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelNULL.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "waveshock",
+    "entity_class": "EntityWaveShock",
+    "render_class": null,
+    "model_class": null,
+    "texture": null,
+    "textures": [],
+    "render_extends": null,
+    "render_file": null,
+    "model_args": null,
+    "model_file": null,
+    "status": "no_model_effect",
+    "note": "shockwave entity; RenderWaveShock renders textured quad, no ModelBase"
+  },
+  {
+    "id": "worker",
+    "entity_class": "EntityKol",
+    "render_class": "RenderKol",
+    "model_class": "ModelKol",
+    "texture": "textures/entity/monster/kol.png",
+    "textures": [
+      "textures/entity/monster/kol.png"
+    ],
+    "render_extends": "RenderLiving",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/inborn/RenderKol.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/inborn/ModelKol.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "worm",
+    "entity_class": "EntityRof",
+    "render_class": "RenderRof",
+    "model_class": "ModelRof",
+    "texture": "textures/entity/monster/rof.png",
+    "textures": [
+      "textures/entity/monster/rof.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/deterrent/RenderRof.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/deterrent/ModelRof.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  },
+  {
+    "id": "wraith",
+    "entity_class": "EntityElvia",
+    "render_class": "RenderElvia",
+    "model_class": "ModelElvia",
+    "texture": "textures/entity/monster/elvia.png",
+    "textures": [
+      "textures/entity/monster/elvia.png"
+    ],
+    "render_extends": "RenderMalleable",
+    "render_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/renderer/entity/pure/preeminent/RenderElvia.java",
+    "model_args": "",
+    "model_file": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/client/model/entity/pure/preeminent/ModelElvia.java",
+    "textureWidth": null,
+    "textureHeight": null,
+    "box_count": 0,
+    "status": "ok"
+  }
+]

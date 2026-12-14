@@ -1,0 +1,14 @@
+{
+  "key": {
+    "C": "srp_core:infestedstain"
+  },
+  "pattern": [
+    "CCC",
+    "CCC"
+  ],
+  "result": {
+    "count": 6,
+    "id": "srp_core:infestedstain_wall"
+  },
+  "type": "minecraft:crafting_shaped"
+}

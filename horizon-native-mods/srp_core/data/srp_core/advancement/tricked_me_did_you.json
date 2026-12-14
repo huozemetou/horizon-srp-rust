@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.tricked_me_did_you.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:book_of_vengeance"
+    },
+    "show_toast": true,
+    "title": {
+      "bold": true,
+      "color": "red",
+      "translate": "advancements.srparasites.tricked_me_did_you.title"
+    }
+  },
+  "parent": "srp_core:stolas"
+}

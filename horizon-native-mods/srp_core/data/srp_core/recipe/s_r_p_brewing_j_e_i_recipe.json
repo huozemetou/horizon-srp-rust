@@ -1,0 +1,37 @@
+{
+  "facts": [
+    "SRPBrewingJEIRecipe.java:20,26-29 constructor(inputs, reagents, output); getIngredients sets two input lists and one output"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:srpbrewingjeirecipe",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "<inputs>",
+      "reference": "SRPBrewingJEIRecipe.java:20,26",
+      "role": "input_list"
+    },
+    {
+      "count": 1,
+      "id": "<reagents>",
+      "reference": "SRPBrewingJEIRecipe.java:20,26",
+      "role": "reagent_list"
+    }
+  ],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "JEI IRecipeWrapper (brewing)",
+  "registered_count": 5,
+  "result": [
+    {
+      "count": 1,
+      "id": "<output>",
+      "reference": "SRPBrewingJEIRecipe.java:20,29",
+      "role": "output"
+    }
+  ],
+  "source": "/compatibility/jei/SRPBrewingJEIRecipe.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "JEI wrapper is display-only; 5 brews are registered at SRPJEIPlugin.java:61-73 and described by recipe_7..recipe_11."
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "srp-core.reference-stale-lang-ids.v1",
+  "generated_by": "ASSET-CLOSURE CFR verification 2026-12-06",
+  "rule": "Ids present only in reference lang files, with no item registration in SRPItems.java and no string literal/registry name anywhere in the 1094-file CFR corpus, are reference-stale. They are excluded from the port's required item-model/texture set because the reference never rendered them.",
+  "cfr_corpus": {
+    "path": "/tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites",
+    "java_files": 1094,
+    "central_registry": "SRPItems.java",
+    "registration_helper": "ItemBase.java:26 setRegistryName(name); SRPRegisterModels.java:443-481 registerItemModel(registryName, inventory)"
+  },
+  "ids": [
+    {"id":"bow_core","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals","SRPItems.java registers weapon_bow (line 597) not bow_core"],"reference_visual":"none - never registered"},
+    {"id":"bow_grip","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals"],"reference_visual":"none - never registered"},
+    {"id":"bow_lowerlimb","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals"],"reference_visual":"none - never registered"},
+    {"id":"bow_string","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals"],"reference_visual":"none - never registered"},
+    {"id":"bow_upperlimb","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals"],"reference_visual":"none - never registered"},
+    {"id":"scythe_back","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals","SRPItems.java:585 registers weapon_scythe, not scythe_back"],"reference_visual":"none - never registered"},
+    {"id":"scythe_blade","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals"],"reference_visual":"none - never registered"},
+    {"id":"scythe_core","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals"],"reference_visual":"none - never registered"},
+    {"id":"scythe_handle","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals"],"reference_visual":"none - never registered"},
+    {"id":"scythe_head","classification":"reference_stale_lang_key","evidence":["33 lang files only; 0 CFR string literals"],"reference_visual":"none - never registered"},
+    {"id":"ada_burrower_drop","classification":"reference_stale_lang_key","evidence":["5 lang files only","SRPConfigMobs.java:66,71 mention it as a loot config string, not an item registration"],"reference_visual":"none - never registered"},
+    {"id":"itemmobspawner_flam","classification":"reference_stale_lang_key","evidence":["25 lang files only","no new ItemMobSpawner(\"flam\") in SRPItems.java:467-584"],"reference_visual":"none - never registered"},
+    {"id":"itemmobspawner_worker","classification":"reference_stale_lang_key","evidence":["26 lang files only","no new ItemMobSpawner(\"worker\") in SRPItems.java:467-584"],"reference_visual":"none - never registered"},
+    {"id":"relay_report","classification":"reference_stale_lang_key","evidence":["7 lang files only; 0 CFR string literals","TileEntityRelayController.java:254-255 creates scan_report as vanilla paper, not relay_report"],"reference_visual":"none - never registered"},
+    {"id":"vector_report","classification":"reference_stale_lang_key","evidence":["6 lang files only; 0 CFR string literals","registered report is vector_map at SRPItems.java:620"],"reference_visual":"none - never registered"}
+  ]
+}

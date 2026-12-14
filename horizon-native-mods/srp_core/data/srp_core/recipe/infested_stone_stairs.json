@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": "srp_core:infestedrubble"
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:infested_stone_stairs"
+  },
+  "type": "minecraft:crafting_shaped"
+}

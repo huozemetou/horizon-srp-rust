@@ -1,0 +1,18 @@
+{
+  "key": {
+    "B": "srp_core:infectious_blade_fragment",
+    "C": "srp_core:living_core",
+    "D": "srp_core:vile_shell",
+    "E": "srp_core:hardened_bone_handle"
+  },
+  "pattern": [
+    " BB",
+    "DCB",
+    "ED "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:weapon_sword"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 30.0,
+    "minecraft:movement_speed": 0.1,
+    "minecraft:attack_damage": 3.5
+  },
+  "model": "srp_core:monster/emana",
+  "texture": "srp_core:entity/monster/emana",
+  "sounds": {
+    "ambient": "srp_core:emana.growl",
+    "hurt": "srp_core:emana.hurt",
+    "death": "srp_core:emana.death"
+  }
+}

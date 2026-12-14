@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "stage=0": [
+      {
+        "model": "srp_core:block/inf_ss_cut"
+      }
+    ],
+    "stage=1": [
+      {
+        "model": "srp_core:block/inf_ss_cut"
+      }
+    ],
+    "stage=2": [
+      {
+        "model": "srp_core:block/inf_ss_cut"
+      }
+    ],
+    "stage=3": [
+      {
+        "model": "srp_core:block/inf_ss_cut"
+      }
+    ],
+    "stage=4": [
+      {
+        "model": "srp_core:block/inf_ss_cut"
+      }
+    ],
+    "stage=5": [
+      {
+        "model": "srp_core:block/inf_ss_cut"
+      }
+    ]
+  }
+}

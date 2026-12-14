@@ -1,0 +1,17 @@
+{
+  "key": {
+    "S": "minecraft:clock",
+    "Y": "srp_core:residue_plants",
+    "Z": "srp_core:semiorganic_ingot"
+  },
+  "pattern": [
+    "YZY",
+    "ZSZ",
+    "YZY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:levelclock"
+  },
+  "type": "minecraft:crafting_shaped"
+}

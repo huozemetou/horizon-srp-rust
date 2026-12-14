@@ -1,0 +1,269 @@
+{
+  "exceptions": [],
+  "generator": "tools/recover_beckon_tables.py",
+  "reference": "SRParasites 1.10.9 (Forge 1.12.2)",
+  "schema": 1,
+  "semantics_source": "util/ParasiteEventEntity.java:409+",
+  "stages": {
+    "1": [
+      {
+        "air": false,
+        "chance": 1.0,
+        "mob": "srp_core:rupter",
+        "points": 1
+      }
+    ],
+    "2": [
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_human",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_cow",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_sheep",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_wolf",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_bigspider",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_pig",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_villager",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_horse",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_bear",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_enderman",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.1,
+        "mob": "srp_core:rupter",
+        "points": 1
+      },
+      {
+        "air": true,
+        "chance": 0.3,
+        "mob": "srp_core:carrier_flying",
+        "points": 3
+      }
+    ],
+    "3": [
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:pri_summoner",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.4,
+        "mob": "srp_core:pri_manducater",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.1,
+        "mob": "srp_core:pri_bolster",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.4,
+        "mob": "srp_core:pri_reeker",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.4,
+        "mob": "srp_core:pri_longarms",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.4,
+        "mob": "srp_core:pri_arachnida",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.3,
+        "mob": "srp_core:pri_vermin",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.3,
+        "mob": "srp_core:pri_tozoon",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_human",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_cow",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_sheep",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_wolf",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_bigspider",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_pig",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_villager",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_horse",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_bear",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:sim_enderman",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:carrier_heavy",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.1,
+        "mob": "srp_core:rupter",
+        "points": 1
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:vigilante",
+        "points": 6
+      },
+      {
+        "air": false,
+        "chance": 0.2,
+        "mob": "srp_core:warden",
+        "points": 6
+      },
+      {
+        "air": true,
+        "chance": 0.2,
+        "mob": "srp_core:overseer",
+        "points": 6
+      },
+      {
+        "air": true,
+        "chance": 0.2,
+        "mob": "srp_core:bomber_light",
+        "points": 6
+      },
+      {
+        "air": true,
+        "chance": 0.5,
+        "mob": "srp_core:carrier_flying",
+        "points": 3
+      },
+      {
+        "air": true,
+        "chance": 0.5,
+        "mob": "srp_core:pri_yelloweye",
+        "points": 6
+      }
+    ],
+    "4": [
+      {
+        "air": false,
+        "chance": 0.3,
+        "mob": "srp_core:beckon_si",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.4,
+        "mob": "srp_core:beckon_sii",
+        "points": 3
+      },
+      {
+        "air": false,
+        "chance": 0.3,
+        "mob": "srp_core:beckon_siii",
+        "points": 4
+      }
+    ]
+  }
+}

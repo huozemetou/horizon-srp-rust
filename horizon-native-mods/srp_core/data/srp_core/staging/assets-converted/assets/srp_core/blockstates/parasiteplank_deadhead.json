@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "variant=deadhead": [
+      {
+        "model": "srp_core:block/parasiteplank_deadhead"
+      }
+    ]
+  }
+}

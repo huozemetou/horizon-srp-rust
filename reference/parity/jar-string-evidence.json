@@ -1,0 +1,2741 @@
+{
+  "schema": "srp-core.jar-string-evidence.v1",
+  "jar": {
+    "path": "/tmp/srp-ref/SRParasites-1.10.9.jar",
+    "sha256": "91051446401d0a7f346f53fc5f3f07658d4b8b36d22f19f4dfefae511a52f37b"
+  },
+  "mining_method": "python constant-pool UTF8 parser over all .class entries in jar (javap available at /usr/bin/javap; strings at /usr/bin/strings). Per-class attribution via constant pool. Searched resource-path strings (.ogg/sounds/textures/models/blockstates/.png/srparasites:) and matched 33 unreachable ogg basenames/tails + 31 target ids (case-insensitive, min token len>=6 for stem).",
+  "string_counts": {
+    "classes_scanned": 2728,
+    "classes_with_matches": 2,
+    "total_matched_strings": 10,
+    "resource_strings": 1796,
+    "ogg_paths_with_evidence": 0,
+    "ogg_paths_without_evidence": 33,
+    "ids_with_evidence": 2,
+    "ids_without_evidence": 29,
+    "ogg_paths_with_close_variants": 18,
+    "ids_with_close_variants": 18
+  },
+  "ogg_evidence": {
+    "assets/srp_core/sounds/ada_burrower_death.ogg": [],
+    "assets/srp_core/sounds/ada_burrower_hurt_1.ogg": [],
+    "assets/srp_core/sounds/ada_burrower_hurt_2.ogg": [],
+    "assets/srp_core/sounds/ada_burrower_hurt_3.ogg": [],
+    "assets/srp_core/sounds/ada_burrower_living_1.ogg": [],
+    "assets/srp_core/sounds/ada_burrower_living_2.ogg": [],
+    "assets/srp_core/sounds/ada_burrower_living_3.ogg": [],
+    "assets/srp_core/sounds/ada_burrower_living_4.ogg": [],
+    "assets/srp_core/sounds/misc/vector_removed.ogg": [],
+    "assets/srp_core/sounds/mob/derived/draconite/death.ogg": [],
+    "assets/srp_core/sounds/music/tying_veins.ogg": [],
+    "assets/srp_core/sounds/music/well_meet_again.ogg": [],
+    "assets/srp_core/sounds/prim_burrower_death.ogg": [],
+    "assets/srp_core/sounds/prim_burrower_hurt_1.ogg": [],
+    "assets/srp_core/sounds/prim_burrower_hurt_2.ogg": [],
+    "assets/srp_core/sounds/prim_burrower_hurt_3.ogg": [],
+    "assets/srp_core/sounds/prim_burrower_living_1.ogg": [],
+    "assets/srp_core/sounds/prim_burrower_living_2.ogg": [],
+    "assets/srp_core/sounds/prim_burrower_living_3.ogg": [],
+    "assets/srp_core/sounds/prim_tozoon_death.ogg": [],
+    "assets/srp_core/sounds/primitive/tozoon/hurt1.ogg": [],
+    "assets/srp_core/sounds/primitive/tozoon/hurt2.ogg": [],
+    "assets/srp_core/sounds/primitive/tozoon/hurt3.ogg": [],
+    "assets/srp_core/sounds/primitive/tozoon/idle1.ogg": [],
+    "assets/srp_core/sounds/primitive/tozoon/idle2.ogg": [],
+    "assets/srp_core/sounds/primitive/tozoon/idle3.ogg": [],
+    "assets/srp_core/sounds/worm_carrier_death.ogg": [],
+    "assets/srp_core/sounds/worm_carrier_hurt_1.ogg": [],
+    "assets/srp_core/sounds/worm_carrier_hurt_2.ogg": [],
+    "assets/srp_core/sounds/worm_carrier_hurt_3.ogg": [],
+    "assets/srp_core/sounds/worm_carrier_living_1.ogg": [],
+    "assets/srp_core/sounds/worm_carrier_living_2.ogg": [],
+    "assets/srp_core/sounds/worm_carrier_living_3.ogg": []
+  },
+  "id_evidence": {
+    "ada_burrower_drop": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:ada_burrower_drop;40;2;true"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:ada_burrower_drop;60;2;true"
+      }
+    ],
+    "bow_core": [],
+    "bow_grip": [],
+    "bow_lowerlimb": [],
+    "bow_string": [],
+    "bow_upperlimb": [],
+    "itemmobspawner_flam": [],
+    "itemmobspawner_worker": [],
+    "parasiterubble_boneslabdouble": [],
+    "parasiterubble_boneslabhalf": [],
+    "relay_report": [],
+    "scan_report": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.dimension"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.header"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.name"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.percent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.ratio"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.tiers"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.total_mobs"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.total_parasites"
+      }
+    ],
+    "scythe_back": [],
+    "scythe_blade": [],
+    "scythe_core": [],
+    "scythe_handle": [],
+    "scythe_head": [],
+    "spawn_biomass": [],
+    "spawn_bomb": [],
+    "spawn_cloudtoxic": [],
+    "spawn_gore": [],
+    "spawn_meteor": [],
+    "spawn_orbboom": [],
+    "spawn_orbscary": [],
+    "spawn_orbvoid": [],
+    "spawn_remain": [],
+    "spawn_scent": [],
+    "spawn_tendril": [],
+    "spawn_wave": [],
+    "spawn_waveshock": [],
+    "vector_report": []
+  },
+  "ogg_close_variants": {
+    "assets/srp_core/sounds/ada_burrower_death.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/ada_burrower_hurt_1.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/ada_burrower_hurt_2.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/ada_burrower_hurt_3.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/ada_burrower_living_1.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/ada_burrower_living_2.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/ada_burrower_living_3.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/ada_burrower_living_4.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/misc/vector_removed.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.CurrentProgressClientCache",
+        "string": "udVectorlessLevel",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.GuiCurrentProgress",
+        "string": "bestiary.progress.term.vectorless",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.GuiCurrentProgress",
+        "string": "bestiary.progress.term.vectorless.tooltip",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.GuiCurrentProgress",
+        "string": "bestiary.progress.ud.vectorless",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.GuiCurrentProgress",
+        "string": "udVectorlessLevel",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.systems.SRPSystemsRegistry",
+        "string": "textures/gui/systems/vectors.png",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.systems.SRPSystemsRegistry",
+        "string": "vectors",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldSettings",
+        "string": "BTN_VECTORS",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldSettings",
+        "string": "pendingVectorsEnabled",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldSettings",
+        "string": "vectorsBtn",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiVectorMapReport$GuiButtonNoShadow",
+        "string": "GuiVectorMapReport.java",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiVectorMapReport$GuiButtonNoShadow",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/gui/GuiVectorMapReport$GuiButtonNoShadow;",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiVectorMapReport$GuiButtonNoShadow",
+        "string": "com/dhanantry/scapeandrunparasites/client/gui/GuiVectorMapReport",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiVectorMapReport$GuiButtonNoShadow",
+        "string": "com/dhanantry/scapeandrunparasites/client/gui/GuiVectorMapReport$GuiButtonNoShadow",
+        "matched_token": "vector"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiVectorMapReport$VectorEntry",
+        "string": "com/dhanantry/scapeandrunparasites/client/gui/GuiVectorMapReport$VectorEntry",
+        "matched_token": "vector"
+      }
+    ],
+    "assets/srp_core/sounds/mob/derived/draconite/death.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.EnemyOfMyEnemyAdvancement",
+        "string": "(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.EnemyOfMyEnemyAdvancement",
+        "string": "Lnet/minecraftforge/event/entity/living/LivingDeathEvent;",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.EnemyOfMyEnemyAdvancement",
+        "string": "net/minecraftforge/event/entity/living/LivingDeathEvent",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.EnemyOfMyEnemyAdvancement",
+        "string": "onLivingDeath",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.HuntSeasonAdvancement",
+        "string": "(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.HuntSeasonAdvancement",
+        "string": "Lnet/minecraftforge/event/entity/living/LivingDeathEvent;",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.HuntSeasonAdvancement",
+        "string": "net/minecraftforge/event/entity/living/LivingDeathEvent",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.HuntSeasonAdvancement",
+        "string": "onLivingDeath",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.RupterKillMilestoneAdvancement",
+        "string": "(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.RupterKillMilestoneAdvancement",
+        "string": "Lnet/minecraftforge/event/entity/living/LivingDeathEvent;",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.RupterKillMilestoneAdvancement",
+        "string": "net/minecraftforge/event/entity/living/LivingDeathEvent",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.advancements.RupterKillMilestoneAdvancement",
+        "string": "onLivingDeath",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.BestiaryCombatStatsHandler",
+        "string": "(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.BestiaryCombatStatsHandler",
+        "string": "net/minecraftforge/event/entity/living/LivingDeathEvent",
+        "matched_token": "death"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.BestiaryCombatStatsHandler",
+        "string": "onLivingDeath",
+        "matched_token": "death"
+      }
+    ],
+    "assets/srp_core/sounds/prim_burrower_death.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/prim_burrower_hurt_1.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/prim_burrower_hurt_2.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/prim_burrower_hurt_3.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/prim_burrower_living_1.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/prim_burrower_living_2.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/prim_burrower_living_3.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderZaa",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitiveburrowerfrozen.png",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Burrower \n Base Health: ",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower Enabled",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Burrower SpawnWeight",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Burrower.",
+        "matched_token": "burrower"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:burrower",
+        "matched_token": "burrower"
+      }
+    ],
+    "assets/srp_core/sounds/prim_tozoon_death.ogg": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.primitive.RenderWymo",
+        "string": "srparasites:textures/entity/monster/snowvariants/primitivetozoonfrozen.png",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "ada_tozoon",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "pri_tozoon",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "ada_tozoon",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "pri_tozoon",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Primitive Tozoon.",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Primitive Tozoon.",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Primitive Tozoon.",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Primitive Tozoon.",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Mob configuration \nVersion:1.10.9\n \nEntities IDs: \nsrparasites:sim_bigspider \nsrparasites:sim_human \nsrparasites:sim_cow \nsrparasites:sim_sheep \nsrparasites:sim_wolf \nsrparasites:sim_pig \nsrparasites:sim_villager \nsrparasites:sim_adventurer \nsrparasites:sim_horse \nsrparasites:sim_bear \nsrparasites:sim_enderman \nsrparasites:sim_dragone \nsrparasites:sim_sheephead \nsrparasites:sim_wolfhead \nsrparasites:sim_cowhead \nsrparasites:sim_pighead \nsrparasites:sim_villagerhead \nsrparasites:sim_horsehead \nsrparasites:sim_humanhead \nsrparasites:sim_endermanhead \nsrparasites:sim_dragonehead \nsrparasites:sim_adventurerhead \nsrparasites:fer_bear \nsrparasites:fer_cow \nsrparasites:fer_enderman \nsrparasites:fer_horse \nsrparasites:fer_human \nsrparasites:fer_pig \nsrparasites:fer_sheep \nsrparasites:fer_villager \nsrparasites:fer_wolf \nsrparasites:hi_blaze \nsrparasites:hi_golem \nsrparasites:hi_skeleton \nsrparasites:incompleteform_small \nsrparasites:incompleteform_medium \nsrparasites:carrier_heavy \nsrparasites:carrier_light \nsrparasites:buglin \nsrparasites:carrier_flying \nsrparasites:rupter \nsrparasites:movingflesh \nsrparasites:worker \nsrparasites:mangler \nsrparasites:gnat \nsrparasites:beckon_si \nsrparasites:beckon_sii \nsrparasites:beckon_siii \nsrparasites:beckon_siv \nsrparasites:dispatcherten \nsrparasites:dispatcher_si \nsrparasites:dispatcher_sii \nsrparasites:dispatcher_siii \nsrparasites:dispatcher_siv \nsrparasites:kyphosis \nsrparasites:sentry \nsrparasites:seizer \nsrparasites:worm \nsrparasites:host \nsrparasites:hostii \nsrparasites:heed \nsrparasites:crux \nsrparasites:thrall \nsrparasites:pri_longarms \nsrparasites:pri_manducater \nsrparasites:pri_reeker \nsrparasites:pri_yelloweye \nsrparasites:pri_summoner \nsrparasites:pri_bolster \nsrparasites:pri_arachnida \nsrparasites:pri_devourer \nsrparasites:pri_tozoon \nsrparasites:pri_vermin \nsrparasites:ada_longarms \nsrparasites:ada_manducater \nsrparasites:ada_reeker \nsrparasites:ada_yelloweye \nsrparasites:ada_summoner \nsrparasites:ada_bolster \nsrparasites:ada_arachnida \nsrparasites:overseer \nsrparasites:vigilante \nsrparasites:warden \nsrparasites:bomber_light \nsrparasites:marauder \nsrparasites:monarch \nsrparasites:grunt \nsrparasites:bomber_heavy \nsrparasites:wraith \nsrparasites:bogle \nsrparasites:haunter \nsrparasites:carrier_colony \nsrparasites:succor \nsrparasites:seeker \nsrparasites:architect \nsrparasites:anc_dreadnaut \nsrparasites:anc_overlord \nsrparasites:anc_pod \nsrparasites:anc_dreadnaut_ten \nsrparasites:pullingball \nsrparasites:webball \nsrparasites:spineball \nsrparasites:nadeball \nsrparasites:salivaball \nsrparasites:ballball \nsrparasites:ancientball \nsrparasites:homming \nsrparasites:antiinfestedblock \nsrparasites:biomassball \nsrparasites:missile \nsrparasites:balltall \nsrparasites:ballmall \nsrparasites:kirin \nsrparasites:draconite \nsrparasites:orb \nsrparasites:source \nsrparasites:remain \nsrparasites:bomb \nsrparasites:cloudtoxic \nsrparasites:biomass \nsrparasites:gore \nsrparasites:tendril \nsrparasites:scent \nsrparasites:wave \nsrparasites:waveshock \nsrparasites:nade \n",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Tozoon",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Primitive Tozoon Enabled",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Primitive Tozoon.",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Tozoon \n Base Health: ",
+        "matched_token": "tozoon"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:tozoon",
+        "matched_token": "tozoon"
+      }
+    ]
+  },
+  "id_close_variants": {
+    "ada_burrower_drop": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:ada_burrower_drop;40;2;true",
+        "matched_token": "ada_burrower_drop"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:ada_burrower_drop;60;2;true",
+        "matched_token": "ada_burrower_drop"
+      }
+    ],
+    "itemmobspawner_worker": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockColonyOutpost",
+        "string": "srparasites:worker;1",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockColonyStructure",
+        "string": "srparasites:worker;1",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "worker",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPSpawning$DimensionHandler",
+        "string": "worker",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController$ScanRegistry",
+        "string": "worker",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Armor multiplier for Worker.",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Damage multiplier for Worker.",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Health multiplier for Worker.",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Knockback Resistance multiplier for Worker.",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Mob configuration \nVersion:1.10.9\n \nEntities IDs: \nsrparasites:sim_bigspider \nsrparasites:sim_human \nsrparasites:sim_cow \nsrparasites:sim_sheep \nsrparasites:sim_wolf \nsrparasites:sim_pig \nsrparasites:sim_villager \nsrparasites:sim_adventurer \nsrparasites:sim_horse \nsrparasites:sim_bear \nsrparasites:sim_enderman \nsrparasites:sim_dragone \nsrparasites:sim_sheephead \nsrparasites:sim_wolfhead \nsrparasites:sim_cowhead \nsrparasites:sim_pighead \nsrparasites:sim_villagerhead \nsrparasites:sim_horsehead \nsrparasites:sim_humanhead \nsrparasites:sim_endermanhead \nsrparasites:sim_dragonehead \nsrparasites:sim_adventurerhead \nsrparasites:fer_bear \nsrparasites:fer_cow \nsrparasites:fer_enderman \nsrparasites:fer_horse \nsrparasites:fer_human \nsrparasites:fer_pig \nsrparasites:fer_sheep \nsrparasites:fer_villager \nsrparasites:fer_wolf \nsrparasites:hi_blaze \nsrparasites:hi_golem \nsrparasites:hi_skeleton \nsrparasites:incompleteform_small \nsrparasites:incompleteform_medium \nsrparasites:carrier_heavy \nsrparasites:carrier_light \nsrparasites:buglin \nsrparasites:carrier_flying \nsrparasites:rupter \nsrparasites:movingflesh \nsrparasites:worker \nsrparasites:mangler \nsrparasites:gnat \nsrparasites:beckon_si \nsrparasites:beckon_sii \nsrparasites:beckon_siii \nsrparasites:beckon_siv \nsrparasites:dispatcherten \nsrparasites:dispatcher_si \nsrparasites:dispatcher_sii \nsrparasites:dispatcher_siii \nsrparasites:dispatcher_siv \nsrparasites:kyphosis \nsrparasites:sentry \nsrparasites:seizer \nsrparasites:worm \nsrparasites:host \nsrparasites:hostii \nsrparasites:heed \nsrparasites:crux \nsrparasites:thrall \nsrparasites:pri_longarms \nsrparasites:pri_manducater \nsrparasites:pri_reeker \nsrparasites:pri_yelloweye \nsrparasites:pri_summoner \nsrparasites:pri_bolster \nsrparasites:pri_arachnida \nsrparasites:pri_devourer \nsrparasites:pri_tozoon \nsrparasites:pri_vermin \nsrparasites:ada_longarms \nsrparasites:ada_manducater \nsrparasites:ada_reeker \nsrparasites:ada_yelloweye \nsrparasites:ada_summoner \nsrparasites:ada_bolster \nsrparasites:ada_arachnida \nsrparasites:overseer \nsrparasites:vigilante \nsrparasites:warden \nsrparasites:bomber_light \nsrparasites:marauder \nsrparasites:monarch \nsrparasites:grunt \nsrparasites:bomber_heavy \nsrparasites:wraith \nsrparasites:bogle \nsrparasites:haunter \nsrparasites:carrier_colony \nsrparasites:succor \nsrparasites:seeker \nsrparasites:architect \nsrparasites:anc_dreadnaut \nsrparasites:anc_overlord \nsrparasites:anc_pod \nsrparasites:anc_dreadnaut_ten \nsrparasites:pullingball \nsrparasites:webball \nsrparasites:spineball \nsrparasites:nadeball \nsrparasites:salivaball \nsrparasites:ballball \nsrparasites:ancientball \nsrparasites:homming \nsrparasites:antiinfestedblock \nsrparasites:biomassball \nsrparasites:missile \nsrparasites:balltall \nsrparasites:ballmall \nsrparasites:kirin \nsrparasites:draconite \nsrparasites:orb \nsrparasites:source \nsrparasites:remain \nsrparasites:bomb \nsrparasites:cloudtoxic \nsrparasites:biomass \nsrparasites:gore \nsrparasites:tendril \nsrparasites:scent \nsrparasites:wave \nsrparasites:waveshock \nsrparasites:nade \n",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Set to false if you want to disable Worker.",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Worker",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Worker \n Base Health: ",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Worker Enabled",
+        "matched_token": "worker"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "srparasites:worker",
+        "matched_token": "worker"
+      }
+    ],
+    "scan_report": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.dimension",
+        "matched_token": "scan_report"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.header",
+        "matched_token": "scan_report"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.name",
+        "matched_token": "scan_report"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.percent",
+        "matched_token": "scan_report"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.ratio",
+        "matched_token": "scan_report"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.tiers",
+        "matched_token": "scan_report"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.total_mobs",
+        "matched_token": "scan_report"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.tileentity.TileEntityRelayController",
+        "string": "item.srparasites.scan_report.total_parasites",
+        "matched_token": "scan_report"
+      }
+    ],
+    "scythe_back": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.projectile.EntityProjectileHebluLight",
+        "string": "weapon_scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "Lcom/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe;",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "WeaponMeleeScythe.java",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      }
+    ],
+    "scythe_blade": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.projectile.EntityProjectileHebluLight",
+        "string": "weapon_scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "Lcom/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe;",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "WeaponMeleeScythe.java",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      }
+    ],
+    "scythe_core": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.projectile.EntityProjectileHebluLight",
+        "string": "weapon_scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "Lcom/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe;",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "WeaponMeleeScythe.java",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      }
+    ],
+    "scythe_handle": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.projectile.EntityProjectileHebluLight",
+        "string": "weapon_scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "Lcom/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe;",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "WeaponMeleeScythe.java",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      }
+    ],
+    "scythe_head": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.projectile.EntityProjectileHebluLight",
+        "string": "weapon_scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "scythe_sentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_S_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_damage",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems",
+        "string": "weapon_scythe_range",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scythe",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPItems$RegistrationHandler",
+        "string": "weapon_scytheSentient",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "Lcom/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe;",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "WeaponMeleeScythe.java",
+        "matched_token": "scythe"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.item.tool.WeaponMeleeScythe",
+        "string": "com/dhanantry/scapeandrunparasites/item/tool/WeaponMeleeScythe",
+        "matched_token": "scythe"
+      }
+    ],
+    "spawn_biomass": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.blocks.SRPBlockCompendiumRegistry",
+        "string": "BiomassBlock",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.blocks.SRPBlockCompendiumRegistry",
+        "string": "bestiary.block.srparasites.biomass_block.desc",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.blocks.SRPBlockCompendiumRegistry",
+        "string": "tile.srparasites.biomass_block.name",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockBiomassBlock",
+        "string": "BlockBiomassBlock.java",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockBiomassBlock",
+        "string": "Lcom/dhanantry/scapeandrunparasites/block/BlockBiomassBlock;",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockBiomassBlock",
+        "string": "SRC_BIOMASS",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockBiomassBlock",
+        "string": "biomass",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockBiomassBlock",
+        "string": "com/dhanantry/scapeandrunparasites/block/BlockBiomassBlock",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockBiomassBlock",
+        "string": "srp_biomass_next_apply",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelBiomassPod",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelBiomassPod;",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelBiomassPod",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/monster/EntityBiomass;",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelBiomassPod",
+        "string": "ModelBiomassPod.java",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelBiomassPod",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelBiomassPod",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelBiomassPod",
+        "string": "com/dhanantry/scapeandrunparasites/entity/monster/EntityBiomass",
+        "matched_token": "biomass"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelBiomassVenkrol",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelBiomassVenkrol",
+        "matched_token": "biomass"
+      }
+    ],
+    "spawn_cloudtoxic": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.init.SRPEntities$RegistrationHandler",
+        "string": "cloudtoxic",
+        "matched_token": "cloudtoxic"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.util.config.SRPConfigMobs",
+        "string": "Mob configuration \nVersion:1.10.9\n \nEntities IDs: \nsrparasites:sim_bigspider \nsrparasites:sim_human \nsrparasites:sim_cow \nsrparasites:sim_sheep \nsrparasites:sim_wolf \nsrparasites:sim_pig \nsrparasites:sim_villager \nsrparasites:sim_adventurer \nsrparasites:sim_horse \nsrparasites:sim_bear \nsrparasites:sim_enderman \nsrparasites:sim_dragone \nsrparasites:sim_sheephead \nsrparasites:sim_wolfhead \nsrparasites:sim_cowhead \nsrparasites:sim_pighead \nsrparasites:sim_villagerhead \nsrparasites:sim_horsehead \nsrparasites:sim_humanhead \nsrparasites:sim_endermanhead \nsrparasites:sim_dragonehead \nsrparasites:sim_adventurerhead \nsrparasites:fer_bear \nsrparasites:fer_cow \nsrparasites:fer_enderman \nsrparasites:fer_horse \nsrparasites:fer_human \nsrparasites:fer_pig \nsrparasites:fer_sheep \nsrparasites:fer_villager \nsrparasites:fer_wolf \nsrparasites:hi_blaze \nsrparasites:hi_golem \nsrparasites:hi_skeleton \nsrparasites:incompleteform_small \nsrparasites:incompleteform_medium \nsrparasites:carrier_heavy \nsrparasites:carrier_light \nsrparasites:buglin \nsrparasites:carrier_flying \nsrparasites:rupter \nsrparasites:movingflesh \nsrparasites:worker \nsrparasites:mangler \nsrparasites:gnat \nsrparasites:beckon_si \nsrparasites:beckon_sii \nsrparasites:beckon_siii \nsrparasites:beckon_siv \nsrparasites:dispatcherten \nsrparasites:dispatcher_si \nsrparasites:dispatcher_sii \nsrparasites:dispatcher_siii \nsrparasites:dispatcher_siv \nsrparasites:kyphosis \nsrparasites:sentry \nsrparasites:seizer \nsrparasites:worm \nsrparasites:host \nsrparasites:hostii \nsrparasites:heed \nsrparasites:crux \nsrparasites:thrall \nsrparasites:pri_longarms \nsrparasites:pri_manducater \nsrparasites:pri_reeker \nsrparasites:pri_yelloweye \nsrparasites:pri_summoner \nsrparasites:pri_bolster \nsrparasites:pri_arachnida \nsrparasites:pri_devourer \nsrparasites:pri_tozoon \nsrparasites:pri_vermin \nsrparasites:ada_longarms \nsrparasites:ada_manducater \nsrparasites:ada_reeker \nsrparasites:ada_yelloweye \nsrparasites:ada_summoner \nsrparasites:ada_bolster \nsrparasites:ada_arachnida \nsrparasites:overseer \nsrparasites:vigilante \nsrparasites:warden \nsrparasites:bomber_light \nsrparasites:marauder \nsrparasites:monarch \nsrparasites:grunt \nsrparasites:bomber_heavy \nsrparasites:wraith \nsrparasites:bogle \nsrparasites:haunter \nsrparasites:carrier_colony \nsrparasites:succor \nsrparasites:seeker \nsrparasites:architect \nsrparasites:anc_dreadnaut \nsrparasites:anc_overlord \nsrparasites:anc_pod \nsrparasites:anc_dreadnaut_ten \nsrparasites:pullingball \nsrparasites:webball \nsrparasites:spineball \nsrparasites:nadeball \nsrparasites:salivaball \nsrparasites:ballball \nsrparasites:ancientball \nsrparasites:homming \nsrparasites:antiinfestedblock \nsrparasites:biomassball \nsrparasites:missile \nsrparasites:balltall \nsrparasites:ballmall \nsrparasites:kirin \nsrparasites:draconite \nsrparasites:orb \nsrparasites:source \nsrparasites:remain \nsrparasites:bomb \nsrparasites:cloudtoxic \nsrparasites:biomass \nsrparasites:gore \nsrparasites:tendril \nsrparasites:scent \nsrparasites:wave \nsrparasites:waveshock \nsrparasites:nade \n",
+        "matched_token": "cloudtoxic"
+      }
+    ],
+    "spawn_meteor": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "METEOR",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "meteorAngle",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "meteorEnabled",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "meteorOrbitX",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "meteorOrbitY",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "meteorRotationDeg",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "meteorSize",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "meteorX",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "meteorY",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldPreview",
+        "string": "textures/gui/worldsettings/meteor_orbit.png",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldSettings",
+        "string": "BTN_METEOR",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldSettings",
+        "string": "gui.srparasites.worldsettings.meteor",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldSettings",
+        "string": "gui.srparasites.worldsettings.meteor.off",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldSettings",
+        "string": "gui.srparasites.worldsettings.meteor.on",
+        "matched_token": "meteor"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.gui.GuiSRPWorldSettings",
+        "string": "meteorBtn",
+        "matched_token": "meteor"
+      }
+    ],
+    "spawn_orbboom": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;)Lnet/minecraft/util/ResourceLocation;",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;)Z",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;DDD)V",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;DDDFF)V",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;F)F",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;F)Z",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;FFF)V",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;FFFFFFF)V",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;Lnet/minecraft/client/renderer/culling/ICamera;DDD)Z",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbBoom;",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "Lnet/minecraft/client/renderer/entity/Render<Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbBoom;>;",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "RenderOrbBoom.java",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbBoom",
+        "matched_token": "orbboom"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "com/dhanantry/scapeandrunparasites/entity/EntityOrbBoom",
+        "matched_token": "orbboom"
+      }
+    ],
+    "spawn_orbscary": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelOrbScary",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbScary;",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelOrbScary",
+        "string": "ModelOrbScary.java",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelOrbScary",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbScary",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbBoom",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbScary",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbScary;)Lnet/minecraft/util/ResourceLocation;",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbScary;DDD)V",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbScary;DDDFF)V",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbScary;Lnet/minecraft/client/renderer/culling/ICamera;DDD)Z",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbScary;",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbScary;",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "Lnet/minecraft/client/renderer/entity/Render<Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbScary;>;",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "RenderOrbScary.java",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbScary",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbScary",
+        "matched_token": "orbscary"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbScary",
+        "string": "com/dhanantry/scapeandrunparasites/entity/EntityOrbScary",
+        "matched_token": "orbscary"
+      }
+    ],
+    "spawn_orbvoid": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelOrbVoid",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbVoid;",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelOrbVoid",
+        "string": "ModelOrbVoid.java",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelOrbVoid",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelOrbVoid",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbVoid;)Lnet/minecraft/util/ResourceLocation;",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbVoid;DDD)V",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbVoid;DDDFF)V",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbVoid;F)F",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbVoid;FFF)V",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbVoid;Lnet/minecraft/client/renderer/culling/ICamera;DDD)Z",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbVoid;",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbVoid;",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "Lnet/minecraft/client/renderer/entity/Render<Lcom/dhanantry/scapeandrunparasites/entity/EntityOrbVoid;>;",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "RenderOrbVoid.java",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderOrbVoid",
+        "matched_token": "orbvoid"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderOrbVoid",
+        "string": "com/dhanantry/scapeandrunparasites/entity/EntityOrbVoid",
+        "matched_token": "orbvoid"
+      }
+    ],
+    "spawn_remain": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.blocks.SRPBlockCompendiumRegistry",
+        "string": "InfestRemain",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.blocks.SRPBlockCompendiumRegistry",
+        "string": "bestiary.block.srparasites.infested_remain.desc",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.blocks.SRPBlockCompendiumRegistry",
+        "string": "tile.srparasites.infestremain.name",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockFogNullifier",
+        "string": "UsesRemaining",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockFogNullifier",
+        "string": "getUsesRemaining",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockFogNullifier",
+        "string": "setUsesRemaining",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockInfestedRemain",
+        "string": "BlockInfestedRemain.java",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockInfestedRemain",
+        "string": "Lcom/dhanantry/scapeandrunparasites/block/BlockInfestedRemain;",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockInfestedRemain",
+        "string": "com/dhanantry/scapeandrunparasites/block/BlockInfestedRemain",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockResiduePlants",
+        "string": "srparasites:infestedremain",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockResiduePlants",
+        "string": "srparasites:infestremain",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockThornshade",
+        "string": "canRemainOnCurrentSoil",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.PurifyMappings",
+        "string": "infestremain",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.TileEntityFogNullifier",
+        "string": "getUsesRemaining",
+        "matched_token": "remain"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.TileEntityFogNullifier",
+        "string": "usesRemaining",
+        "matched_token": "remain"
+      }
+    ],
+    "spawn_scent": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.CurrentProgressClientCache",
+        "string": "udScentLevel",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.GuiCurrentProgress",
+        "string": "bestiary.progress.term.scent",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.GuiCurrentProgress",
+        "string": "bestiary.progress.term.scent.tooltip",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.GuiCurrentProgress",
+        "string": "bestiary.progress.ud.scent",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.client.gui.GuiCurrentProgress",
+        "string": "udScentLevel",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.systems.SRPSystemsRegistry",
+        "string": "scent",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.bestiary.systems.SRPSystemsRegistry",
+        "string": "textures/gui/systems/scent.png",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockEvolutionLure",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/EntityParasiticScent;",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockEvolutionLure",
+        "string": "com/dhanantry/scapeandrunparasites/entity/EntityParasiticScent",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockEvolutionLure",
+        "string": "setScentLevel",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockEvolutionLure",
+        "string": "useScent",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.RenderScent",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/renderer/entity/RenderScent;",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.RenderScent",
+        "string": "Lnet/minecraft/client/renderer/entity/Render<Lcom/dhanantry/scapeandrunparasites/entity/EntityParasiticScent;>;",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.RenderScent",
+        "string": "RenderScent.java",
+        "matched_token": "scent"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.RenderScent",
+        "string": "com/dhanantry/scapeandrunparasites/client/renderer/entity/RenderScent",
+        "matched_token": "scent"
+      }
+    ],
+    "spawn_tendril": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockParasiteBush",
+        "string": "TENDRIL",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockParasiteBush",
+        "string": "tendril",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.block.BlockParasiteBush$EnumType",
+        "string": "TENDRIL",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilAnged",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilAnged;",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilAnged",
+        "string": "ModelTendrilAnged.java",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilAnged",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilAnged",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilBano",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilBano;",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilBano",
+        "string": "ModelTendrilBano.java",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilBano",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilBano",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilCanra",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilCanra;",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilCanra",
+        "string": "ModelTendrilCanra.java",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilCanra",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilCanra",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilDragonELW",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilDragonELW;",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilDragonELW",
+        "string": "ModelTendrilDragonELW.java",
+        "matched_token": "tendril"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.model.entity.misc.ModelTendrilDragonELW",
+        "string": "com/dhanantry/scapeandrunparasites/client/model/entity/misc/ModelTendrilDragonELW",
+        "matched_token": "tendril"
+      }
+    ],
+    "spawn_waveshock": [
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderWaveShock",
+        "string": "(Lcom/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock;)Lnet/minecraft/util/ResourceLocation;",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderWaveShock",
+        "string": "Lcom/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderWaveShock;",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderWaveShock",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock;",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderWaveShock",
+        "string": "Lnet/minecraft/client/renderer/entity/RenderLiving<Lcom/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock;>;",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderWaveShock",
+        "string": "RenderWaveShock.java",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderWaveShock",
+        "string": "com/dhanantry/scapeandrunparasites/client/renderer/entity/misc/RenderWaveShock",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.client.renderer.entity.misc.RenderWaveShock",
+        "string": "com/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.monster.EntityWaveShock",
+        "string": "EntityWaveShock.java",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.monster.EntityWaveShock",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock;",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.monster.EntityWaveShock",
+        "string": "com/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.monster.adapted.EntityShycoAdapted",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock;",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.monster.adapted.EntityShycoAdapted",
+        "string": "com/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.monster.primitive.EntityShyco",
+        "string": "Lcom/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock;",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.monster.primitive.EntityShyco",
+        "string": "com/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock",
+        "matched_token": "waveshock"
+      },
+      {
+        "class": "com.dhanantry.scapeandrunparasites.entity.monster.pure.EntityGanro",
+        "string": "com/dhanantry/scapeandrunparasites/entity/monster/EntityWaveShock",
+        "matched_token": "waveshock"
+      }
+    ]
+  }
+}

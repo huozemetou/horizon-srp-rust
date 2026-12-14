@@ -1,0 +1,19 @@
+{
+  "properties": {
+    "hardness": 1.0,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false
+  },
+  "state_properties": {
+    "axis": {
+      "type": "enum",
+      "values": [
+        "x",
+        "y",
+        "z"
+      ]
+    }
+  },
+  "template": "minecraft:oak_planks"
+}

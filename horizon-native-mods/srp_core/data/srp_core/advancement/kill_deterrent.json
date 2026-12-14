@@ -1,0 +1,77 @@
+{
+  "criteria": {
+    "k_dispatcherten": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:dispatcherten"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_kyphosis": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:kyphosis"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_seizer": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:seizer"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sentry": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sentry"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_worm": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:worm"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_deterrent.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:ada_reeker_drop"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_deterrent.title"
+    }
+  },
+  "parent": "srp_core:kill_adapted",
+  "requirements": [
+    [
+      "k_dispatcherten"
+    ],
+    [
+      "k_kyphosis"
+    ],
+    [
+      "k_seizer"
+    ],
+    [
+      "k_sentry"
+    ],
+    [
+      "k_worm"
+    ]
+  ]
+}

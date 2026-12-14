@@ -1,0 +1,2953 @@
+{
+  "flag_meaning_source": "SRPEventHandlerBus.java:1931-1955",
+  "note": "Superseded by tools/recover_entity_loot.py's per-entity tables; kept as staging evidence only.",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "chance": 0.6,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_longarms_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_longarms_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_longarms_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_longarms_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.6,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_viscera_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_viscera_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_viscera_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_viscera_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.6,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_burrower_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_burrower_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_burrower_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_burrower_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.04,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:rupter",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/rupter",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.05,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:buglin",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/buglin",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.06,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:gnat",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/gnat",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.03,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:rupter",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/rupter",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.04,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:buglin",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/buglin",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.05,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:gnat",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/gnat",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_yelloweye_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_yelloweye_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.04,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.8,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_yelloweye_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_yelloweye_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.5,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:raw_buglin",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/raw_buglin",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.01,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:rupter",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/rupter",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.001,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:rupter",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/rupter",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.003,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:sim_human",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/sim_human",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.003,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:sim_cow",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/sim_cow",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.003,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:sim_wolf",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/sim_wolf",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.01,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:rupter",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/rupter",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.005,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:grunt",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/grunt",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.03,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:rupter",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/rupter",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.03,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:buglin",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/buglin",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.7,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent1",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent1",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.6,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent1",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent1",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.3,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent1",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent1",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.3,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hijacked_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/hijacked_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.3,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent1",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent1",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.3,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hijacked_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/hijacked_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 4,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent3",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:fishlin",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/fishlin",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.3,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:vilebeefr",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/vilebeefr",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.05,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:false_apple",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/false_apple",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.05,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent2",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/lurecomponent2",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:fishlin",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/fishlin",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:vilebeefr",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/vilebeefr",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:fishlin",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/fishlin",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:false_apple",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/false_apple",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bloody_rod",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bloody_rod",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hijacked_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/hijacked_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bloody_iron_ingot",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bloody_iron_ingot",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bloody_bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bloody_bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.8,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_bolster_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_bolster_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_bolster_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_bolster_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.8,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_vermin_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_vermin_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_vermin_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_vermin_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.8,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_tozoon_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_tozoon_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_tozoon_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_tozoon_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.8,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_arachnida_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_arachnida_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_arachnida_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_arachnida_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 4,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_devourer_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_devourer_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.5,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:devourercala",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/devourercala",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.4,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_devourer_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/ada_devourer_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/bone",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.3,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:devourercala",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/devourercala",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:beckon_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/beckon_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.6,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 7,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:beckon_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/beckon_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.8,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 10,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:beckon_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/beckon_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.9,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 30,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:beckon_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/beckon_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.2,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 7,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:dispatcher_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/dispatcher_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.65,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 15,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:dispatcher_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/dispatcher_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 0.9,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 30,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:dispatcher_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/dispatcher_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 1.0,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 70,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:dispatcher_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/dispatcher_drop",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 1.0,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:false_apple",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/false_apple",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 1.0,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:trophy_boom_orb",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/trophy_boom_orb",
+      "rolls": 1
+    },
+    {
+      "conditions": [
+        {
+          "chance": 1.0,
+          "type": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:trophy_void_orb",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "srp_core:config_independent/trophy_void_orb",
+      "rolls": 1
+    },
+    {
+      "conditions": [],
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_manducater_drop",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_manducater_drop",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_summoner_drop",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_summoner_drop",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_reeker_drop",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:ada_reeker_drop",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 7,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:pearl",
+          "type": "minecraft:item",
+          "weight": 10.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 20.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:assimilated_flesh",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 70.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 60.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 40.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 7,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hive_scrap",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hive_scrap",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 7,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hive_scrap",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 7,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hive_scrap",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 70.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 7,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hive_scrap",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent5",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 7,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:hive_scrap",
+          "type": "minecraft:item",
+          "weight": 80.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 3,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent4",
+          "type": "minecraft:item",
+          "weight": 30.0
+        },
+        {
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item",
+          "weight": 40.0
+        }
+      ],
+      "name": "srp_core:config_choose_one",
+      "rolls": 1
+    }
+  ],
+  "source": "SRPConfigMobs String[] loot spec (reference/spec/loot.json config_loot_entries)",
+  "status": "superseded_by_per_entity_tables",
+  "type": "minecraft:entity"
+}

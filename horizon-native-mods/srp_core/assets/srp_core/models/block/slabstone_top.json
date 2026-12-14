@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/upper_slab",
+  "textures": {
+    "particle": "srp_core:block/parasiterubble_stone",
+    "bottom": "srp_core:block/parasiterubble_stone",
+    "top": "srp_core:block/parasiterubble_stone",
+    "side": "srp_core:block/parasiterubble_stone"
+  }
+}

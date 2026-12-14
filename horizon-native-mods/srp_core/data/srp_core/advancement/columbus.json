@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.columbus.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:potion_columbus_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.columbus.title"
+    }
+  },
+  "parent": "srp_core:cut_roots"
+}

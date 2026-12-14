@@ -1,0 +1,37 @@
+# Build artifacts
+/target/
+/**/target/
+/deps/
+/.horizon/
+/bin/
+/host/
+/_build/
+*.dylib
+*.so
+*.dll
+*.rlib
+*.rmeta
+
+# Runtime / smoke
+/smoke-game*/
+/smoke*.log
+/smoke-*.log
+*.log
+srp_core_state.txt
+
+# Local client/runtime copies
+/horizon-client*
+/*.bak*
+/native/
+/horizon-prebuilt.json
+
+# OS/editor
+.DS_Store
+._*
+__pycache__/
+*.pyc
+
+# Generated jars/zips (keep source)
+
+# Large binaries
+*.jar

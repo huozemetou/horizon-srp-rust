@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=top,variant=stone": {
+      "model": "srp_core:block/slabstone_top"
+    },
+    "half=bottom,variant=stone": {
+      "model": "srp_core:block/slabstone_bottom"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "forge_marker": 1,
+  "variants": {
+    "": {
+      "model": "srp_core:block/bloodyice"
+    }
+  }
+}

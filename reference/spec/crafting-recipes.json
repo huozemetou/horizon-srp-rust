@@ -1,0 +1,735 @@
+{
+  "generator": "tools/recover_crafting_recipes.py",
+  "landed": [
+    "ada_vemin_to_slimeball",
+    "ada_viscera_to_string",
+    "alveoli_from_solid_alveoli_block",
+    "ashen_glass_pane",
+    "assimilated_blossom_potted",
+    "assimilated_blossom_potted_infested",
+    "assimilated_jack_o_lantern",
+    "assimilated_pumpkin",
+    "assimilated_reed_to_paper",
+    "assimilated_reed_to_sticks",
+    "assimilated_reed_to_sugar",
+    "biomass_block",
+    "bloody_glass_pane",
+    "brucewood_button",
+    "bruisewood_bookshelf",
+    "bruisewood_fence",
+    "bruisewood_ladder",
+    "bruisewood_plank_slab_from_brusewood_planks",
+    "bruisewood_plank_stairs",
+    "bruisewood_plank_wall",
+    "brusewood_door",
+    "brusewood_pressure_plate",
+    "brusewood_trapdoor",
+    "consumed_bookshelf",
+    "consumed_button",
+    "consumed_door",
+    "consumed_fence",
+    "consumed_ladder",
+    "consumed_plank_slab_from_consumed_planks",
+    "consumed_plank_wall",
+    "consumed_planks_stairs",
+    "consumed_pot",
+    "consumed_pressure_plate",
+    "consumed_trapdoor",
+    "consumed_workbench",
+    "cooked_flesh_bookshelf",
+    "cooked_flesh_button",
+    "cooked_flesh_fence_from_cooked_flesh_planks",
+    "cooked_flesh_ladder",
+    "cooked_flesh_planks_from_cooked_flesh",
+    "cooked_flesh_pressure_plate",
+    "cooked_flesh_slab_from_cooked_flesh_planks",
+    "cooked_flesh_stairs_from_cooked_flesh_planks",
+    "driedten",
+    "evclock",
+    "flesh_bookshelf",
+    "flesh_button",
+    "flesh_fence_from_flesh_planks",
+    "flesh_ladder",
+    "flesh_pressure_plate",
+    "flesh_slab_from_flesh_planks",
+    "flesh_stairs_from_flesh_planks",
+    "goth_bookshelf",
+    "goth_button",
+    "goth_door",
+    "goth_fence",
+    "goth_ladder",
+    "goth_plank_slab_from_goth_planks",
+    "goth_plank_wall",
+    "goth_planks_stairs",
+    "goth_pressure_plate",
+    "gothshroom_to_purple_dye",
+    "hardbone",
+    "harlequinn_glass_pane",
+    "harleskinn_fence",
+    "harleskinn_slab_from_harleskinn_block",
+    "harleskinn_stairs",
+    "hijacked_iron_axe",
+    "hijacked_iron_boots",
+    "hijacked_iron_chestpiece",
+    "hijacked_iron_helmet",
+    "hijacked_iron_hoe",
+    "hijacked_iron_leggings",
+    "hijacked_iron_pickaxe",
+    "hijacked_iron_shovel",
+    "hijacked_iron_sword",
+    "inf_ss_chiseled",
+    "inf_ss_cut",
+    "infblade",
+    "infested_bonemeal_from_ada_yelloweye_drop",
+    "infested_bonemeal_from_hardened_bone_handle",
+    "infested_bonemeal_from_srp_bone",
+    "infested_bookshelf",
+    "infested_button",
+    "infested_cobblestone_slab_from_infested_cobblestone",
+    "infested_column_from_polished",
+    "infested_dirt_slab_from_infested_stain",
+    "infested_fence",
+    "infested_furnace",
+    "infested_furnace_cobblestone",
+    "infested_glass_pane",
+    "infested_ladder",
+    "infested_plank_slab_from_infested_planks",
+    "infested_plank_wall",
+    "infested_planks_stairs",
+    "infested_polished_stone_bricks_stairs",
+    "infested_pot",
+    "infested_pressure_plate",
+    "infested_sandstone_slab_from_inf_ss",
+    "infested_sandstone_stairs",
+    "infested_sandstone_wall",
+    "infested_stone_brick_slab_from_infested_stone_bricks",
+    "infested_stone_brick_wall",
+    "infested_stone_bricks_stairs",
+    "infested_stone_slab_from_infested_rubble",
+    "infested_stone_stairs",
+    "infested_terracotta_from_clay",
+    "infested_terracotta_slab_from_infested_terracotta",
+    "infested_trunk_to_planks",
+    "infested_workbench",
+    "infestedrubble_wall",
+    "infestedstain_wall",
+    "levelclock",
+    "livingcore",
+    "locks_block_slab_from_locs_block",
+    "module_adapted",
+    "module_ancient",
+    "module_assimara",
+    "module_assimilated",
+    "module_base_from_glass",
+    "module_crude",
+    "module_derived",
+    "module_desmoid",
+    "module_dislodgement",
+    "module_eschar",
+    "module_feral",
+    "module_hijacked",
+    "module_ideal",
+    "module_inborn",
+    "module_nexus",
+    "module_origin",
+    "module_phase",
+    "module_preeminent",
+    "module_primitive",
+    "module_pure",
+    "module_resistance",
+    "module_vector",
+    "moody_glass_pane",
+    "node_redstone_lamp",
+    "organ_synth_lurecomponent2_glass",
+    "organ_synth_lurecomponent3_glass",
+    "organ_synth_lurecomponent4_glass",
+    "organ_synth_lurecomponent5_glass",
+    "parasitestain_dirtstairs",
+    "parasitic_colony_core_slab_from_colonyheart",
+    "poland_skin_slab_from_poland_skin_block",
+    "polished_infested_stone_slab_from_infested_stone_polished",
+    "polished_infested_stone_wall",
+    "quench",
+    "relay_middle",
+    "relay_roof",
+    "residue_block_from_infestremain",
+    "residue_brick_slab_from_residue_bricks",
+    "residue_bricks_from_residue_block",
+    "residue_stairs_from_residue_bricks",
+    "residue_stairs_from_residue_bricks_mirrored",
+    "residue_wall_from_residue_bricks",
+    "semiorganic_block",
+    "semiorganic_block_undo",
+    "sepia_glass_pane",
+    "shrouded_glass_pane",
+    "solid_alveoli_block",
+    "srp_field_guide",
+    "tissue_spike_from_glass",
+    "venkrol_boots",
+    "vileshell",
+    "waxe",
+    "wbow",
+    "wcleaver",
+    "weapon_lance",
+    "weapon_maul",
+    "wscythe",
+    "wsword"
+  ],
+  "landed_count": 173,
+  "reference": "SRParasites 1.10.9 (Forge 1.12.2) assets/srparasites/recipes",
+  "reference_count": 283,
+  "schema": 1,
+  "skipped": [
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "assimilated_blossom",
+      "type": "minecraft:crafting_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "bough",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "bowls_from_parasite_wood",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "brusewood_planks_from_parasitetrunk",
+      "type": "minecraft:crafting_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "canisterbag",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "chest_from_parasite_wood",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "consumed_planks_from_parasiterubble",
+      "type": "minecraft:crafting_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "dead_head_plank_slab_from_parasiteplank",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "deadhead_bookshelf",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "deadhead_button",
+      "type": "minecraft:crafting_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "deadhead_fence",
+      "type": "forge:ore_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "deadhead_ladder",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "deadhead_plank_stairs",
+      "type": "forge:ore_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "deadhead_pressure_plate",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "dermoid_cyst",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_black",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_blue",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_brown",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_cyan",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_gray",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_green",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_light_blue",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_light_gray",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_lime",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_magenta",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_orange",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_pink",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_purple",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_red",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_white",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "esca_bulb_yellow",
+      "type": "forge:ore_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "flesh_planks_from_parasitestain",
+      "type": "minecraft:crafting_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "fog_nullifier",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "fortified_bone_block",
+      "type": "forge:ore_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "frost_weathered_stone_slab_from_parasiterubble_13",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "frost_weathered_stone_stairs",
+      "type": "forge:ore_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "infuser_furnace",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "lureblock",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "lureblock2",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "lureblock3",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "lureblock4",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "lureblock5",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "lureblock6",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "module_base_from_stained_glass",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "module_deterrent",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "organ_synth_lurecomponent2_stained_glass",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "organ_synth_lurecomponent3_stained_glass",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "organ_synth_lurecomponent4_stained_glass",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "organ_synth_lurecomponent5_stained_glass",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitebush_from_glass_and_planks",
+      "type": "forge:ore_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitecanister_bag_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiteplank_deadhead_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiteplank_from_parasitetrunk_variant4",
+      "type": "minecraft:crafting_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_13_to_9_bricks",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_bonestairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_bricks_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_bricksstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_flesh_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_fleshstairs",
+      "type": "forge:ore_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_fungusstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_metal_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_metalstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_obsidianstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_stonedebrisstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_stonestairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_weathb_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_weathbc_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_weathfs_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubble_woodstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubbledense_biome_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubbledense_biomestairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubbledense_colony_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubbledense_colonystairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasiterubbledense_wallstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitestain_feelerstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitestain_flesh_wall",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitestain_fleshstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitestain_from_parasitetrunk_2",
+      "type": "minecraft:crafting_shapeless"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitestain_mudstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitetrunk_ballstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitetrunk_plantstairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitetrunk_treestairs",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "parasitic_compressed_colony_stone_slab_from_parasiterubbledense_2",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "purifierblock",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "reinforced_hivestone_slab_from_parasiterubbledense_1",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "relay_base",
+      "type": "forge:ore_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "sac_of_flesh_slab_from_parasitecanister",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_0",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_1",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_2",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_3",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_4",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_5",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_6",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_7",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasiterubble_8",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasitestain_0",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasitestain_1",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasitestain_2",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasitestain_3",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasitestain_4",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasitestain_5",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "slab_parasitestain_6",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "sticks_from_parasite_wood",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "tissue_spike_from_stained_glass",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "weathered_bricks_slab_from_parasiterubble_9",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "weathered_cobblestone_slab_from_parasiterubble_11",
+      "type": "minecraft:crafting_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "wheathered_bricks_stairs",
+      "type": "forge:ore_shaped"
+    },
+    {
+      "reason": "unresolvable ingredient/result/metadata/ore",
+      "recipe": "wheathered_cobblestone_stairs",
+      "type": "forge:ore_shaped"
+    }
+  ],
+  "skipped_count": 110
+}

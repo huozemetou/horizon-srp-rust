@@ -1,0 +1,132 @@
+{
+  "criteria": {
+    "k_sim_adventurerhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_adventurerhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_cowhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_cowhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_dragonehead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_dragonehead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_endermanhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_endermanhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_horsehead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_horsehead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_humanhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_humanhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_pighead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_pighead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_sheephead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_sheephead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_villagerhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_villagerhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_wolfhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_wolfhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.beheaded.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:assimilated_flesh"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.beheaded.title"
+    }
+  },
+  "parent": "srp_core:kill_inborn",
+  "requirements": [
+    [
+      "k_sim_adventurerhead"
+    ],
+    [
+      "k_sim_cowhead"
+    ],
+    [
+      "k_sim_dragonehead"
+    ],
+    [
+      "k_sim_endermanhead"
+    ],
+    [
+      "k_sim_horsehead"
+    ],
+    [
+      "k_sim_humanhead"
+    ],
+    [
+      "k_sim_pighead"
+    ],
+    [
+      "k_sim_sheephead"
+    ],
+    [
+      "k_sim_villagerhead"
+    ],
+    [
+      "k_sim_wolfhead"
+    ]
+  ]
+}

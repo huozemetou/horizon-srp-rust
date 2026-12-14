@@ -1,0 +1,15 @@
+{
+  "key": {
+    "P": "srp_core:goth_planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "PSP",
+    "PSP"
+  ],
+  "result": {
+    "count": 3,
+    "id": "srp_core:goth_fence"
+  },
+  "type": "minecraft:crafting_shaped"
+}

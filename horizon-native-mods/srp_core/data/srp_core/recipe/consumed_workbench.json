@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": "srp_core:consumed_planks"
+  },
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:consumed_workbench"
+  },
+  "type": "minecraft:crafting_shaped"
+}

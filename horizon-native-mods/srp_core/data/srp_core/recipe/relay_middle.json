@@ -1,0 +1,17 @@
+{
+  "key": {
+    "O": "srp_core:organ_synth",
+    "R": "minecraft:repeater",
+    "X": "srp_core:semiorganic_ingot"
+  },
+  "pattern": [
+    "XRX",
+    "XOX",
+    "XXX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:relay_middle"
+  },
+  "type": "minecraft:crafting_shaped"
+}

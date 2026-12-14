@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=dirt": [
+      {
+        "model": "srp_core:block/parasitestain_dirt"
+      },
+      {
+        "model": "srp_core:block/parasitestain_dirt",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_dirt",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_dirt",
+        "y": 270
+      }
+    ]
+  }
+}

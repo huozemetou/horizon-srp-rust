@@ -1,0 +1,286 @@
+{
+  "schema": "srp-goal-taxonomy/1",
+  "source": "SRP 1.10.9 / MC 1.12.2 decompiled + /tmp/srp-ref/spec/entities.json",
+  "entity_goal_lists": 125,
+  "goal_references": 734,
+  "distinct_java_goal_classes": 44,
+  "intents": {
+    "melee": {
+      "reference_class_count": 9,
+      "reference_goal_refs": 173,
+      "classes": [
+        {
+          "class": "EntityAIAttackMeleeStatus",
+          "references": 62
+        },
+        {
+          "class": "EntityAISkill",
+          "references": 40
+        },
+        {
+          "class": "EntityAIFlightAttack",
+          "references": 19
+        },
+        {
+          "class": "EntityAIAttackMeleeStatusAOE",
+          "references": 17
+        },
+        {
+          "class": "EntityAIAttackMeleeRangeSwitch",
+          "references": 15
+        },
+        {
+          "class": "EntityAIAttackMelee",
+          "references": 7
+        },
+        {
+          "class": "EntityAIAttackMeleeNotGround",
+          "references": 5
+        },
+        {
+          "class": "EntityAIAttackSwell",
+          "references": 4
+        },
+        {
+          "class": "EntityAIDodAttack",
+          "references": 4
+        }
+      ],
+      "status": "supported (slice 1)",
+      "horizon": "Goal + GoalContext + ServerHost::living_hurt via GoalSignal queue"
+    },
+    "leap": {
+      "reference_class_count": 4,
+      "reference_goal_refs": 55,
+      "classes": [
+        {
+          "class": "EntityAIWaterLeapAtTargetStatus",
+          "references": 31
+        },
+        {
+          "class": "EntityAILeapAtTarget",
+          "references": 14
+        },
+        {
+          "class": "AIChargeAttack",
+          "references": 9
+        },
+        {
+          "class": "EntityAIKirinBlink",
+          "references": 1
+        }
+      ],
+      "status": "partial",
+      "horizon": "GoalContext::jump + move_to; no per-species leap tuning API"
+    },
+    "ranged": {
+      "reference_class_count": 5,
+      "reference_goal_refs": 31,
+      "classes": [
+        {
+          "class": "EntityAIAttackRangedStatus",
+          "references": 12
+        },
+        {
+          "class": "EntityAIAttackProjectile",
+          "references": 11
+        },
+        {
+          "class": "AIBomb",
+          "references": 4
+        },
+        {
+          "class": "AIFireballAttack",
+          "references": 3
+        },
+        {
+          "class": "EntityAIDiveBomb",
+          "references": 1
+        }
+      ],
+      "status": "partial (slice 1)",
+      "horizon": "ServerHost::spawn_projectile_from_rotation with Identifier + ItemStack; custom flight/hit logic unavailable"
+    },
+    "dig": {
+      "reference_class_count": 0,
+      "reference_goal_refs": 0,
+      "classes": [],
+      "status": "unsupported",
+      "horizon": "no path-digging / block-break goal API in GoalContext"
+    },
+    "climb": {
+      "reference_class_count": 0,
+      "reference_goal_refs": 0,
+      "classes": [],
+      "status": "unsupported",
+      "horizon": "no climbable-block movement goal API"
+    },
+    "breed": {
+      "reference_class_count": 0,
+      "reference_goal_refs": 0,
+      "classes": [],
+      "status": "unsupported",
+      "horizon": "no breed goal API or breeding state in GoalContext"
+    },
+    "wander": {
+      "reference_class_count": 8,
+      "reference_goal_refs": 136,
+      "classes": [
+        {
+          "class": "EntityAISwimmingDiving",
+          "references": 55
+        },
+        {
+          "class": "EntityAISwimming",
+          "references": 30
+        },
+        {
+          "class": "AIMoveRandom",
+          "references": 22
+        },
+        {
+          "class": "EntityAIFlightLimits",
+          "references": 21
+        },
+        {
+          "class": "EntityAIFollowBodies",
+          "references": 5
+        },
+        {
+          "class": "EntityAICircleGroup",
+          "references": 1
+        },
+        {
+          "class": "EntityAIOpenDoor",
+          "references": 1
+        },
+        {
+          "class": "EntityAIParasiteFollow",
+          "references": 1
+        }
+      ],
+      "status": "partial",
+      "horizon": "GoalContext::move_to; no vanilla WanderGoal exposed to mods"
+    },
+    "look": {
+      "reference_class_count": 1,
+      "reference_goal_refs": 66,
+      "classes": [
+        {
+          "class": "EntityAILookIdle",
+          "references": 66
+        }
+      ],
+      "status": "supported",
+      "horizon": "GoalContext::look_at"
+    },
+    "hurt-by": {
+      "reference_class_count": 1,
+      "reference_goal_refs": 119,
+      "classes": [
+        {
+          "class": "EntityAIHurtByTarget",
+          "references": 119
+        }
+      ],
+      "status": "supported (slice 1)",
+      "horizon": "LivingDamagePreEvent -> GoalSignal -> ServerHost::mob_set_target"
+    },
+    "target": {
+      "reference_class_count": 3,
+      "reference_goal_refs": 89,
+      "classes": [
+        {
+          "class": "EntityAIGetFollowers",
+          "references": 41
+        },
+        {
+          "class": "EntityAINearestAttackableTargetStatus",
+          "references": 37
+        },
+        {
+          "class": "EntityAINearestAttackableTarget",
+          "references": 11
+        }
+      ],
+      "status": "partial",
+      "horizon": "GoalContext::set_target; missing GoalContext::attack_target read (only BehaviorContext has it)"
+    },
+    "summon": {
+      "reference_class_count": 2,
+      "reference_goal_refs": 3,
+      "classes": [
+        {
+          "class": "EntityAIAncientSummon",
+          "references": 2
+        },
+        {
+          "class": "EntityAIAirVomitSummon",
+          "references": 1
+        }
+      ],
+      "status": "unsupported",
+      "horizon": "no summon hook in GoalContext; ServerHost::summon only via signal queue"
+    },
+    "infect": {
+      "reference_class_count": 6,
+      "reference_goal_refs": 24,
+      "classes": [
+        {
+          "class": "EntityAINexusGrow",
+          "references": 9
+        },
+        {
+          "class": "EntityAIBlockResidue",
+          "references": 7
+        },
+        {
+          "class": "EntityAIBlockInfest",
+          "references": 3
+        },
+        {
+          "class": "EntityAIGiveEffectsArea",
+          "references": 3
+        },
+        {
+          "class": "EntityAILeshCombine",
+          "references": 1
+        },
+        {
+          "class": "EntityAIMudoInfest",
+          "references": 1
+        }
+      ],
+      "status": "unsupported",
+      "horizon": "missing goal-context block write; only ServerHost signal-queue set_block path"
+    },
+    "flee": {
+      "reference_class_count": 5,
+      "reference_goal_refs": 38,
+      "classes": [
+        {
+          "class": "EntityAIEvade",
+          "references": 11
+        },
+        {
+          "class": "EntityAIAvoidEntityStatus",
+          "references": 10
+        },
+        {
+          "class": "EntityAIAvoidOrAttack",
+          "references": 10
+        },
+        {
+          "class": "EntityAIEvadeDash",
+          "references": 5
+        },
+        {
+          "class": "EntityAIAvoidEntity",
+          "references": 2
+        }
+      ],
+      "status": "partial",
+      "horizon": "GoalContext::move_to/stop_navigation; no explicit panic API"
+    }
+  }
+}

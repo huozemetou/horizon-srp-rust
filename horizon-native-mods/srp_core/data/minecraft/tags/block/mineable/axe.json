@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    "srp_core:bruisewood_plank_slab",
+    "srp_core:bruisewood_plank_slab_double",
+    "srp_core:consumed_plank_slab",
+    "srp_core:consumed_plank_slab_double",
+    "srp_core:cooked_flesh_slab",
+    "srp_core:dead_head_plank_slab",
+    "srp_core:dead_head_plank_slab_double",
+    "srp_core:flesh_slab",
+    "srp_core:goth_plank_slab",
+    "srp_core:goth_plank_slab_double",
+    "srp_core:harleskinn_slab",
+    "srp_core:infested_cactus",
+    "srp_core:infested_plank_slab",
+    "srp_core:infestedtrunk",
+    "srp_core:locs_block_slab",
+    "srp_core:locs_block_slab_double",
+    "srp_core:parasiteplank_deadhead",
+    "srp_core:parasiteplank_deadheads",
+    "srp_core:parasitethin",
+    "srp_core:parasitetrunk_ball",
+    "srp_core:parasitetrunk_circle",
+    "srp_core:parasitetrunk_deadhead",
+    "srp_core:parasitetrunk_plant",
+    "srp_core:parasitetrunk_tree",
+    "srp_core:poland_skin_slab",
+    "srp_core:poland_skin_slab_double",
+    "srp_core:sac_of_flesh_slab",
+    "srp_core:sac_of_flesh_slab_double"
+  ]
+}

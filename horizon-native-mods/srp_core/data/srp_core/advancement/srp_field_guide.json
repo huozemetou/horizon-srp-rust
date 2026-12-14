@@ -1,0 +1,36 @@
+{
+  "criteria": {
+    "has_book": {
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:book"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_flesh": {
+      "conditions": {
+        "items": [
+          {
+            "item": "srp_core:assimilated_flesh"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_book",
+      "has_flesh"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "srp_core:srp_field_guide"
+    ]
+  }
+}

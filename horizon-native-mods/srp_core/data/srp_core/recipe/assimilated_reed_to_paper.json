@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    "srp_core:assimilated_reed",
+    "srp_core:assimilated_reed",
+    "srp_core:assimilated_reed"
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:paper"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

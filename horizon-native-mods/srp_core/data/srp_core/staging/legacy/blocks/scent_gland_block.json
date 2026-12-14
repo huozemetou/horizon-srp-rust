@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:honey_block",
+  "properties": {
+    "hardness": 0.2
+  }
+}

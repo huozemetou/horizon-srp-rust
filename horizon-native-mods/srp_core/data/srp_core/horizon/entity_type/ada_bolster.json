@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 35.0,
+    "minecraft:movement_speed": 0.22,
+    "minecraft:attack_damage": 6.0
+  },
+  "model": "srp_core:monster/banoa",
+  "texture": "srp_core:entity/monster/banoa",
+  "sounds": {
+    "ambient": "srp_core:azetmo.growl",
+    "hurt": "srp_core:azetmo.hurt",
+    "death": "srp_core:azetmo.death"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/infestedrubble"
+  },
+  "variants": {
+    "stage=0": [
+      {
+        "model": "srp_core:block/infestedrubble"
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 270
+      }
+    ],
+    "stage=1": [
+      {
+        "model": "srp_core:block/infestedrubble"
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 270
+      }
+    ],
+    "stage=2": [
+      {
+        "model": "srp_core:block/infestedrubble"
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 270
+      }
+    ],
+    "stage=3": [
+      {
+        "model": "srp_core:block/infestedrubble"
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 270
+      }
+    ],
+    "stage=4": [
+      {
+        "model": "srp_core:block/infestedrubble"
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 270
+      }
+    ],
+    "stage=5": [
+      {
+        "model": "srp_core:block/infestedrubble"
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedrubble",
+        "y": 270
+      }
+    ]
+  }
+}

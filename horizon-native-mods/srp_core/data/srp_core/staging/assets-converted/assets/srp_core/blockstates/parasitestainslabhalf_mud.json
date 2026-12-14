@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=top,variant=mud": {
+      "model": "srp_core:block/slabmud_top"
+    },
+    "half=bottom,variant=mud": {
+      "model": "srp_core:block/slabmud_bottom"
+    }
+  }
+}

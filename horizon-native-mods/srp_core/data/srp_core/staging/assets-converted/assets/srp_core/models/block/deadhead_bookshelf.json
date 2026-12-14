@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "srp_core:block/parasiteplank_deadhead",
+    "side": "srp_core:block/deadhead_bookshelf"
+  }
+}

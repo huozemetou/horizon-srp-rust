@@ -1,0 +1,136 @@
+{
+  "blocks_count": 423,
+  "bytes": 1786,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:dh_village_blacksmith",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "weathfs"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "weathb"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "y",
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "srparasites:parasiteplank",
+      "Properties": {
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "weathbc"
+      }
+    },
+    {
+      "Name": "srparasites:weathered_cobblestone_slab_double",
+      "Properties": {
+        "half": "top",
+        "variant": "default"
+      }
+    },
+    {
+      "Name": "minecraft:chest",
+      "Properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "Name": "srparasites:infested_furnace",
+      "Properties": {
+        "facing": "south",
+        "lit": "false"
+      }
+    },
+    {
+      "Name": "srparasites:shrouded_glass_pane",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:weathered_cobblestone_slab",
+      "Properties": {
+        "half": "bottom",
+        "variant": "default"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_plank_stairs",
+      "Properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "minecraft:air",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:deadhead_plank_stairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_fence",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_pressure_plate",
+      "Properties": {
+        "powered": "false"
+      }
+    },
+    {
+      "Name": "srparasites:frost_weathered_stone_stairs",
+      "Properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    }
+  ],
+  "size": [
+    10,
+    6,
+    8
+  ],
+  "source_path": "assets/srparasites/structures/dh_village_blacksmith.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "variant=lap": [
+      {
+        "model": "srp_core:block/infestedore_lap"
+      },
+      {
+        "model": "srp_core:block/infestedore_lap"
+      },
+      {
+        "model": "srp_core:block/infestedore_lap"
+      },
+      {
+        "model": "srp_core:block/infestedore_lap"
+      }
+    ]
+  }
+}

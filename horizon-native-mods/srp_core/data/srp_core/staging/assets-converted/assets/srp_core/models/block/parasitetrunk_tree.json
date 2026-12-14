@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "particle": "srp_core:block/parasitetrunk_tree",
+    "end": "srp_core:block/parasitetrunk_tree",
+    "side": "srp_core:block/parasitetrunk_tree_side"
+  }
+}

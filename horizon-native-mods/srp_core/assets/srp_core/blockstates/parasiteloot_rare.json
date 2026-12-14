@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=rare": [
+      {
+        "model": "srp_core:block/parasiteloot_rare"
+      },
+      {
+        "model": "srp_core:block/parasiteloot_rare",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiteloot_rare",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiteloot_rare",
+        "y": 270
+      }
+    ]
+  }
+}

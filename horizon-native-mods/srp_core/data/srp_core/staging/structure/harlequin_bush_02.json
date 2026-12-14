@@ -1,0 +1,39 @@
+{
+  "blocks_count": 4,
+  "bytes": 245,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:harlequin_bush_02",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:hair_follicle_block",
+      "Properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "Name": "srparasites:alveoli",
+      "Properties": {
+        "active": "true",
+        "depleted": "false"
+      }
+    }
+  ],
+  "size": [
+    2,
+    2,
+    2
+  ],
+  "source_path": "assets/srparasites/structures/harlequin_bush_02.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

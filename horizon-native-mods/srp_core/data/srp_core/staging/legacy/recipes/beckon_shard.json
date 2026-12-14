@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "srp_core:beckon_essence",
+    "srp_core:parasitic_essence"
+  ],
+  "result": {
+    "id": "srp_core:beckon_shard",
+    "count": 2
+  }
+}

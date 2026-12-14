@@ -1,0 +1,53 @@
+{
+  "forge_marker": 1,
+  "variants": {
+    "level=15": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=14": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=13": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=12": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=11": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=10": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=9": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=8": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=7": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=6": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=5": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=4": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=3": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=2": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=1": {
+      "model": "srp_core:block/deadblood"
+    },
+    "level=0": {
+      "model": "srp_core:block/deadblood"
+    }
+  }
+}

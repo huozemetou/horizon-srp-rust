@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 80.0,
+    "minecraft:movement_speed": 0.27,
+    "minecraft:attack_damage": 25.0
+  },
+  "model": "srp_core:monster/ganro",
+  "texture": "srp_core:entity/monster/ganro",
+  "sounds": {
+    "ambient": "srp_core:ganro.growl",
+    "hurt": "srp_core:ganro.hurt",
+    "death": "srp_core:ganro.death"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "srp_core:parasitic_chitin",
+    "srp_core:parasitic_chitin",
+    "srp_core:parasitic_chitin",
+    "srp_core:parasitic_chitin"
+  ],
+  "result": {
+    "id": "srp_core:hardened_chitin",
+    "count": 1
+  }
+}

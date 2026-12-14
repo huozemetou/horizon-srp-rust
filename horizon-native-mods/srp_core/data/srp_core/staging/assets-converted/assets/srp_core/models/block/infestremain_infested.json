@@ -1,0 +1,6 @@
+{
+  "parent": "srp_core:block/infestremain",
+  "textures": {
+    "all": "srp_core:block/infestremain_infestedvariant"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "srp_core:block/brucewood_planks"
+  }
+}

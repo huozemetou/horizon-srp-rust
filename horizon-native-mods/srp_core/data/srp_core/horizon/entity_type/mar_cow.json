@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 38.0,
+    "minecraft:movement_speed": 0.2,
+    "minecraft:attack_damage": 15.0
+  },
+  "model": "srp_core:monster/specow",
+  "texture": "srp_core:entity/monster/specow",
+  "sounds": {
+    "ambient": "srp_core:infectedcow.growl",
+    "hurt": "srp_core:infectedcow.hurt",
+    "death": "srp_core:infectedcow.death"
+  }
+}

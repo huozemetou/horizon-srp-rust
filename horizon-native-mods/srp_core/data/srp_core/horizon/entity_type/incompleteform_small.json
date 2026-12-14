@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 9.0,
+    "minecraft:movement_speed": 0.12,
+    "minecraft:attack_damage": 8.0
+  },
+  "model": "srp_core:monster/inhoos",
+  "texture": "srp_core:entity/monster/inhoos",
+  "sounds": {
+    "ambient": "srp_core:inhoos.growl",
+    "hurt": "srp_core:inhoos.hurt",
+    "death": "srp_core:inhoos.death"
+  }
+}

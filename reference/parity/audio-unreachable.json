@@ -1,0 +1,687 @@
+{
+  "schema": "srp-core.audio-unreachable.v2",
+  "excluded_stale_refs": [
+    {
+      "sound": "srparasites:primitive/tozoon/hurt1",
+      "jar_ogg_path": "assets/srparasites/sounds/primitive/tozoon/hurt1.ogg",
+      "jar_entry_exists": false,
+      "events": [
+        "wymo.hurt"
+      ],
+      "reason": "jar event ref with no ogg entry anywhere in jar; kept in live sounds.json, excluded from inventory/unreachable rows"
+    },
+    {
+      "sound": "srparasites:primitive/tozoon/hurt2",
+      "jar_ogg_path": "assets/srparasites/sounds/primitive/tozoon/hurt2.ogg",
+      "jar_entry_exists": false,
+      "events": [
+        "wymo.hurt"
+      ],
+      "reason": "jar event ref with no ogg entry anywhere in jar; kept in live sounds.json, excluded from inventory/unreachable rows"
+    },
+    {
+      "sound": "srparasites:primitive/tozoon/hurt3",
+      "jar_ogg_path": "assets/srparasites/sounds/primitive/tozoon/hurt3.ogg",
+      "jar_entry_exists": false,
+      "events": [
+        "wymo.hurt"
+      ],
+      "reason": "jar event ref with no ogg entry anywhere in jar; kept in live sounds.json, excluded from inventory/unreachable rows"
+    },
+    {
+      "sound": "srparasites:primitive/tozoon/idle1",
+      "jar_ogg_path": "assets/srparasites/sounds/primitive/tozoon/idle1.ogg",
+      "jar_entry_exists": false,
+      "events": [
+        "wymo.growl"
+      ],
+      "reason": "jar event ref with no ogg entry anywhere in jar; kept in live sounds.json, excluded from inventory/unreachable rows"
+    },
+    {
+      "sound": "srparasites:primitive/tozoon/idle2",
+      "jar_ogg_path": "assets/srparasites/sounds/primitive/tozoon/idle2.ogg",
+      "jar_entry_exists": false,
+      "events": [
+        "wymo.growl"
+      ],
+      "reason": "jar event ref with no ogg entry anywhere in jar; kept in live sounds.json, excluded from inventory/unreachable rows"
+    },
+    {
+      "sound": "srparasites:primitive/tozoon/idle3",
+      "jar_ogg_path": "assets/srparasites/sounds/primitive/tozoon/idle3.ogg",
+      "jar_entry_exists": false,
+      "events": [
+        "wymo.growl"
+      ],
+      "reason": "jar event ref with no ogg entry anywhere in jar; kept in live sounds.json, excluded from inventory/unreachable rows"
+    }
+  ],
+  "jar": {
+    "path": "/Users/guish/horizon-local/player-game/native/horizon-srp/reference/SRParasites-1.10.9.jar",
+    "sha256": "91051446401d0a7f346f53fc5f3f07658d4b8b36d22f19f4dfefae511a52f37b",
+    "status": "present"
+  },
+  "summary": {
+    "unique_ogg": 811,
+    "present_in_jar": 785,
+    "missing_in_jar": 26,
+    "unreachable_count": 26,
+    "unreachable_none": 25,
+    "unreachable_ambiguous": 1,
+    "no_jar_sounds_entry": 0
+  },
+  "rows": [
+    {
+      "path": "assets/srp_core/sounds/ada_burrower_death.ogg",
+      "sound": "srp_core:ada_burrower_death",
+      "events_referencing": [
+        "azaa.death"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "azaa.death": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:ada_burrower_death"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/ada_burrower_hurt_1.ogg",
+      "sound": "srp_core:ada_burrower_hurt_1",
+      "events_referencing": [
+        "azaa.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "azaa.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:ada_burrower_hurt_1",
+            "srparasites:ada_burrower_hurt_2",
+            "srparasites:ada_burrower_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/ada_burrower_hurt_2.ogg",
+      "sound": "srp_core:ada_burrower_hurt_2",
+      "events_referencing": [
+        "azaa.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "azaa.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:ada_burrower_hurt_1",
+            "srparasites:ada_burrower_hurt_2",
+            "srparasites:ada_burrower_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/ada_burrower_hurt_3.ogg",
+      "sound": "srp_core:ada_burrower_hurt_3",
+      "events_referencing": [
+        "azaa.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "azaa.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:ada_burrower_hurt_1",
+            "srparasites:ada_burrower_hurt_2",
+            "srparasites:ada_burrower_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/ada_burrower_living_1.ogg",
+      "sound": "srp_core:ada_burrower_living_1",
+      "events_referencing": [
+        "azaa.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "azaa.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:ada_burrower_living_1",
+            "srparasites:ada_burrower_living_2",
+            "srparasites:ada_burrower_living_3",
+            "srparasites:ada_burrower_living_4"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/ada_burrower_living_2.ogg",
+      "sound": "srp_core:ada_burrower_living_2",
+      "events_referencing": [
+        "azaa.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "azaa.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:ada_burrower_living_1",
+            "srparasites:ada_burrower_living_2",
+            "srparasites:ada_burrower_living_3",
+            "srparasites:ada_burrower_living_4"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/ada_burrower_living_3.ogg",
+      "sound": "srp_core:ada_burrower_living_3",
+      "events_referencing": [
+        "azaa.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "azaa.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:ada_burrower_living_1",
+            "srparasites:ada_burrower_living_2",
+            "srparasites:ada_burrower_living_3",
+            "srparasites:ada_burrower_living_4"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/ada_burrower_living_4.ogg",
+      "sound": "srp_core:ada_burrower_living_4",
+      "events_referencing": [
+        "azaa.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "azaa.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:ada_burrower_living_1",
+            "srparasites:ada_burrower_living_2",
+            "srparasites:ada_burrower_living_3",
+            "srparasites:ada_burrower_living_4"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/misc/vector_removed.ogg",
+      "sound": "srp_core:misc/vector_removed",
+      "events_referencing": [
+        "origin.deleted"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "origin.deleted": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:misc/vector_removed"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/mob/derived/draconite/death.ogg",
+      "sound": "srp_core:mob/derived/draconite/death",
+      "events_referencing": [
+        "heblu.death"
+      ],
+      "basename_search": {
+        "result": "ambiguous",
+        "entries": [
+          "assets/srparasites/sounds/mob/adapted/tozoon/death.ogg",
+          "assets/srparasites/sounds/mob/assimara/enderman/death.ogg",
+          "assets/srparasites/sounds/mob/assimilated/enderman/death.ogg",
+          "assets/srparasites/sounds/mob/assimilated/human/death.ogg",
+          "assets/srparasites/sounds/mob/crude/host/death.ogg",
+          "assets/srparasites/sounds/mob/crude/incomplete_form/medium/death.ogg",
+          "assets/srparasites/sounds/mob/crude/incomplete_form/small/death.ogg",
+          "assets/srparasites/sounds/mob/crude/moving_flesh/death.ogg",
+          "assets/srparasites/sounds/mob/derived/kirin/death.ogg",
+          "assets/srparasites/sounds/mob/hijacked/blaze/death.ogg"
+        ]
+      },
+      "status": "ambiguous_basename_match",
+      "jar_sounds_entry": {
+        "heblu.death": {
+          "category": "hostile",
+          "subtitle": "subtitles.draconite.death",
+          "sounds": [
+            "srparasites:mob/derived/draconite/death"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/music/well_meet_again.ogg",
+      "sound": "srp_core:music/well_meet_again",
+      "events_referencing": [
+        "srparasites.discone",
+        "srparasites.disctwo"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "srparasites.discone": {
+          "sounds": [
+            {
+              "name": "srparasites:music/well_meet_again",
+              "stream": true
+            }
+          ]
+        },
+        "srparasites.disctwo": {
+          "sounds": [
+            {
+              "name": "srparasites:music/well_meet_again",
+              "stream": true
+            }
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/prim_burrower_death.ogg",
+      "sound": "srp_core:prim_burrower_death",
+      "events_referencing": [
+        "zaa.death"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "zaa.death": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:prim_burrower_death"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/prim_burrower_hurt_1.ogg",
+      "sound": "srp_core:prim_burrower_hurt_1",
+      "events_referencing": [
+        "zaa.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "zaa.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:prim_burrower_hurt_1",
+            "srparasites:prim_burrower_hurt_2",
+            "srparasites:prim_burrower_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/prim_burrower_hurt_2.ogg",
+      "sound": "srp_core:prim_burrower_hurt_2",
+      "events_referencing": [
+        "zaa.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "zaa.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:prim_burrower_hurt_1",
+            "srparasites:prim_burrower_hurt_2",
+            "srparasites:prim_burrower_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/prim_burrower_hurt_3.ogg",
+      "sound": "srp_core:prim_burrower_hurt_3",
+      "events_referencing": [
+        "zaa.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "zaa.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:prim_burrower_hurt_1",
+            "srparasites:prim_burrower_hurt_2",
+            "srparasites:prim_burrower_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/prim_burrower_living_1.ogg",
+      "sound": "srp_core:prim_burrower_living_1",
+      "events_referencing": [
+        "zaa.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "zaa.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:prim_burrower_living_1",
+            "srparasites:prim_burrower_living_2",
+            "srparasites:prim_burrower_living_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/prim_burrower_living_2.ogg",
+      "sound": "srp_core:prim_burrower_living_2",
+      "events_referencing": [
+        "zaa.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "zaa.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:prim_burrower_living_1",
+            "srparasites:prim_burrower_living_2",
+            "srparasites:prim_burrower_living_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/prim_burrower_living_3.ogg",
+      "sound": "srp_core:prim_burrower_living_3",
+      "events_referencing": [
+        "zaa.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "zaa.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:prim_burrower_living_1",
+            "srparasites:prim_burrower_living_2",
+            "srparasites:prim_burrower_living_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/prim_tozoon_death.ogg",
+      "sound": "srp_core:prim_tozoon_death",
+      "events_referencing": [
+        "wymo.death"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "wymo.death": {
+          "subtitle": "subtitles.tozoon.death",
+          "category": "hostile",
+          "sounds": [
+            "srparasites:prim_tozoon_death"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/worm_carrier_death.ogg",
+      "sound": "srp_core:worm_carrier_death",
+      "events_referencing": [
+        "quac.death"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "quac.death": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:worm_carrier_death"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/worm_carrier_hurt_1.ogg",
+      "sound": "srp_core:worm_carrier_hurt_1",
+      "events_referencing": [
+        "quac.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "quac.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:worm_carrier_hurt_1",
+            "srparasites:worm_carrier_hurt_2",
+            "srparasites:worm_carrier_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/worm_carrier_hurt_2.ogg",
+      "sound": "srp_core:worm_carrier_hurt_2",
+      "events_referencing": [
+        "quac.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "quac.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:worm_carrier_hurt_1",
+            "srparasites:worm_carrier_hurt_2",
+            "srparasites:worm_carrier_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/worm_carrier_hurt_3.ogg",
+      "sound": "srp_core:worm_carrier_hurt_3",
+      "events_referencing": [
+        "quac.hurt"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "quac.hurt": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:worm_carrier_hurt_1",
+            "srparasites:worm_carrier_hurt_2",
+            "srparasites:worm_carrier_hurt_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/worm_carrier_living_1.ogg",
+      "sound": "srp_core:worm_carrier_living_1",
+      "events_referencing": [
+        "quac.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "quac.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:worm_carrier_living_1",
+            "srparasites:worm_carrier_living_2",
+            "srparasites:worm_carrier_living_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/worm_carrier_living_2.ogg",
+      "sound": "srp_core:worm_carrier_living_2",
+      "events_referencing": [
+        "quac.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "quac.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:worm_carrier_living_1",
+            "srparasites:worm_carrier_living_2",
+            "srparasites:worm_carrier_living_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    },
+    {
+      "path": "assets/srp_core/sounds/worm_carrier_living_3.ogg",
+      "sound": "srp_core:worm_carrier_living_3",
+      "events_referencing": [
+        "quac.growl"
+      ],
+      "basename_search": {
+        "result": "none",
+        "entries": []
+      },
+      "status": "absent_from_source",
+      "jar_sounds_entry": {
+        "quac.growl": {
+          "category": "hostile",
+          "sounds": [
+            "srparasites:worm_carrier_living_1",
+            "srparasites:worm_carrier_living_2",
+            "srparasites:worm_carrier_living_3"
+          ]
+        }
+      },
+      "jar_sounds_entry_present": true
+    }
+  ]
+}

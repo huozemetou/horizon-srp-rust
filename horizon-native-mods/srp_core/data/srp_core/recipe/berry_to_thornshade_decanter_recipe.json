@@ -1,0 +1,41 @@
+{
+  "facts": [
+    "Recipe.java:62,139-172 potion(input) + thornshade_berry -> thornshade_decanter, water/awkward gate"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:recipe_11",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "minecraft:potion",
+      "potion_types": [
+        "minecraft:water",
+        "minecraft:awkward"
+      ],
+      "reference": "Recipe.java:149-154",
+      "role": "input"
+    },
+    {
+      "count": 1,
+      "id": "srp_core:thornshade_berry",
+      "reference": "Recipe.java:158",
+      "role": "reagent"
+    }
+  ],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "forge_IBrewingRecipe/BerryToThornshadeDecanterRecipe",
+  "registered_count": 1,
+  "result": [
+    {
+      "count": 1,
+      "id": "srp_core:thornshade_decanter",
+      "reference": "Recipe.java:163",
+      "role": "output"
+    }
+  ],
+  "source": "/potion/Recipe.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+}

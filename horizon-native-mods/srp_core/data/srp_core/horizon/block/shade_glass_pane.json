@@ -1,0 +1,24 @@
+{
+  "properties": {
+    "hardness": 0.3,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:glass"
+  },
+  "state_properties": {
+    "east": {
+      "type": "boolean"
+    },
+    "north": {
+      "type": "boolean"
+    },
+    "south": {
+      "type": "boolean"
+    },
+    "west": {
+      "type": "boolean"
+    }
+  },
+  "template": "minecraft:glass"
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "srp_core:block/infested_column"
+    },
+    "axis=z": {
+      "model": "srp_core:block/infested_column",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "srp_core:block/infested_column",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

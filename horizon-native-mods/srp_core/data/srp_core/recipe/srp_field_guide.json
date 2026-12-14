@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "minecraft:book",
+    "srp_core:assimilated_flesh"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:srp_field_guide"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

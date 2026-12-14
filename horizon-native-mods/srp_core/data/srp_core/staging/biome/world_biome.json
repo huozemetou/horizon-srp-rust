@@ -1,0 +1,9 @@
+{
+  "$schema": "srp-core-staging/biome/1",
+  "horizon_support": "unsupported; staged only, not loaded from data/<id>/horizon/",
+  "id": "srp_core:world_biome",
+  "note": "registry/biome-ids.txt includes this id, but SRPConfigWorld.java uses it only as a config category (WORLDBIOME_CATEGORY); no biome class, climate or spawner data exists.",
+  "reference_id": "srparasites:world_biome",
+  "spawners": {},
+  "status": "config_category"
+}

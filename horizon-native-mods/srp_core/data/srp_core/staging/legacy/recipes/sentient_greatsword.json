@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "LCL",
+    " S "
+  ],
+  "key": {
+    "L": "srp_core:living_core",
+    "C": "srp_core:living_sword",
+    "S": "srp_core:assimilated_bone"
+  },
+  "result": {
+    "id": "srp_core:sentient_greatsword",
+    "count": 1
+  }
+}

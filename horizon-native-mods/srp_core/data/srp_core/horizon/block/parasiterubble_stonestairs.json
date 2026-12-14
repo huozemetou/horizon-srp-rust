@@ -1,0 +1,36 @@
+{
+  "properties": {
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": true
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "east",
+        "north",
+        "south",
+        "west"
+      ]
+    },
+    "half": {
+      "type": "enum",
+      "values": [
+        "bottom",
+        "top"
+      ]
+    },
+    "shape": {
+      "type": "enum",
+      "values": [
+        "inner_left",
+        "inner_right",
+        "outer_left",
+        "outer_right",
+        "straight"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

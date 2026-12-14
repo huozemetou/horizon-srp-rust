@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/upper_slab",
+  "textures": {
+    "particle": "srp_core:block/bricks",
+    "bottom": "srp_core:block/bricks",
+    "top": "srp_core:block/bricks",
+    "side": "srp_core:block/bricks"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "cook_time": null,
+  "facts": [
+    "InfuserFurnaceRecipe.java:10-21 fields smeltIn, infuseIn, infusedOut, bottleOut, cookTime"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:infuserfurnacerecipe",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "<Ingredient>",
+      "reference": "InfuserFurnaceRecipe.java:10-21",
+      "role": "smeltIn"
+    },
+    {
+      "count": 1,
+      "id": "<Ingredient>",
+      "reference": "InfuserFurnaceRecipe.java:10-21",
+      "role": "infuseIn"
+    }
+  ],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "InfuserFurnaceRecipe data holder",
+  "registered_count": 1,
+  "result": [
+    {
+      "count": 1,
+      "id": "<ItemStack>",
+      "reference": "InfuserFurnaceRecipe.java:12",
+      "role": "infusedOut"
+    },
+    {
+      "count": 1,
+      "id": "<ItemStack>",
+      "reference": "InfuserFurnaceRecipe.java:13",
+      "role": "bottleOut"
+    }
+  ],
+  "source": "/recipes/InfuserFurnaceRecipe.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "Recipe class holds Ingredient objects; no mod-facing infuser-furnace recipe serializer is registered."
+}

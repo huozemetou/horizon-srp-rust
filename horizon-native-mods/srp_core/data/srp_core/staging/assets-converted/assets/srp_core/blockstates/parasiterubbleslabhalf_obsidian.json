@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "half=top,variant=obsidian": {
+      "model": "srp_core:block/slabobsidian_top"
+    }
+  }
+}

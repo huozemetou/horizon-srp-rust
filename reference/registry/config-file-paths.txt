@@ -1,0 +1,5 @@
+config/srparasites/SRParasitesMobs.cfg
+srparasites/SRParasites.cfg
+srparasites/SRParasitesMobs.cfg
+srparasites/SRParasitesSystems.cfg
+srparasites/SRParasitesWorld.cfg

@@ -1,0 +1,196 @@
+{
+  "$schema": "srp-core-staging/biome/1",
+  "category": "unregistered_config_category",
+  "depth": 0.13,
+  "downfall": 0.5,
+  "effects": {
+    "fog_color_rgb": [
+      38.0,
+      36.0,
+      36.0
+    ],
+    "fog_color_rgb_normalized": [
+      0.14902,
+      0.141176,
+      0.141176
+    ],
+    "foliage_color": 10878976,
+    "grass_color": 10878976,
+    "sky_color": 3080192,
+    "water_color": 10878976
+  },
+  "horizon_support": "unsupported; staged only, not loaded from data/<id>/horizon/",
+  "id": "srp_core:world_biome_01",
+  "precipitation": "rain",
+  "reference_id": "srparasites:world_biome_01",
+  "scale": 0.5,
+  "snow_enabled": false,
+  "source": {
+    "class": "com.dhanantry.scapeandrunparasites.world.biome.BiomeParasiteShrouded",
+    "config_category": "world_biome_01",
+    "spawn_entry_config": "biomeOneSpawnEntry"
+  },
+  "source_name": "Parasite Biome Shrouded",
+  "spawners": {
+    "creature": [],
+    "monster": [
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_arachnida",
+        "reference_id": "srparasites:ada_arachnida",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_bolster",
+        "reference_id": "srparasites:ada_bolster",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_devourer",
+        "reference_id": "srparasites:ada_devourer",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_longarms",
+        "reference_id": "srparasites:ada_longarms",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_manducater",
+        "reference_id": "srparasites:ada_manducater",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_reeker",
+        "reference_id": "srparasites:ada_reeker",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_summoner",
+        "reference_id": "srparasites:ada_summoner",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_viscera",
+        "reference_id": "srparasites:ada_viscera",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:ada_yelloweye",
+        "reference_id": "srparasites:ada_yelloweye",
+        "weight": 10
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:bogle",
+        "reference_id": "srparasites:bogle",
+        "weight": 5
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:bomber_heavy",
+        "reference_id": "srparasites:bomber_heavy",
+        "weight": 5
+      },
+      {
+        "group_max": 5,
+        "group_min": 2,
+        "id": "srp_core:bomber_light",
+        "reference_id": "srparasites:bomber_light",
+        "weight": 5
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:carrier_colony",
+        "reference_id": "srparasites:carrier_colony",
+        "weight": 5
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:grunt",
+        "reference_id": "srparasites:grunt",
+        "weight": 20
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:haunter",
+        "reference_id": "srparasites:haunter",
+        "weight": 5
+      },
+      {
+        "group_max": 3,
+        "group_min": 2,
+        "id": "srp_core:marauder",
+        "reference_id": "srparasites:marauder",
+        "weight": 5
+      },
+      {
+        "group_max": 5,
+        "group_min": 2,
+        "id": "srp_core:monarch",
+        "reference_id": "srparasites:monarch",
+        "weight": 5
+      },
+      {
+        "group_max": 4,
+        "group_min": 2,
+        "id": "srp_core:overseer",
+        "reference_id": "srparasites:overseer",
+        "weight": 5
+      },
+      {
+        "group_max": 3,
+        "group_min": 1,
+        "id": "srp_core:vigilante",
+        "reference_id": "srparasites:vigilante",
+        "weight": 5
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:warden",
+        "reference_id": "srparasites:warden",
+        "weight": 5
+      },
+      {
+        "group_max": 1,
+        "group_min": 1,
+        "id": "srp_core:worker",
+        "reference_id": "srparasites:worker",
+        "weight": 10
+      },
+      {
+        "group_max": 2,
+        "group_min": 2,
+        "id": "srp_core:wraith",
+        "reference_id": "srparasites:wraith",
+        "weight": 5
+      }
+    ],
+    "water_creature": []
+  },
+  "status": "config_category",
+  "temperature": 0.5
+}

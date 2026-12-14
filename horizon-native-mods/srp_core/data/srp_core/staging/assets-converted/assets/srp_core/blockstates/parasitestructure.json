@@ -1,0 +1,23 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/parasitestain_dirt"
+  },
+  "variants": {
+    "": {
+      "model": "srp_core:block/parasitestain_dirt"
+    },
+    "active=0": {
+      "model": "srp_core:block/parasitestain_dirt"
+    },
+    "active=1": {
+      "model": "srp_core:block/parasitestain_dirt"
+    },
+    "active=2": {
+      "model": "srp_core:block/parasitestain_dirt"
+    },
+    "active=3": {
+      "model": "srp_core:block/parasitestain_dirt"
+    }
+  }
+}

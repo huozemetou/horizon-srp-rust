@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "stage=0,variant=infested": {
+      "model": "srp_core:block/parasitesapling_infested"
+    }
+  }
+}

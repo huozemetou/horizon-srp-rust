@@ -1,0 +1,16 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 17.0,
+    "minecraft:movement_speed": 0.211037,
+    "minecraft:attack_damage": 9.0
+  },
+  "model": "srp_core:monster/abobodies",
+  "texture": "srp_core:entity/monster/abobodies",
+  "sounds": {
+    "ambient": "srp_core:bodies.growl",
+    "hurt": "srp_core:bodies.hurt",
+    "death": "srp_core:bodies.growl",
+    "step": "srp_core:small.step"
+  }
+}

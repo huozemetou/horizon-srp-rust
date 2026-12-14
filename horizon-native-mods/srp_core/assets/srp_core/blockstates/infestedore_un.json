@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "variant=un": [
+      {
+        "model": "srp_core:block/infestedore_un"
+      },
+      {
+        "model": "srp_core:block/infestedore_un"
+      },
+      {
+        "model": "srp_core:block/infestedore_un"
+      },
+      {
+        "model": "srp_core:block/infestedore_un"
+      }
+    ]
+  }
+}

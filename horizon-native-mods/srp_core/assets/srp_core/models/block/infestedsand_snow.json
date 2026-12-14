@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "particle": "srp_core:block/infestedsand_down",
+    "top": "srp_core:block/infestedsand",
+    "bottom": "srp_core:block/infestedsand",
+    "side": "srp_core:block/infestedsand_snow"
+  }
+}

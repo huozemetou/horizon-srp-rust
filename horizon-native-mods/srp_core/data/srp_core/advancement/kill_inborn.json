@@ -1,0 +1,99 @@
+{
+  "criteria": {
+    "k_buglin": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:buglin"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_carrier_flying": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:carrier_flying"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_carrier_heavy": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:carrier_heavy"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_carrier_light": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:carrier_light"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_gnat": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:gnat"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_mangler": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:mangler"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_rupter": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:rupter"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_inborn.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:lurecomponent1"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_inborn.title"
+    }
+  },
+  "parent": "srp_core:kill_root",
+  "requirements": [
+    [
+      "k_buglin"
+    ],
+    [
+      "k_rupter"
+    ],
+    [
+      "k_mangler"
+    ],
+    [
+      "k_gnat"
+    ],
+    [
+      "k_carrier_flying"
+    ],
+    [
+      "k_carrier_heavy"
+    ],
+    [
+      "k_carrier_light"
+    ]
+  ]
+}

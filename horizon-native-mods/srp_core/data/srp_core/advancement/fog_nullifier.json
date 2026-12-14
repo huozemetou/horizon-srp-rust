@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "got_fog_nullifier": {
+      "conditions": {
+        "items": [
+          {
+            "item": "srp_core:fog_nullifier"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.fog_nullifier.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:fog_nullifier_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.fog_nullifier.title"
+    }
+  },
+  "parent": "srp_core:firmamentum_root"
+}

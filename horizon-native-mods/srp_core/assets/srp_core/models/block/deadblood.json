@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/water",
+  "textures": {
+    "particle": "srp_core:block/deadblood_still",
+    "still": "srp_core:block/deadblood_still",
+    "flowing": "srp_core:block/deadblood_flowing"
+  }
+}

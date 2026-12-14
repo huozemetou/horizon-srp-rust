@@ -1,0 +1,17 @@
+{
+  "key": {
+    "M": "srp_core:module_base",
+    "X": "srp_core:beckon_drop",
+    "Y": "srp_core:dispatcher_drop"
+  },
+  "pattern": [
+    " X ",
+    "YMY",
+    " X "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_nexus"
+  },
+  "type": "minecraft:crafting_shaped"
+}

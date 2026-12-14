@@ -1,0 +1,164 @@
+{
+  "dispatcher": {
+    "1": {
+      "active_cap": 3,
+      "effects": [
+        {
+          "amplifier": 0,
+          "duration": 100,
+          "effect": "minecraft:speed"
+        },
+        {
+          "amplifier": 1,
+          "duration": 100,
+          "effect": "srp_core:debar"
+        },
+        {
+          "amplifier": 1,
+          "duration": 200,
+          "effect": "srp_core:link"
+        },
+        {
+          "amplifier": 1,
+          "duration": 100,
+          "effect": "srp_core:senses"
+        }
+      ]
+    },
+    "2": {
+      "active_cap": 5,
+      "effects": [
+        {
+          "amplifier": 1,
+          "duration": 200,
+          "effect": "minecraft:speed"
+        },
+        {
+          "amplifier": 2,
+          "duration": 200,
+          "effect": "minecraft:regeneration"
+        },
+        {
+          "amplifier": 1,
+          "duration": 200,
+          "effect": "srp_core:debar"
+        },
+        {
+          "amplifier": 1,
+          "duration": 300,
+          "effect": "srp_core:link"
+        },
+        {
+          "amplifier": 2,
+          "duration": 200,
+          "effect": "srp_core:senses"
+        }
+      ]
+    },
+    "3": {
+      "active_cap": 7,
+      "effects": [
+        {
+          "amplifier": 2,
+          "duration": 300,
+          "effect": "minecraft:speed"
+        },
+        {
+          "amplifier": 3,
+          "duration": 300,
+          "effect": "minecraft:regeneration"
+        },
+        {
+          "amplifier": 3,
+          "duration": 300,
+          "effect": "minecraft:strength"
+        },
+        {
+          "amplifier": 1,
+          "duration": 300,
+          "effect": "srp_core:debar"
+        },
+        {
+          "amplifier": 2,
+          "duration": 400,
+          "effect": "srp_core:link"
+        },
+        {
+          "amplifier": 3,
+          "duration": 300,
+          "effect": "srp_core:senses"
+        }
+      ]
+    },
+    "4": {
+      "active_cap": 9,
+      "effects": [
+        {
+          "amplifier": 3,
+          "duration": 400,
+          "effect": "minecraft:speed"
+        },
+        {
+          "amplifier": 4,
+          "duration": 400,
+          "effect": "minecraft:regeneration"
+        },
+        {
+          "amplifier": 4,
+          "duration": 400,
+          "effect": "minecraft:strength"
+        },
+        {
+          "amplifier": 4,
+          "duration": 400,
+          "effect": "minecraft:absorption"
+        },
+        {
+          "amplifier": 1,
+          "duration": 400,
+          "effect": "srp_core:debar"
+        },
+        {
+          "amplifier": 3,
+          "duration": 500,
+          "effect": "srp_core:link"
+        },
+        {
+          "amplifier": 4,
+          "duration": 400,
+          "effect": "srp_core:senses"
+        }
+      ]
+    }
+  },
+  "generator": "tools/recover_dispatcher_tables.py",
+  "reference": "SRParasites 1.10.9 (Forge 1.12.2)",
+  "rooter": {
+    "1": {
+      "cooldown": 12,
+      "effect_range": 20,
+      "limit": 3,
+      "range": 16
+    },
+    "2": {
+      "cooldown": 10,
+      "effect_range": 30,
+      "limit": 4,
+      "range": 32
+    },
+    "3": {
+      "cooldown": 8,
+      "effect_range": 40,
+      "limit": 5,
+      "range": 48
+    },
+    "4": {
+      "cooldown": 6,
+      "effect_range": 56,
+      "limit": 6,
+      "range": 128
+    }
+  },
+  "schema": 1,
+  "source": "SRPConfigMobs.java:1023-1078"
+}

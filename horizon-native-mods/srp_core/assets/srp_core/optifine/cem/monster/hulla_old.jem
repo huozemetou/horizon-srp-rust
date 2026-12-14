@@ -1,0 +1,2228 @@
+{
+  "texture": "assets/srp_core/textures/entity/monster/hulla_old.png",
+  "textureSize": [
+    128,
+    110
+  ],
+  "models": [
+    {
+      "part": "body",
+      "id": "srp_body",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "mainbody",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            -5.0,
+            -5.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                0
+              ],
+              "coordinates": [
+                -0.5,
+                28.5,
+                4.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "body",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -5.0,
+                5.4
+              ],
+              "rotate": [
+                -7.999999990858666,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    13,
+                    0
+                  ],
+                  "coordinates": [
+                    -7.5,
+                    15.5,
+                    -3.9,
+                    15.0,
+                    19.0,
+                    7.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "bodyf",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    13.600000000000001,
+                    -5.4
+                  ],
+                  "rotate": [
+                    12.000000559245795,
+                    -0.0,
+                    -0.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        31,
+                        29
+                      ],
+                      "coordinates": [
+                        -6.5,
+                        5.899999999999999,
+                        2.0,
+                        13.0,
+                        16.0,
+                        5.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "dec",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    28.5,
+                    -3.9
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        14,
+                        50
+                      ],
+                      "coordinates": [
+                        -5.0,
+                        3.5,
+                        4.5,
+                        10.0,
+                        2.0,
+                        6.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "body_1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    7.0,
+                    16.0,
+                    -3.4
+                  ],
+                  "rotate": [
+                    0.0,
+                    -0.0,
+                    -15.999999981717332
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        101,
+                        28
+                      ],
+                      "coordinates": [
+                        -9.0,
+                        12.5,
+                        3.0,
+                        4.0,
+                        11.0,
+                        6.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "body_2",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -7.0,
+                    16.0,
+                    -3.4
+                  ],
+                  "rotate": [
+                    0.0,
+                    -0.0,
+                    15.999999981717332
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        0,
+                        39
+                      ],
+                      "coordinates": [
+                        5.0,
+                        12.5,
+                        3.0,
+                        4.0,
+                        11.0,
+                        6.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "bodyb",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    21.4,
+                    3.1
+                  ],
+                  "rotate": [
+                    -7.000000135240783,
+                    -0.0,
+                    -0.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        67,
+                        39
+                      ],
+                      "coordinates": [
+                        -7.0,
+                        5.600000000000001,
+                        -4.5,
+                        14.0,
+                        14.0,
+                        3.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "body_3",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        -8.500000000000002,
+                        -1.9
+                      ],
+                      "rotate": [
+                        4.999999851047218,
+                        -0.0,
+                        -0.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            83,
+                            63
+                          ],
+                          "coordinates": [
+                            -5.0,
+                            17.1,
+                            -1.6,
+                            10.0,
+                            8.0,
+                            4.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "body_4",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.0,
+                            -2.5,
+                            1.7999999999999998
+                          ],
+                          "rotate": [
+                            7.000000135240783,
+                            -0.0,
+                            -0.0
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                0,
+                                67
+                              ],
+                              "coordinates": [
+                                -4.0,
+                                20.1,
+                                -3.4,
+                                8.0,
+                                7.0,
+                                4.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "dec_3",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                3.0,
+                                -2.4
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    14,
+                                    39
+                                  ],
+                                  "coordinates": [
+                                    -1.5,
+                                    18.6,
+                                    -2.0,
+                                    3.0,
+                                    2.0,
+                                    4.0
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "body_5",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                -1.5,
+                                0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    24,
+                                    73
+                                  ],
+                                  "coordinates": [
+                                    -3.5,
+                                    20.6,
+                                    -3.4,
+                                    7.0,
+                                    6.0,
+                                    4.0
+                                  ]
+                                }
+                              ],
+                              "submodels": [
+                                {
+                                  "id": "dec_4",
+                                  "invertAxis": "xy",
+                                  "translate": [
+                                    -0.0,
+                                    5.5,
+                                    -2.4
+                                  ],
+                                  "boxes": [
+                                    {
+                                      "textureOffset": [
+                                        67,
+                                        31
+                                      ],
+                                      "coordinates": [
+                                        -0.5,
+                                        17.6,
+                                        -2.0,
+                                        1.0,
+                                        2.0,
+                                        5.0
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "body_6",
+                                  "invertAxis": "xy",
+                                  "translate": [
+                                    -0.0,
+                                    0.3000000000000007,
+                                    0.0
+                                  ],
+                                  "rotate": [
+                                    7.999999990858666,
+                                    -0.0,
+                                    -0.0
+                                  ],
+                                  "boxes": [
+                                    {
+                                      "textureOffset": [
+                                        46,
+                                        73
+                                      ],
+                                      "coordinates": [
+                                        -4.5,
+                                        17.400000000000002,
+                                        -3.4,
+                                        9.0,
+                                        9.0,
+                                        7.0
+                                      ]
+                                    }
+                                  ],
+                                  "submodels": [
+                                    {
+                                      "id": "body_7",
+                                      "invertAxis": "xy",
+                                      "translate": [
+                                        -0.0,
+                                        0.5,
+                                        1.5000000000000004
+                                      ],
+                                      "rotate": [
+                                        15.000000699057246,
+                                        -0.0,
+                                        -0.0
+                                      ],
+                                      "boxes": [
+                                        {
+                                          "textureOffset": [
+                                            107,
+                                            71
+                                          ],
+                                          "coordinates": [
+                                            -3.0,
+                                            19.3,
+                                            -4.9,
+                                            6.0,
+                                            5.0,
+                                            4.0
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "dec_2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.0,
+                            1.0,
+                            -0.6000000000000001
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                20,
+                                58
+                              ],
+                              "coordinates": [
+                                -2.5,
+                                18.1,
+                                -2.0,
+                                5.0,
+                                2.0,
+                                4.0
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "dec_1",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        -4.500000000000002,
+                        -2.5
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            40,
+                            50
+                          ],
+                          "coordinates": [
+                            -4.0,
+                            15.100000000000001,
+                            -2.0,
+                            8.0,
+                            2.0,
+                            2.0
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle",
+          "invertAxis": "xy",
+          "translate": [
+            9.0,
+            -10.0,
+            -4.6
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                78,
+                75
+              ],
+              "coordinates": [
+                -16.0,
+                32.0,
+                2.5999999999999996,
+                9.0,
+                4.0,
+                4.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "dec_5",
+              "invertAxis": "xy",
+              "translate": [
+                -9.3,
+                10.0,
+                5.6
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    0,
+                    78
+                  ],
+                  "coordinates": [
+                    -2.2,
+                    21.5,
+                    -2.0,
+                    5.0,
+                    5.0,
+                    4.0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_1",
+          "invertAxis": "xy",
+          "translate": [
+            15.0,
+            -10.0,
+            -4.6
+          ],
+          "rotate": [
+            0.0,
+            -117.00000430673093,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                8,
+                78
+              ],
+              "coordinates": [
+                -16.5,
+                32.5,
+                3.5999999999999996,
+                3.0,
+                3.0,
+                10.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_2",
+          "invertAxis": "xy",
+          "translate": [
+            15.0,
+            -10.0,
+            2.4000000000000004
+          ],
+          "rotate": [
+            0.0,
+            -36.9999986685663,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                95,
+                80
+              ],
+              "coordinates": [
+                -16.0,
+                33.0,
+                -3.4000000000000004,
+                2.0,
+                2.0,
+                9.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_3",
+          "invertAxis": "xy",
+          "translate": [
+            15.0,
+            -10.0,
+            10.4
+          ],
+          "rotate": [
+            0.0,
+            14.000000270481566,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                23,
+                83
+              ],
+              "coordinates": [
+                -15.5,
+                33.5,
+                -12.4,
+                1.0,
+                1.0,
+                11.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_4",
+          "invertAxis": "xy",
+          "translate": [
+            -9.0,
+            -10.0,
+            -4.6
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                47,
+                89
+              ],
+              "coordinates": [
+                2.0,
+                32.0,
+                2.5999999999999996,
+                9.0,
+                4.0,
+                4.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "dec_6",
+              "invertAxis": "xy",
+              "translate": [
+                8.7,
+                10.0,
+                1.5999999999999996
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    108,
+                    80
+                  ],
+                  "coordinates": [
+                    -2.2,
+                    21.5,
+                    2.0,
+                    5.0,
+                    5.0,
+                    4.0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_5",
+          "invertAxis": "xy",
+          "translate": [
+            -3.0,
+            -10.0,
+            -4.6
+          ],
+          "rotate": [
+            0.0,
+            -62.99999835237806,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                73,
+                83
+              ],
+              "coordinates": [
+                1.5,
+                32.5,
+                3.5999999999999996,
+                3.0,
+                3.0,
+                10.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_6",
+          "invertAxis": "xy",
+          "translate": [
+            -3.0,
+            -10.0,
+            2.4000000000000004
+          ],
+          "rotate": [
+            0.0,
+            36.9999986685663,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                91
+              ],
+              "coordinates": [
+                2.0,
+                33.0,
+                -3.4000000000000004,
+                2.0,
+                2.0,
+                9.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_7",
+          "invertAxis": "xy",
+          "translate": [
+            -3.0,
+            -10.0,
+            10.4
+          ],
+          "rotate": [
+            0.0,
+            -14.000000270481566,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                88,
+                91
+              ],
+              "coordinates": [
+                2.5,
+                33.5,
+                -12.4,
+                1.0,
+                1.0,
+                11.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.ry": "this.ry + sin(age * 0.08) * 0.015"
+        }
+      ]
+    },
+    {
+      "part": "head",
+      "id": "srp_head",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "neck",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            -11.399999999999999,
+            -9.6
+          ],
+          "rotate": [
+            92.99999975049255,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                33,
+                56
+              ],
+              "coordinates": [
+                -6.0,
+                27.4,
+                5.6,
+                12.0,
+                4.0,
+                13.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "jointdont",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                10.899999999999999,
+                3.3
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    90,
+                    0
+                  ],
+                  "coordinates": [
+                    -0.5,
+                    24.0,
+                    5.8,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "jointH",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    0.5,
+                    6.3
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        100,
+                        0
+                      ],
+                      "coordinates": [
+                        -0.5,
+                        23.5,
+                        -0.5,
+                        1.0,
+                        1.0,
+                        1.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "jointdont_1",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        -0.0,
+                        0.0
+                      ],
+                      "rotate": [
+                        -90.00000419434348,
+                        -0.0,
+                        -0.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            114,
+                            0
+                          ],
+                          "coordinates": [
+                            -0.5,
+                            23.5,
+                            -0.5,
+                            1.0,
+                            1.0,
+                            1.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "skull",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.0,
+                            -4.0,
+                            -2.9
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                96,
+                                51
+                              ],
+                              "coordinates": [
+                                -4.5,
+                                22.5,
+                                0.3999999999999999,
+                                9.0,
+                                7.0,
+                                5.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "skull_1",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                10.5,
+                                2.9
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    70,
+                                    56
+                                  ],
+                                  "coordinates": [
+                                    -3.5,
+                                    16.5,
+                                    -2.5,
+                                    7.0,
+                                    2.0,
+                                    5.0
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "mouthg",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                12.0,
+                                5.9
+                              ],
+                              "rotate": [
+                                21.000000405722346,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    101,
+                                    45
+                                  ],
+                                  "coordinates": [
+                                    -3.0,
+                                    14.5,
+                                    -4.5,
+                                    6.0,
+                                    3.0,
+                                    3.0
+                                  ]
+                                }
+                              ],
+                              "submodels": [
+                                {
+                                  "id": "jointM",
+                                  "invertAxis": "xy",
+                                  "translate": [
+                                    -0.0,
+                                    -7.5,
+                                    -3.0
+                                  ],
+                                  "boxes": [
+                                    {
+                                      "textureOffset": [
+                                        57,
+                                        1
+                                      ],
+                                      "coordinates": [
+                                        -0.5,
+                                        23.0,
+                                        -0.5,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    }
+                                  ],
+                                  "submodels": [
+                                    {
+                                      "id": "mouth",
+                                      "invertAxis": "xy",
+                                      "translate": [
+                                        -0.0,
+                                        -0.0,
+                                        -0.5
+                                      ],
+                                      "rotate": [
+                                        14.000000270481566,
+                                        -0.0,
+                                        -0.0
+                                      ],
+                                      "boxes": [
+                                        {
+                                          "textureOffset": [
+                                            0,
+                                            58
+                                          ],
+                                          "coordinates": [
+                                            -3.5,
+                                            21.5,
+                                            -4.5,
+                                            7.0,
+                                            3.0,
+                                            6.0
+                                          ]
+                                        }
+                                      ],
+                                      "submodels": [
+                                        {
+                                          "id": "teeth_2",
+                                          "invertAxis": "xy",
+                                          "translate": [
+                                            -0.0,
+                                            -3.0,
+                                            -4.4
+                                          ],
+                                          "boxes": [
+                                            {
+                                              "textureOffset": [
+                                                15,
+                                                2
+                                              ],
+                                              "coordinates": [
+                                                -0.5,
+                                                24.5,
+                                                4.9,
+                                                1.0,
+                                                2.0,
+                                                1.0
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "teeth",
+                                          "invertAxis": "xy",
+                                          "translate": [
+                                            2.4,
+                                            -3.0,
+                                            -4.2
+                                          ],
+                                          "rotate": [
+                                            0.0,
+                                            12.000000559245795,
+                                            -0.0
+                                          ],
+                                          "boxes": [
+                                            {
+                                              "textureOffset": [
+                                                9,
+                                                2
+                                              ],
+                                              "coordinates": [
+                                                -3.4,
+                                                24.5,
+                                                4.7,
+                                                2.0,
+                                                2.0,
+                                                1.0
+                                              ]
+                                            }
+                                          ],
+                                          "submodels": [
+                                            {
+                                              "id": "teeth_3",
+                                              "invertAxis": "xy",
+                                              "translate": [
+                                                -2.4,
+                                                1.5,
+                                                4.7
+                                              ],
+                                              "boxes": [
+                                                {
+                                                  "textureOffset": [
+                                                    70,
+                                                    1
+                                                  ],
+                                                  "coordinates": [
+                                                    -0.5,
+                                                    24.0,
+                                                    0.0,
+                                                    1.0,
+                                                    1.0,
+                                                    1.0
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "teeth_1",
+                                          "invertAxis": "xy",
+                                          "translate": [
+                                            -2.4,
+                                            -3.0,
+                                            -4.2
+                                          ],
+                                          "rotate": [
+                                            0.0,
+                                            -12.000000559245795,
+                                            -0.0
+                                          ],
+                                          "boxes": [
+                                            {
+                                              "textureOffset": [
+                                                50,
+                                                2
+                                              ],
+                                              "coordinates": [
+                                                1.4,
+                                                24.5,
+                                                4.7,
+                                                2.0,
+                                                2.0,
+                                                1.0
+                                              ]
+                                            }
+                                          ],
+                                          "submodels": [
+                                            {
+                                              "id": "teeth_4",
+                                              "invertAxis": "xy",
+                                              "translate": [
+                                                2.4,
+                                                1.5,
+                                                4.7
+                                              ],
+                                              "boxes": [
+                                                {
+                                                  "textureOffset": [
+                                                    67,
+                                                    2
+                                                  ],
+                                                  "coordinates": [
+                                                    -0.5,
+                                                    24.0,
+                                                    0.0,
+                                                    1.0,
+                                                    1.0,
+                                                    1.0
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejointL1",
+          "invertAxis": "xy",
+          "translate": [
+            7.0,
+            -9.0,
+            -7.6
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                12,
+                5
+              ],
+              "coordinates": [
+                -9.5,
+                33.5,
+                4.1,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejointL2",
+          "invertAxis": "xy",
+          "translate": [
+            9.0,
+            -10.0,
+            -4.6
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                106,
+                8
+              ],
+              "coordinates": [
+                -16.0,
+                33.0,
+                4.6,
+                2.0,
+                2.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejointL3",
+          "invertAxis": "xy",
+          "translate": [
+            15.0,
+            -10.0,
+            -4.6
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                16,
+                5
+              ],
+              "coordinates": [
+                -15.5,
+                33.5,
+                -2.4000000000000004,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejointL4",
+          "invertAxis": "xy",
+          "translate": [
+            15.0,
+            -10.0,
+            3.4000000000000004
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                50,
+                5
+              ],
+              "coordinates": [
+                -15.5,
+                33.5,
+                -10.4,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejointR1",
+          "invertAxis": "xy",
+          "translate": [
+            -7.0,
+            -9.0,
+            -7.6
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                93,
+                8
+              ],
+              "coordinates": [
+                8.5,
+                33.5,
+                4.1,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejointR2",
+          "invertAxis": "xy",
+          "translate": [
+            -9.0,
+            -10.0,
+            -4.6
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                111,
+                10
+              ],
+              "coordinates": [
+                2.0,
+                33.0,
+                4.6,
+                2.0,
+                2.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejointR3",
+          "invertAxis": "xy",
+          "translate": [
+            -3.0,
+            -10.0,
+            -4.6
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                112,
+                8
+              ],
+              "coordinates": [
+                2.5,
+                33.5,
+                -2.4000000000000004,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejointR4",
+          "invertAxis": "xy",
+          "translate": [
+            -3.0,
+            -10.0,
+            3.4000000000000004
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                93,
+                10
+              ],
+              "coordinates": [
+                2.5,
+                33.5,
+                -10.4,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.ry": "this.ry + sin(age * 0.08) * 0.015"
+        }
+      ]
+    },
+    {
+      "part": "right_arm",
+      "id": "srp_right_arm",
+      "invertAxis": "xy",
+      "translate": [
+        -5,
+        -22,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "feet_4",
+          "invertAxis": "xy",
+          "translate": [
+            -2.6999999999999993,
+            10.600000000000001,
+            -4.7
+          ],
+          "rotate": [
+            84.00000162288939,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                111,
+                13
+              ],
+              "coordinates": [
+                6.199999999999999,
+                -0.6000000000000014,
+                3.2,
+                3.0,
+                12.0,
+                3.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    },
+    {
+      "part": "left_arm",
+      "id": "srp_left_arm",
+      "invertAxis": "xy",
+      "translate": [
+        5,
+        -22,
+        0
+      ],
+      "submodels": []
+    },
+    {
+      "part": "right_leg",
+      "id": "srp_right_leg",
+      "invertAxis": "xy",
+      "translate": [
+        -1.9,
+        -12,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "jointFRL",
+          "invertAxis": "xy",
+          "translate": [
+            1.9,
+            -17.0,
+            -5.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                12,
+                0
+              ],
+              "coordinates": [
+                7.0,
+                23.5,
+                4.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "leg_5",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                2.5,
+                5.5
+              ],
+              "rotate": [
+                -22.000000261340233,
+                -9.999999702094437,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    71,
+                    13
+                  ],
+                  "coordinates": [
+                    -1.5,
+                    20.5,
+                    -2.5,
+                    3.0,
+                    6.0,
+                    4.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "leg_6",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.1,
+                    7.800000000000001,
+                    -0.7
+                  ],
+                  "rotate": [
+                    -21.000000405722346,
+                    -0.0,
+                    -0.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        0,
+                        13
+                      ],
+                      "coordinates": [
+                        -0.8999999999999999,
+                        8.7,
+                        -1.3,
+                        2.0,
+                        10.0,
+                        3.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "jointFRL1",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        4.5,
+                        0.2
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            67,
+                            0
+                          ],
+                          "coordinates": [
+                            -0.4,
+                            13.7,
+                            -0.5,
+                            1.0,
+                            1.0,
+                            1.0
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointBRL",
+          "invertAxis": "xy",
+          "translate": [
+            1.9,
+            -17.0,
+            -5.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                16,
+                0
+              ],
+              "coordinates": [
+                4.4,
+                24.0,
+                -13.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "leg_7",
+              "invertAxis": "xy",
+              "translate": [
+                -1.3,
+                3.0,
+                6.1
+              ],
+              "rotate": [
+                -28.000000540963132,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    80,
+                    21
+                  ],
+                  "coordinates": [
+                    -1.2000000000000002,
+                    13.0,
+                    -3.6,
+                    4.0,
+                    13.0,
+                    5.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "jointBRL1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    1.4000000000000001,
+                    14.0,
+                    1.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        78,
+                        0
+                      ],
+                      "coordinates": [
+                        -0.6,
+                        11.5,
+                        -2.6,
+                        1.0,
+                        1.0,
+                        1.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "leg_8",
+                      "invertAxis": "xy",
+                      "translate": [
+                        0.4,
+                        -12.0,
+                        -2.1
+                      ],
+                      "rotate": [
+                        63.999998780953746,
+                        -0.0,
+                        -0.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            0,
+                            26
+                          ],
+                          "coordinates": [
+                            -2.0,
+                            17.0,
+                            -1.5,
+                            3.0,
+                            8.0,
+                            3.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "leg_9",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.6,
+                            5.199999999999999,
+                            -1.1
+                          ],
+                          "rotate": [
+                            -62.99999835237806,
+                            -0.0,
+                            -0.0
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                12,
+                                26
+                              ],
+                              "coordinates": [
+                                -0.8999999999999999,
+                                9.8,
+                                -0.3999999999999999,
+                                2.0,
+                                10.0,
+                                3.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "feet_7",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                3.4000000000000004,
+                                2.1
+                              ],
+                              "rotate": [
+                                -62.99999835237806,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    22,
+                                    26
+                                  ],
+                                  "coordinates": [
+                                    -1.9,
+                                    10.4,
+                                    -2.0,
+                                    4.0,
+                                    5.0,
+                                    3.0
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "feet_5",
+          "invertAxis": "xy",
+          "translate": [
+            -5.799999999999999,
+            0.6000000000000014,
+            -4.7
+          ],
+          "rotate": [
+            -73.00000263813486,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                57,
+                18
+              ],
+              "coordinates": [
+                6.799999999999999,
+                -5.100000000000001,
+                2.2,
+                2.0,
+                5.0,
+                3.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "feet_6",
+              "invertAxis": "xy",
+              "translate": [
+                7.6,
+                -7.300000000000001,
+                5.7
+              ],
+              "rotate": [
+                -58.00000193907762,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    64,
+                    23
+                  ],
+                  "coordinates": [
+                    -1.9,
+                    13.7,
+                    -2.5,
+                    4.0,
+                    5.0,
+                    3.0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    },
+    {
+      "part": "left_leg",
+      "id": "srp_left_leg",
+      "invertAxis": "xy",
+      "translate": [
+        1.9,
+        -12,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "jointFLL",
+          "invertAxis": "xy",
+          "translate": [
+            -1.9,
+            -17.0,
+            -5.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                4,
+                0
+              ],
+              "coordinates": [
+                -8.0,
+                23.5,
+                4.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "leg",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                2.5,
+                5.5
+              ],
+              "rotate": [
+                -22.000000261340233,
+                9.999999702094437,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    57,
+                    0
+                  ],
+                  "coordinates": [
+                    -1.5,
+                    20.5,
+                    -2.5,
+                    3.0,
+                    6.0,
+                    4.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "leg_1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0.1,
+                    7.800000000000001,
+                    -0.7
+                  ],
+                  "rotate": [
+                    -21.000000405722346,
+                    -0.0,
+                    -0.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        71,
+                        0
+                      ],
+                      "coordinates": [
+                        -1.1,
+                        8.7,
+                        -1.3,
+                        2.0,
+                        10.0,
+                        3.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "jointFLL1",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        4.5,
+                        0.2
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            50,
+                            0
+                          ],
+                          "coordinates": [
+                            -0.6,
+                            13.7,
+                            -0.5,
+                            1.0,
+                            1.0,
+                            1.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "feet",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.1,
+                            -9.8,
+                            0.0
+                          ],
+                          "rotate": [
+                            84.00000162288939,
+                            -0.0,
+                            -0.0
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                81,
+                                0
+                              ],
+                              "coordinates": [
+                                -1.5,
+                                12.0,
+                                -1.5,
+                                3.0,
+                                12.0,
+                                3.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "feet_1",
+                              "invertAxis": "xy",
+                              "translate": [
+                                0.1,
+                                11.5,
+                                1.0
+                              ],
+                              "rotate": [
+                                -73.00000263813486,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    93,
+                                    0
+                                  ],
+                                  "coordinates": [
+                                    -1.1,
+                                    7.5,
+                                    -2.5,
+                                    2.0,
+                                    5.0,
+                                    3.0
+                                  ]
+                                }
+                              ],
+                              "submodels": [
+                                {
+                                  "id": "feet_2",
+                                  "invertAxis": "xy",
+                                  "translate": [
+                                    -0.0,
+                                    -6.199999999999999,
+                                    0.0
+                                  ],
+                                  "rotate": [
+                                    -58.00000193907762,
+                                    -0.0,
+                                    -0.0
+                                  ],
+                                  "boxes": [
+                                    {
+                                      "textureOffset": [
+                                        103,
+                                        0
+                                      ],
+                                      "coordinates": [
+                                        -2.1,
+                                        13.7,
+                                        -2.5,
+                                        4.0,
+                                        5.0,
+                                        3.0
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointBLL",
+          "invertAxis": "xy",
+          "translate": [
+            -1.9,
+            -17.0,
+            -5.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                8,
+                0
+              ],
+              "coordinates": [
+                -5.4,
+                24.0,
+                -13.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "leg_2",
+              "invertAxis": "xy",
+              "translate": [
+                1.3,
+                3.0,
+                6.1
+              ],
+              "rotate": [
+                -28.000000540963132,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    93,
+                    8
+                  ],
+                  "coordinates": [
+                    -2.8,
+                    13.0,
+                    -3.6,
+                    4.0,
+                    13.0,
+                    5.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "jointBLL1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -1.4000000000000001,
+                    14.0,
+                    1.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        54,
+                        0
+                      ],
+                      "coordinates": [
+                        -0.4,
+                        11.5,
+                        -2.6,
+                        1.0,
+                        1.0,
+                        1.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "leg_3",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.4,
+                        -12.0,
+                        -2.1
+                      ],
+                      "rotate": [
+                        63.999998780953746,
+                        -0.0,
+                        -0.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            0,
+                            2
+                          ],
+                          "coordinates": [
+                            -1.0,
+                            17.0,
+                            -1.5,
+                            3.0,
+                            8.0,
+                            3.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "leg_4",
+                          "invertAxis": "xy",
+                          "translate": [
+                            0.6,
+                            5.199999999999999,
+                            -1.1
+                          ],
+                          "rotate": [
+                            -62.99999835237806,
+                            -0.0,
+                            -0.0
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                117,
+                                0
+                              ],
+                              "coordinates": [
+                                -1.1,
+                                9.8,
+                                -0.3999999999999999,
+                                2.0,
+                                10.0,
+                                3.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "feet_3",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                3.4000000000000004,
+                                2.1
+                              ],
+                              "rotate": [
+                                -62.99999835237806,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    57,
+                                    10
+                                  ],
+                                  "coordinates": [
+                                    -2.1,
+                                    10.4,
+                                    -2.0,
+                                    4.0,
+                                    5.0,
+                                    3.0
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    }
+  ]
+}

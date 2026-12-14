@@ -1,0 +1,16 @@
+{
+  "properties": {
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": false
+  },
+  "state_properties": {
+    "variant": {
+      "type": "enum",
+      "values": [
+        "two"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

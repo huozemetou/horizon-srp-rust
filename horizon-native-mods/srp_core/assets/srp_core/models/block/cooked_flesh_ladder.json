@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/ladder",
+  "textures": {
+    "texture": "srp_core:block/cooked_flesh_ladder"
+  }
+}

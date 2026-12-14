@@ -1,0 +1,50 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/slabbone_double"
+  },
+  "variants": {
+    "half=top,variant=dirt": {
+      "model": "srp_core:block/slabdirt_double"
+    },
+    "half=bottom,variant=dirt": {
+      "model": "srp_core:block/slabdirt_double"
+    },
+    "half=top,variant=mud": {
+      "model": "srp_core:block/slabmud_double"
+    },
+    "half=bottom,variant=mud": {
+      "model": "srp_core:block/slabmud_double"
+    },
+    "half=top,variant=sflesh": {
+      "model": "srp_core:block/slabsflesh_double"
+    },
+    "half=bottom,variant=sflesh": {
+      "model": "srp_core:block/slabsflesh_double"
+    },
+    "half=top,variant=feeler": {
+      "model": "srp_core:block/slabfeeler_double"
+    },
+    "half=bottom,variant=feeler": {
+      "model": "srp_core:block/slabfeeler_double"
+    },
+    "half=top,variant=spore": {
+      "model": "srp_core:block/slabspore_double"
+    },
+    "half=bottom,variant=spore": {
+      "model": "srp_core:block/slabspore_double"
+    },
+    "half=top,variant=red": {
+      "model": "srp_core:block/slabred_double"
+    },
+    "half=bottom,variant=red": {
+      "model": "srp_core:block/slabred_double"
+    },
+    "half=top,variant=sackflesh": {
+      "model": "srp_core:block/slabsackflesh_double"
+    },
+    "half=bottom,variant=sackflesh": {
+      "model": "srp_core:block/slabsackflesh_double"
+    }
+  }
+}

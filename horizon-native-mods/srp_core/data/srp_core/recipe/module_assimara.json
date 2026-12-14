@@ -1,0 +1,17 @@
+{
+  "key": {
+    "A": "srp_core:module_assimilated",
+    "E": "srp_core:fishlin",
+    "M": "srp_core:hijacked_drop"
+  },
+  "pattern": [
+    " E ",
+    "AMA",
+    " E "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_assimara"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "L": "srp_core:node_redstone_lamp",
+    "M": "srp_core:module_base",
+    "X": "srp_core:lurecomponent3",
+    "Y": "srp_core:dispatcher_drop"
+  },
+  "pattern": [
+    "XYX",
+    "YMY",
+    "GLG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_vectors"
+  },
+  "type": "minecraft:crafting_shaped"
+}

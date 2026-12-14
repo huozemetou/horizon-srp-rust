@@ -1,0 +1,6 @@
+{
+  "item": "srp_core:spawn_orbboom",
+  "template": "minecraft:snowball",
+  "model": "srp_core:monster/orbboom",
+  "texture": "srp_core:entity/monster/orbboom"
+}

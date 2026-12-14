@@ -1,0 +1,22 @@
+{
+  "properties": {
+    "explosion_resistance": 10.0,
+    "hardness": 2.5,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": false,
+    "sounds": "minecraft:slime_block"
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "east",
+        "north",
+        "south",
+        "west"
+      ]
+    }
+  },
+  "template": "minecraft:oak_planks"
+}

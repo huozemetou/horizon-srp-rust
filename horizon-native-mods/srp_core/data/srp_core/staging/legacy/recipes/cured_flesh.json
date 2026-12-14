@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "srp_core:infected_flesh",
+  "result": {
+    "id": "srp_core:cured_flesh"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

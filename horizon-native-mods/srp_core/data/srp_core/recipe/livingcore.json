@@ -1,0 +1,17 @@
+{
+  "key": {
+    "A": "srp_core:ada_summoner_drop",
+    "B": "srp_core:ada_manducater_drop",
+    "C": "srp_core:assimilated_flesh"
+  },
+  "pattern": [
+    " A ",
+    "CBC",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:living_core"
+  },
+  "type": "minecraft:crafting_shaped"
+}

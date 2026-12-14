@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "srp_core:block/infested_column_top",
+    "side": "srp_core:block/infested_column_side"
+  }
+}

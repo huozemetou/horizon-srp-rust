@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "minecraft:pumpkin",
+    "srp_core:infestedstain"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:assimilated_pumpkin"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

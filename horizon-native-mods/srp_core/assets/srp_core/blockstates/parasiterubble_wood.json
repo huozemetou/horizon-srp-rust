@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=wood": [
+      {
+        "model": "srp_core:block/parasiterubble_wood"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_wood",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_wood",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_wood",
+        "y": 270
+      }
+    ]
+  }
+}

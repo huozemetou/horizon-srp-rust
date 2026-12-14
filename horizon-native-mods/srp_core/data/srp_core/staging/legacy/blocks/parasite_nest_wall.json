@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:nether_bricks",
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 6.0
+  }
+}

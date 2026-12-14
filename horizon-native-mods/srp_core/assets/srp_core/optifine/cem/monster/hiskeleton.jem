@@ -1,0 +1,3374 @@
+{
+  "texture": "assets/srp_core/textures/entity/monster/hiskeleton.png",
+  "textureSize": [
+    64,
+    64
+  ],
+  "models": [
+    {
+      "part": "body",
+      "id": "srp_body",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "mainbody",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            14.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                0
+              ],
+              "coordinates": [
+                -0.5,
+                9.5,
+                -0.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b_1",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            14.0,
+            3.0
+          ],
+          "rotate": [
+            -18.0000002659109,
+            25.19999991390902,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                44,
+                0
+              ],
+              "coordinates": [
+                0.0,
+                4.800000000000001,
+                -2.3,
+                2.0,
+                2.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bone_9",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            16.9,
+            6.7
+          ],
+          "rotate": [
+            -3.999999995429333,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                4,
+                10
+              ],
+              "coordinates": [
+                -1.0,
+                6.5,
+                -7.7,
+                2.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.ry": "this.ry + sin(age * 0.08) * 0.015"
+        }
+      ]
+    },
+    {
+      "part": "head",
+      "id": "srp_head",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "b",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            14.0,
+            0.0
+          ],
+          "rotate": [
+            -86.40000150555542,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                0
+              ],
+              "coordinates": [
+                -4.0,
+                4.0,
+                -5.0,
+                8.0,
+                6.0,
+                4.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "bone",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -11.100000000000001,
+                -4.3
+              ],
+              "rotate": [
+                154.79999529674862,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    52,
+                    0
+                  ],
+                  "coordinates": [
+                    -0.5,
+                    20.6,
+                    3.8,
+                    1.0,
+                    1.0,
+                    2.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "bone_1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    -2.8999999999999986,
+                    5.3
+                  ],
+                  "rotate": [
+                    -3.999999995429333,
+                    -0.0,
+                    -0.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        56,
+                        0
+                      ],
+                      "coordinates": [
+                        -1.0,
+                        23.5,
+                        -1.0,
+                        2.0,
+                        1.0,
+                        1.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "jointB1",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        -0.0,
+                        -1.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            0,
+                            2
+                          ],
+                          "coordinates": [
+                            -0.5,
+                            23.5,
+                            0.0,
+                            1.0,
+                            1.0,
+                            1.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "bone_2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.0,
+                            -0.0,
+                            1.0
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                56,
+                                2
+                              ],
+                              "coordinates": [
+                                -0.5,
+                                23.5,
+                                -1.5,
+                                1.0,
+                                1.0,
+                                2.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "bone_3",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                -0.0,
+                                0.0
+                              ],
+                              "rotate": [
+                                -3.999999995429333,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    20,
+                                    2
+                                  ],
+                                  "coordinates": [
+                                    -1.0,
+                                    23.4,
+                                    -1.0,
+                                    2.0,
+                                    1.0,
+                                    1.0
+                                  ]
+                                }
+                              ],
+                              "submodels": [
+                                {
+                                  "id": "jointB2",
+                                  "invertAxis": "xy",
+                                  "translate": [
+                                    -0.0,
+                                    -0.0,
+                                    -1.0
+                                  ],
+                                  "boxes": [
+                                    {
+                                      "textureOffset": [
+                                        34,
+                                        2
+                                      ],
+                                      "coordinates": [
+                                        -0.5,
+                                        23.5,
+                                        0.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    }
+                                  ],
+                                  "submodels": [
+                                    {
+                                      "id": "bone_4",
+                                      "invertAxis": "xy",
+                                      "translate": [
+                                        -0.0,
+                                        -0.0,
+                                        1.0
+                                      ],
+                                      "rotate": [
+                                        10.800000044954981,
+                                        -0.0,
+                                        -0.0
+                                      ],
+                                      "boxes": [
+                                        {
+                                          "textureOffset": [
+                                            22,
+                                            8
+                                          ],
+                                          "coordinates": [
+                                            -0.5,
+                                            23.5,
+                                            -1.5,
+                                            1.0,
+                                            1.0,
+                                            2.0
+                                          ]
+                                        }
+                                      ],
+                                      "submodels": [
+                                        {
+                                          "id": "bone_5",
+                                          "invertAxis": "xy",
+                                          "translate": [
+                                            -0.0,
+                                            -0.0,
+                                            0.0
+                                          ],
+                                          "rotate": [
+                                            -3.999999995429333,
+                                            -0.0,
+                                            -0.0
+                                          ],
+                                          "boxes": [
+                                            {
+                                              "textureOffset": [
+                                                38,
+                                                2
+                                              ],
+                                              "coordinates": [
+                                                -1.0,
+                                                23.4,
+                                                -1.0,
+                                                2.0,
+                                                1.0,
+                                                1.0
+                                              ]
+                                            }
+                                          ],
+                                          "submodels": [
+                                            {
+                                              "id": "jointB3",
+                                              "invertAxis": "xy",
+                                              "translate": [
+                                                -0.0,
+                                                -0.0,
+                                                -1.0
+                                              ],
+                                              "boxes": [
+                                                {
+                                                  "textureOffset": [
+                                                    44,
+                                                    2
+                                                  ],
+                                                  "coordinates": [
+                                                    -0.5,
+                                                    23.5,
+                                                    0.0,
+                                                    1.0,
+                                                    1.0,
+                                                    1.0
+                                                  ]
+                                                }
+                                              ],
+                                              "submodels": [
+                                                {
+                                                  "id": "bone_6",
+                                                  "invertAxis": "xy",
+                                                  "translate": [
+                                                    -0.0,
+                                                    -0.0,
+                                                    1.0
+                                                  ],
+                                                  "rotate": [
+                                                    10.800000044954981,
+                                                    -0.0,
+                                                    -0.0
+                                                  ],
+                                                  "boxes": [
+                                                    {
+                                                      "textureOffset": [
+                                                        28,
+                                                        8
+                                                      ],
+                                                      "coordinates": [
+                                                        -0.5,
+                                                        23.5,
+                                                        -1.5,
+                                                        1.0,
+                                                        1.0,
+                                                        2.0
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "submodels": [
+                                                    {
+                                                      "id": "bone_7",
+                                                      "invertAxis": "xy",
+                                                      "translate": [
+                                                        -0.0,
+                                                        -0.0,
+                                                        0.0
+                                                      ],
+                                                      "rotate": [
+                                                        -3.999999995429333,
+                                                        -0.0,
+                                                        -0.0
+                                                      ],
+                                                      "boxes": [
+                                                        {
+                                                          "textureOffset": [
+                                                            44,
+                                                            6
+                                                          ],
+                                                          "coordinates": [
+                                                            -1.0,
+                                                            23.4,
+                                                            -1.0,
+                                                            2.0,
+                                                            1.0,
+                                                            1.0
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "submodels": [
+                                                        {
+                                                          "id": "jointB4",
+                                                          "invertAxis": "xy",
+                                                          "translate": [
+                                                            -0.0,
+                                                            -0.0,
+                                                            -1.0
+                                                          ],
+                                                          "boxes": [
+                                                            {
+                                                              "textureOffset": [
+                                                                24,
+                                                                4
+                                                              ],
+                                                              "coordinates": [
+                                                                -0.5,
+                                                                23.5,
+                                                                0.0,
+                                                                1.0,
+                                                                1.0,
+                                                                1.0
+                                                              ]
+                                                            }
+                                                          ],
+                                                          "submodels": [
+                                                            {
+                                                              "id": "bone_8",
+                                                              "invertAxis": "xy",
+                                                              "translate": [
+                                                                -0.0,
+                                                                -0.0,
+                                                                1.0
+                                                              ],
+                                                              "rotate": [
+                                                                10.800000044954981,
+                                                                -0.0,
+                                                                -0.0
+                                                              ],
+                                                              "boxes": [
+                                                                {
+                                                                  "textureOffset": [
+                                                                    0,
+                                                                    10
+                                                                  ],
+                                                                  "coordinates": [
+                                                                    -0.5,
+                                                                    23.5,
+                                                                    -1.5,
+                                                                    1.0,
+                                                                    1.0,
+                                                                    2.0
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointLL1",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            14.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                20,
+                0
+              ],
+              "coordinates": [
+                -2.5,
+                9.5,
+                2.5,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointRL1",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            14.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                24,
+                0
+              ],
+              "coordinates": [
+                1.5,
+                9.5,
+                2.5,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hjointL",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            14.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                28,
+                0
+              ],
+              "coordinates": [
+                -2.5,
+                12.5,
+                -0.09999999999999998,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "hair",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -14.0,
+                0.0
+              ],
+              "rotate": [
+                52.89999975334165,
+                -127.93000503765431,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    42,
+                    11
+                  ],
+                  "coordinates": [
+                    -0.5,
+                    23.5,
+                    -0.5,
+                    1.0,
+                    1.0,
+                    3.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "hjointL_1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    -0.0,
+                    2.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        48,
+                        8
+                      ],
+                      "coordinates": [
+                        -0.5,
+                        23.5,
+                        -2.5,
+                        1.0,
+                        1.0,
+                        1.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "hair_1",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        -0.0,
+                        -1.5
+                      ],
+                      "rotate": [
+                        -29.00000096953881,
+                        -0.0,
+                        -0.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            47,
+                            12
+                          ],
+                          "coordinates": [
+                            -0.5,
+                            23.5,
+                            -1.0,
+                            1.0,
+                            1.0,
+                            3.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "hjointL_2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.0,
+                            -0.0,
+                            1.5
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                26,
+                                11
+                              ],
+                              "coordinates": [
+                                -0.5,
+                                23.5,
+                                -2.5,
+                                1.0,
+                                1.0,
+                                1.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "hair_2",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                -0.0,
+                                -1.5
+                              ],
+                              "rotate": [
+                                -35.000000103246116,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    0,
+                                    13
+                                  ],
+                                  "coordinates": [
+                                    -0.5,
+                                    23.5,
+                                    -1.0,
+                                    1.0,
+                                    1.0,
+                                    3.0
+                                  ]
+                                }
+                              ],
+                              "submodels": [
+                                {
+                                  "id": "hjointL_3",
+                                  "invertAxis": "xy",
+                                  "translate": [
+                                    -0.0,
+                                    -0.0,
+                                    1.5
+                                  ],
+                                  "boxes": [
+                                    {
+                                      "textureOffset": [
+                                        5,
+                                        12
+                                      ],
+                                      "coordinates": [
+                                        -0.5,
+                                        23.5,
+                                        -2.5,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    }
+                                  ],
+                                  "submodels": [
+                                    {
+                                      "id": "hair_3",
+                                      "invertAxis": "xy",
+                                      "translate": [
+                                        -0.0,
+                                        -0.0,
+                                        -1.5
+                                      ],
+                                      "rotate": [
+                                        -35.000000103246116,
+                                        -0.0,
+                                        -0.0
+                                      ],
+                                      "boxes": [
+                                        {
+                                          "textureOffset": [
+                                            0,
+                                            25
+                                          ],
+                                          "coordinates": [
+                                            -0.5,
+                                            23.5,
+                                            -1.0,
+                                            1.0,
+                                            1.0,
+                                            3.0
+                                          ]
+                                        }
+                                      ],
+                                      "submodels": [
+                                        {
+                                          "id": "hjointL_4",
+                                          "invertAxis": "xy",
+                                          "translate": [
+                                            -0.0,
+                                            -0.0,
+                                            1.5
+                                          ],
+                                          "boxes": [
+                                            {
+                                              "textureOffset": [
+                                                52,
+                                                12
+                                              ],
+                                              "coordinates": [
+                                                -0.5,
+                                                23.5,
+                                                -2.5,
+                                                1.0,
+                                                1.0,
+                                                1.0
+                                              ]
+                                            }
+                                          ],
+                                          "submodels": [
+                                            {
+                                              "id": "hair_4",
+                                              "invertAxis": "xy",
+                                              "translate": [
+                                                -0.0,
+                                                -0.0,
+                                                -1.5
+                                              ],
+                                              "rotate": [
+                                                -25.00000040115168,
+                                                -0.0,
+                                                -0.0
+                                              ],
+                                              "boxes": [
+                                                {
+                                                  "textureOffset": [
+                                                    8,
+                                                    25
+                                                  ],
+                                                  "coordinates": [
+                                                    -0.5,
+                                                    23.5,
+                                                    -1.0,
+                                                    1.0,
+                                                    1.0,
+                                                    3.0
+                                                  ]
+                                                }
+                                              ],
+                                              "submodels": [
+                                                {
+                                                  "id": "hjointL_5",
+                                                  "invertAxis": "xy",
+                                                  "translate": [
+                                                    -0.0,
+                                                    -0.0,
+                                                    1.5
+                                                  ],
+                                                  "boxes": [
+                                                    {
+                                                      "textureOffset": [
+                                                        26,
+                                                        13
+                                                      ],
+                                                      "coordinates": [
+                                                        -0.5,
+                                                        23.5,
+                                                        -2.5,
+                                                        1.0,
+                                                        1.0,
+                                                        1.0
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "submodels": [
+                                                    {
+                                                      "id": "hair_5",
+                                                      "invertAxis": "xy",
+                                                      "translate": [
+                                                        -0.0,
+                                                        -0.0,
+                                                        -1.5
+                                                      ],
+                                                      "rotate": [
+                                                        -33.40000170935621,
+                                                        -0.0,
+                                                        -0.0
+                                                      ],
+                                                      "boxes": [
+                                                        {
+                                                          "textureOffset": [
+                                                            16,
+                                                            25
+                                                          ],
+                                                          "coordinates": [
+                                                            -0.5,
+                                                            23.5,
+                                                            -1.0,
+                                                            1.0,
+                                                            1.0,
+                                                            3.0
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "submodels": [
+                                                        {
+                                                          "id": "hjointL_6",
+                                                          "invertAxis": "xy",
+                                                          "translate": [
+                                                            -0.0,
+                                                            -0.0,
+                                                            1.5
+                                                          ],
+                                                          "boxes": [
+                                                            {
+                                                              "textureOffset": [
+                                                                5,
+                                                                14
+                                                              ],
+                                                              "coordinates": [
+                                                                -0.5,
+                                                                23.5,
+                                                                -2.5,
+                                                                1.0,
+                                                                1.0,
+                                                                1.0
+                                                              ]
+                                                            }
+                                                          ],
+                                                          "submodels": [
+                                                            {
+                                                              "id": "hair_6",
+                                                              "invertAxis": "xy",
+                                                              "translate": [
+                                                                -0.0,
+                                                                -0.0,
+                                                                -1.5
+                                                              ],
+                                                              "rotate": [
+                                                                35.000000103246116,
+                                                                -0.0,
+                                                                -0.0
+                                                              ],
+                                                              "boxes": [
+                                                                {
+                                                                  "textureOffset": [
+                                                                    24,
+                                                                    25
+                                                                  ],
+                                                                  "coordinates": [
+                                                                    -0.5,
+                                                                    23.5,
+                                                                    -1.0,
+                                                                    1.0,
+                                                                    1.0,
+                                                                    3.0
+                                                                  ]
+                                                                }
+                                                              ],
+                                                              "submodels": [
+                                                                {
+                                                                  "id": "hjointL_7",
+                                                                  "invertAxis": "xy",
+                                                                  "translate": [
+                                                                    -0.0,
+                                                                    -0.0,
+                                                                    1.5
+                                                                  ],
+                                                                  "boxes": [
+                                                                    {
+                                                                      "textureOffset": [
+                                                                        0,
+                                                                        17
+                                                                      ],
+                                                                      "coordinates": [
+                                                                        -0.5,
+                                                                        23.5,
+                                                                        -2.5,
+                                                                        1.0,
+                                                                        1.0,
+                                                                        1.0
+                                                                      ]
+                                                                    }
+                                                                  ],
+                                                                  "submodels": [
+                                                                    {
+                                                                      "id": "hair_7",
+                                                                      "invertAxis": "xy",
+                                                                      "translate": [
+                                                                        -0.0,
+                                                                        -0.0,
+                                                                        -1.5
+                                                                      ],
+                                                                      "rotate": [
+                                                                        31.39999856037367,
+                                                                        -0.0,
+                                                                        -0.0
+                                                                      ],
+                                                                      "boxes": [
+                                                                        {
+                                                                          "textureOffset": [
+                                                                            0,
+                                                                            29
+                                                                          ],
+                                                                          "coordinates": [
+                                                                            -0.5,
+                                                                            23.5,
+                                                                            -1.0,
+                                                                            1.0,
+                                                                            1.0,
+                                                                            3.0
+                                                                          ]
+                                                                        }
+                                                                      ],
+                                                                      "submodels": [
+                                                                        {
+                                                                          "id": "hjointL_8",
+                                                                          "invertAxis": "xy",
+                                                                          "translate": [
+                                                                            -0.0,
+                                                                            -0.0,
+                                                                            1.5
+                                                                          ],
+                                                                          "boxes": [
+                                                                            {
+                                                                              "textureOffset": [
+                                                                                4,
+                                                                                17
+                                                                              ],
+                                                                              "coordinates": [
+                                                                                -0.5,
+                                                                                23.5,
+                                                                                -2.5,
+                                                                                1.0,
+                                                                                1.0,
+                                                                                1.0
+                                                                              ]
+                                                                            }
+                                                                          ],
+                                                                          "submodels": [
+                                                                            {
+                                                                              "id": "hair_8",
+                                                                              "invertAxis": "xy",
+                                                                              "translate": [
+                                                                                -0.0,
+                                                                                -0.0,
+                                                                                -1.5
+                                                                              ],
+                                                                              "rotate": [
+                                                                                35.000000103246116,
+                                                                                -0.0,
+                                                                                -0.0
+                                                                              ],
+                                                                              "boxes": [
+                                                                                {
+                                                                                  "textureOffset": [
+                                                                                    8,
+                                                                                    29
+                                                                                  ],
+                                                                                  "coordinates": [
+                                                                                    -0.5,
+                                                                                    23.5,
+                                                                                    -1.0,
+                                                                                    1.0,
+                                                                                    1.0,
+                                                                                    3.0
+                                                                                  ]
+                                                                                }
+                                                                              ],
+                                                                              "submodels": [
+                                                                                {
+                                                                                  "id": "hjointL_9",
+                                                                                  "invertAxis": "xy",
+                                                                                  "translate": [
+                                                                                    -0.0,
+                                                                                    -0.0,
+                                                                                    1.5
+                                                                                  ],
+                                                                                  "boxes": [
+                                                                                    {
+                                                                                      "textureOffset": [
+                                                                                        26,
+                                                                                        17
+                                                                                      ],
+                                                                                      "coordinates": [
+                                                                                        -0.5,
+                                                                                        23.5,
+                                                                                        -2.5,
+                                                                                        1.0,
+                                                                                        1.0,
+                                                                                        1.0
+                                                                                      ]
+                                                                                    }
+                                                                                  ],
+                                                                                  "submodels": [
+                                                                                    {
+                                                                                      "id": "hair_9",
+                                                                                      "invertAxis": "xy",
+                                                                                      "translate": [
+                                                                                        -0.0,
+                                                                                        -0.0,
+                                                                                        -1.5
+                                                                                      ],
+                                                                                      "rotate": [
+                                                                                        35.000000103246116,
+                                                                                        -0.0,
+                                                                                        -0.0
+                                                                                      ],
+                                                                                      "boxes": [
+                                                                                        {
+                                                                                          "textureOffset": [
+                                                                                            52,
+                                                                                            28
+                                                                                          ],
+                                                                                          "coordinates": [
+                                                                                            -0.5,
+                                                                                            23.5,
+                                                                                            -1.0,
+                                                                                            1.0,
+                                                                                            1.0,
+                                                                                            4.0
+                                                                                          ]
+                                                                                        }
+                                                                                      ]
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hjointR",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            14.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                32,
+                0
+              ],
+              "coordinates": [
+                0.8999999999999999,
+                13.2,
+                0.7,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "hair_10",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -14.0,
+                0.0
+              ],
+              "rotate": [
+                151.19999260796058,
+                -54.0000002247749,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    16,
+                    29
+                  ],
+                  "coordinates": [
+                    -0.5,
+                    23.5,
+                    -0.5,
+                    1.0,
+                    1.0,
+                    3.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "hjointR_1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    -0.0,
+                    2.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        30,
+                        17
+                      ],
+                      "coordinates": [
+                        -0.5,
+                        23.5,
+                        -2.5,
+                        1.0,
+                        1.0,
+                        1.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "hair_11",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        -0.0,
+                        -1.5
+                      ],
+                      "rotate": [
+                        32.2000011950654,
+                        -0.0,
+                        -0.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            24,
+                            29
+                          ],
+                          "coordinates": [
+                            -0.5,
+                            23.5,
+                            -1.0,
+                            1.0,
+                            1.0,
+                            3.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "hjointR_2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.0,
+                            -0.0,
+                            1.5
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                34,
+                                17
+                              ],
+                              "coordinates": [
+                                -0.5,
+                                23.5,
+                                -2.5,
+                                1.0,
+                                1.0,
+                                1.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "hair_12",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                -0.0,
+                                -1.5
+                              ],
+                              "rotate": [
+                                33.40000170935621,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    29,
+                                    32
+                                  ],
+                                  "coordinates": [
+                                    -0.5,
+                                    23.5,
+                                    -1.0,
+                                    1.0,
+                                    1.0,
+                                    3.0
+                                  ]
+                                }
+                              ],
+                              "submodels": [
+                                {
+                                  "id": "hjointR_3",
+                                  "invertAxis": "xy",
+                                  "translate": [
+                                    -0.0,
+                                    -0.0,
+                                    1.5
+                                  ],
+                                  "boxes": [
+                                    {
+                                      "textureOffset": [
+                                        34,
+                                        19
+                                      ],
+                                      "coordinates": [
+                                        -0.5,
+                                        23.5,
+                                        -2.5,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    }
+                                  ],
+                                  "submodels": [
+                                    {
+                                      "id": "hair_13",
+                                      "invertAxis": "xy",
+                                      "translate": [
+                                        -0.0,
+                                        -0.0,
+                                        -1.5
+                                      ],
+                                      "rotate": [
+                                        -35.000000103246116,
+                                        -0.0,
+                                        -0.0
+                                      ],
+                                      "boxes": [
+                                        {
+                                          "textureOffset": [
+                                            37,
+                                            32
+                                          ],
+                                          "coordinates": [
+                                            -0.5,
+                                            23.5,
+                                            -1.0,
+                                            1.0,
+                                            1.0,
+                                            3.0
+                                          ]
+                                        }
+                                      ],
+                                      "submodels": [
+                                        {
+                                          "id": "hjointR_4",
+                                          "invertAxis": "xy",
+                                          "translate": [
+                                            -0.0,
+                                            -0.0,
+                                            1.5
+                                          ],
+                                          "boxes": [
+                                            {
+                                              "textureOffset": [
+                                                55,
+                                                20
+                                              ],
+                                              "coordinates": [
+                                                -0.5,
+                                                23.5,
+                                                -2.5,
+                                                1.0,
+                                                1.0,
+                                                1.0
+                                              ]
+                                            }
+                                          ],
+                                          "submodels": [
+                                            {
+                                              "id": "hair_14",
+                                              "invertAxis": "xy",
+                                              "translate": [
+                                                -0.0,
+                                                -0.0,
+                                                -1.5
+                                              ],
+                                              "rotate": [
+                                                -25.00000040115168,
+                                                -0.0,
+                                                -0.0
+                                              ],
+                                              "boxes": [
+                                                {
+                                                  "textureOffset": [
+                                                    45,
+                                                    32
+                                                  ],
+                                                  "coordinates": [
+                                                    -0.5,
+                                                    23.5,
+                                                    -1.0,
+                                                    1.0,
+                                                    1.0,
+                                                    3.0
+                                                  ]
+                                                }
+                                              ],
+                                              "submodels": [
+                                                {
+                                                  "id": "hjointR_5",
+                                                  "invertAxis": "xy",
+                                                  "translate": [
+                                                    -0.0,
+                                                    -0.0,
+                                                    1.5
+                                                  ],
+                                                  "boxes": [
+                                                    {
+                                                      "textureOffset": [
+                                                        59,
+                                                        20
+                                                      ],
+                                                      "coordinates": [
+                                                        -0.5,
+                                                        23.5,
+                                                        -2.5,
+                                                        1.0,
+                                                        1.0,
+                                                        1.0
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "submodels": [
+                                                    {
+                                                      "id": "hair_15",
+                                                      "invertAxis": "xy",
+                                                      "translate": [
+                                                        -0.0,
+                                                        -0.0,
+                                                        -1.5
+                                                      ],
+                                                      "rotate": [
+                                                        -33.40000170935621,
+                                                        -0.0,
+                                                        -0.0
+                                                      ],
+                                                      "boxes": [
+                                                        {
+                                                          "textureOffset": [
+                                                            0,
+                                                            33
+                                                          ],
+                                                          "coordinates": [
+                                                            -0.5,
+                                                            23.5,
+                                                            -1.0,
+                                                            1.0,
+                                                            1.0,
+                                                            3.0
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "submodels": [
+                                                        {
+                                                          "id": "hjointR_6",
+                                                          "invertAxis": "xy",
+                                                          "translate": [
+                                                            -0.0,
+                                                            -0.0,
+                                                            1.5
+                                                          ],
+                                                          "boxes": [
+                                                            {
+                                                              "textureOffset": [
+                                                                59,
+                                                                23
+                                                              ],
+                                                              "coordinates": [
+                                                                -0.5,
+                                                                23.5,
+                                                                -2.5,
+                                                                1.0,
+                                                                1.0,
+                                                                1.0
+                                                              ]
+                                                            }
+                                                          ],
+                                                          "submodels": [
+                                                            {
+                                                              "id": "hair_16",
+                                                              "invertAxis": "xy",
+                                                              "translate": [
+                                                                -0.0,
+                                                                -0.0,
+                                                                -1.5
+                                                              ],
+                                                              "rotate": [
+                                                                -33.40000170935621,
+                                                                -0.0,
+                                                                -0.0
+                                                              ],
+                                                              "boxes": [
+                                                                {
+                                                                  "textureOffset": [
+                                                                    8,
+                                                                    33
+                                                                  ],
+                                                                  "coordinates": [
+                                                                    -0.5,
+                                                                    23.5,
+                                                                    -1.0,
+                                                                    1.0,
+                                                                    1.0,
+                                                                    3.0
+                                                                  ]
+                                                                }
+                                                              ],
+                                                              "submodels": [
+                                                                {
+                                                                  "id": "hjointR_7",
+                                                                  "invertAxis": "xy",
+                                                                  "translate": [
+                                                                    -0.0,
+                                                                    -0.0,
+                                                                    1.5
+                                                                  ],
+                                                                  "boxes": [
+                                                                    {
+                                                                      "textureOffset": [
+                                                                        38,
+                                                                        24
+                                                                      ],
+                                                                      "coordinates": [
+                                                                        -0.5,
+                                                                        23.5,
+                                                                        -2.5,
+                                                                        1.0,
+                                                                        1.0,
+                                                                        1.0
+                                                                      ]
+                                                                    }
+                                                                  ],
+                                                                  "submodels": [
+                                                                    {
+                                                                      "id": "hair_17",
+                                                                      "invertAxis": "xy",
+                                                                      "translate": [
+                                                                        -0.0,
+                                                                        -0.0,
+                                                                        -1.5
+                                                                      ],
+                                                                      "rotate": [
+                                                                        31.39999856037367,
+                                                                        -0.0,
+                                                                        -0.0
+                                                                      ],
+                                                                      "boxes": [
+                                                                        {
+                                                                          "textureOffset": [
+                                                                            16,
+                                                                            33
+                                                                          ],
+                                                                          "coordinates": [
+                                                                            -0.5,
+                                                                            23.5,
+                                                                            -1.0,
+                                                                            1.0,
+                                                                            1.0,
+                                                                            3.0
+                                                                          ]
+                                                                        }
+                                                                      ],
+                                                                      "submodels": [
+                                                                        {
+                                                                          "id": "hjointR_8",
+                                                                          "invertAxis": "xy",
+                                                                          "translate": [
+                                                                            -0.0,
+                                                                            -0.0,
+                                                                            1.5
+                                                                          ],
+                                                                          "boxes": [
+                                                                            {
+                                                                              "textureOffset": [
+                                                                                46,
+                                                                                24
+                                                                              ],
+                                                                              "coordinates": [
+                                                                                -0.5,
+                                                                                23.5,
+                                                                                -2.5,
+                                                                                1.0,
+                                                                                1.0,
+                                                                                1.0
+                                                                              ]
+                                                                            }
+                                                                          ],
+                                                                          "submodels": [
+                                                                            {
+                                                                              "id": "hair_18",
+                                                                              "invertAxis": "xy",
+                                                                              "translate": [
+                                                                                -0.0,
+                                                                                -0.0,
+                                                                                -1.5
+                                                                              ],
+                                                                              "rotate": [
+                                                                                35.000000103246116,
+                                                                                -0.0,
+                                                                                -0.0
+                                                                              ],
+                                                                              "boxes": [
+                                                                                {
+                                                                                  "textureOffset": [
+                                                                                    24,
+                                                                                    33
+                                                                                  ],
+                                                                                  "coordinates": [
+                                                                                    -0.5,
+                                                                                    23.5,
+                                                                                    -1.0,
+                                                                                    1.0,
+                                                                                    1.0,
+                                                                                    3.0
+                                                                                  ]
+                                                                                }
+                                                                              ],
+                                                                              "submodels": [
+                                                                                {
+                                                                                  "id": "hjointR_9",
+                                                                                  "invertAxis": "xy",
+                                                                                  "translate": [
+                                                                                    -0.0,
+                                                                                    -0.0,
+                                                                                    1.5
+                                                                                  ],
+                                                                                  "boxes": [
+                                                                                    {
+                                                                                      "textureOffset": [
+                                                                                        54,
+                                                                                        24
+                                                                                      ],
+                                                                                      "coordinates": [
+                                                                                        -0.5,
+                                                                                        23.5,
+                                                                                        -2.5,
+                                                                                        1.0,
+                                                                                        1.0,
+                                                                                        1.0
+                                                                                      ]
+                                                                                    }
+                                                                                  ],
+                                                                                  "submodels": [
+                                                                                    {
+                                                                                      "id": "hair_19",
+                                                                                      "invertAxis": "xy",
+                                                                                      "translate": [
+                                                                                        -0.0,
+                                                                                        -0.0,
+                                                                                        -1.5
+                                                                                      ],
+                                                                                      "rotate": [
+                                                                                        35.000000103246116,
+                                                                                        -0.0,
+                                                                                        -0.0
+                                                                                      ],
+                                                                                      "boxes": [
+                                                                                        {
+                                                                                          "textureOffset": [
+                                                                                            49,
+                                                                                            33
+                                                                                          ],
+                                                                                          "coordinates": [
+                                                                                            -0.5,
+                                                                                            23.5,
+                                                                                            -1.0,
+                                                                                            1.0,
+                                                                                            1.0,
+                                                                                            4.0
+                                                                                          ]
+                                                                                        }
+                                                                                      ]
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hjointM",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            14.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                44,
+                0
+              ],
+              "coordinates": [
+                1.5,
+                12.5,
+                -1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "hair_20",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -14.0,
+                0.0
+              ],
+              "rotate": [
+                161.99999494474676,
+                -82.79999881676738,
+                7.200000220955919
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    55,
+                    33
+                  ],
+                  "coordinates": [
+                    -0.5,
+                    23.5,
+                    -0.5,
+                    1.0,
+                    1.0,
+                    3.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "hjointM_1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    -0.0,
+                    2.0
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        58,
+                        29
+                      ],
+                      "coordinates": [
+                        -0.5,
+                        23.5,
+                        -2.5,
+                        1.0,
+                        1.0,
+                        1.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "hair_21",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        -0.0,
+                        -1.5
+                      ],
+                      "rotate": [
+                        -36.20000061753693,
+                        -14.400001014869632,
+                        -36.00000110477959
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            54,
+                            38
+                          ],
+                          "coordinates": [
+                            -0.5,
+                            23.5,
+                            -1.0,
+                            1.0,
+                            1.0,
+                            3.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "hjointM_2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.0,
+                            -0.0,
+                            1.5
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                34,
+                                32
+                              ],
+                              "coordinates": [
+                                -0.5,
+                                23.5,
+                                -2.5,
+                                1.0,
+                                1.0,
+                                1.0
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "hair_22",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.0,
+                                -0.0,
+                                -1.5
+                              ],
+                              "rotate": [
+                                -35.000000103246116,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    24,
+                                    41
+                                  ],
+                                  "coordinates": [
+                                    -0.5,
+                                    23.5,
+                                    -1.0,
+                                    1.0,
+                                    1.0,
+                                    3.0
+                                  ]
+                                }
+                              ],
+                              "submodels": [
+                                {
+                                  "id": "hjointM_3",
+                                  "invertAxis": "xy",
+                                  "translate": [
+                                    -0.0,
+                                    -0.0,
+                                    1.5
+                                  ],
+                                  "boxes": [
+                                    {
+                                      "textureOffset": [
+                                        42,
+                                        32
+                                      ],
+                                      "coordinates": [
+                                        -0.5,
+                                        23.5,
+                                        -2.5,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    }
+                                  ],
+                                  "submodels": [
+                                    {
+                                      "id": "hair_23",
+                                      "invertAxis": "xy",
+                                      "translate": [
+                                        -0.0,
+                                        -0.0,
+                                        -1.5
+                                      ],
+                                      "rotate": [
+                                        -35.000000103246116,
+                                        -0.0,
+                                        -0.0
+                                      ],
+                                      "boxes": [
+                                        {
+                                          "textureOffset": [
+                                            54,
+                                            42
+                                          ],
+                                          "coordinates": [
+                                            -0.5,
+                                            23.5,
+                                            -1.0,
+                                            1.0,
+                                            1.0,
+                                            3.0
+                                          ]
+                                        }
+                                      ],
+                                      "submodels": [
+                                        {
+                                          "id": "hjointM_4",
+                                          "invertAxis": "xy",
+                                          "translate": [
+                                            -0.0,
+                                            -0.0,
+                                            1.5
+                                          ],
+                                          "boxes": [
+                                            {
+                                              "textureOffset": [
+                                                5,
+                                                33
+                                              ],
+                                              "coordinates": [
+                                                -0.5,
+                                                23.5,
+                                                -2.5,
+                                                1.0,
+                                                1.0,
+                                                1.0
+                                              ]
+                                            }
+                                          ],
+                                          "submodels": [
+                                            {
+                                              "id": "hair_24",
+                                              "invertAxis": "xy",
+                                              "translate": [
+                                                -0.0,
+                                                -0.0,
+                                                -1.5
+                                              ],
+                                              "rotate": [
+                                                -25.00000040115168,
+                                                -0.0,
+                                                -0.0
+                                              ],
+                                              "boxes": [
+                                                {
+                                                  "textureOffset": [
+                                                    29,
+                                                    44
+                                                  ],
+                                                  "coordinates": [
+                                                    -0.5,
+                                                    23.5,
+                                                    -1.0,
+                                                    1.0,
+                                                    1.0,
+                                                    3.0
+                                                  ]
+                                                }
+                                              ],
+                                              "submodels": [
+                                                {
+                                                  "id": "hjointM_5",
+                                                  "invertAxis": "xy",
+                                                  "translate": [
+                                                    -0.0,
+                                                    -0.0,
+                                                    1.5
+                                                  ],
+                                                  "boxes": [
+                                                    {
+                                                      "textureOffset": [
+                                                        13,
+                                                        33
+                                                      ],
+                                                      "coordinates": [
+                                                        -0.5,
+                                                        23.5,
+                                                        -2.5,
+                                                        1.0,
+                                                        1.0,
+                                                        1.0
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "submodels": [
+                                                    {
+                                                      "id": "hair_25",
+                                                      "invertAxis": "xy",
+                                                      "translate": [
+                                                        -0.0,
+                                                        -0.0,
+                                                        -1.5
+                                                      ],
+                                                      "rotate": [
+                                                        -36.9999986685663,
+                                                        -0.0,
+                                                        -0.0
+                                                      ],
+                                                      "boxes": [
+                                                        {
+                                                          "textureOffset": [
+                                                            37,
+                                                            44
+                                                          ],
+                                                          "coordinates": [
+                                                            -0.5,
+                                                            23.5,
+                                                            -1.0,
+                                                            1.0,
+                                                            1.0,
+                                                            3.0
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "submodels": [
+                                                        {
+                                                          "id": "hjointM_6",
+                                                          "invertAxis": "xy",
+                                                          "translate": [
+                                                            -0.0,
+                                                            -0.0,
+                                                            1.5
+                                                          ],
+                                                          "boxes": [
+                                                            {
+                                                              "textureOffset": [
+                                                                21,
+                                                                33
+                                                              ],
+                                                              "coordinates": [
+                                                                -0.5,
+                                                                23.5,
+                                                                -2.5,
+                                                                1.0,
+                                                                1.0,
+                                                                1.0
+                                                              ]
+                                                            }
+                                                          ],
+                                                          "submodels": [
+                                                            {
+                                                              "id": "hair_26",
+                                                              "invertAxis": "xy",
+                                                              "translate": [
+                                                                -0.0,
+                                                                -0.0,
+                                                                -1.5
+                                                              ],
+                                                              "rotate": [
+                                                                35.000000103246116,
+                                                                -0.0,
+                                                                -0.0
+                                                              ],
+                                                              "boxes": [
+                                                                {
+                                                                  "textureOffset": [
+                                                                    8,
+                                                                    45
+                                                                  ],
+                                                                  "coordinates": [
+                                                                    -0.5,
+                                                                    23.5,
+                                                                    -1.0,
+                                                                    1.0,
+                                                                    1.0,
+                                                                    3.0
+                                                                  ]
+                                                                }
+                                                              ],
+                                                              "submodels": [
+                                                                {
+                                                                  "id": "hjointM_7",
+                                                                  "invertAxis": "xy",
+                                                                  "translate": [
+                                                                    -0.0,
+                                                                    -0.0,
+                                                                    1.5
+                                                                  ],
+                                                                  "boxes": [
+                                                                    {
+                                                                      "textureOffset": [
+                                                                        36,
+                                                                        36
+                                                                      ],
+                                                                      "coordinates": [
+                                                                        -0.5,
+                                                                        23.5,
+                                                                        -2.5,
+                                                                        1.0,
+                                                                        1.0,
+                                                                        1.0
+                                                                      ]
+                                                                    }
+                                                                  ],
+                                                                  "submodels": [
+                                                                    {
+                                                                      "id": "hair_27",
+                                                                      "invertAxis": "xy",
+                                                                      "translate": [
+                                                                        -0.0,
+                                                                        -0.0,
+                                                                        -1.5
+                                                                      ],
+                                                                      "rotate": [
+                                                                        31.39999856037367,
+                                                                        -0.0,
+                                                                        -0.0
+                                                                      ],
+                                                                      "boxes": [
+                                                                        {
+                                                                          "textureOffset": [
+                                                                            16,
+                                                                            45
+                                                                          ],
+                                                                          "coordinates": [
+                                                                            -0.5,
+                                                                            23.5,
+                                                                            -1.0,
+                                                                            1.0,
+                                                                            1.0,
+                                                                            3.0
+                                                                          ]
+                                                                        }
+                                                                      ],
+                                                                      "submodels": [
+                                                                        {
+                                                                          "id": "hjointM_8",
+                                                                          "invertAxis": "xy",
+                                                                          "translate": [
+                                                                            -0.0,
+                                                                            -0.0,
+                                                                            1.5
+                                                                          ],
+                                                                          "boxes": [
+                                                                            {
+                                                                              "textureOffset": [
+                                                                                44,
+                                                                                36
+                                                                              ],
+                                                                              "coordinates": [
+                                                                                -0.5,
+                                                                                23.5,
+                                                                                -2.5,
+                                                                                1.0,
+                                                                                1.0,
+                                                                                1.0
+                                                                              ]
+                                                                            }
+                                                                          ],
+                                                                          "submodels": [
+                                                                            {
+                                                                              "id": "hair_28",
+                                                                              "invertAxis": "xy",
+                                                                              "translate": [
+                                                                                -0.0,
+                                                                                -0.0,
+                                                                                -1.5
+                                                                              ],
+                                                                              "rotate": [
+                                                                                35.000000103246116,
+                                                                                -0.0,
+                                                                                -0.0
+                                                                              ],
+                                                                              "boxes": [
+                                                                                {
+                                                                                  "textureOffset": [
+                                                                                    24,
+                                                                                    45
+                                                                                  ],
+                                                                                  "coordinates": [
+                                                                                    -0.5,
+                                                                                    23.5,
+                                                                                    -1.0,
+                                                                                    1.0,
+                                                                                    1.0,
+                                                                                    3.0
+                                                                                  ]
+                                                                                }
+                                                                              ],
+                                                                              "submodels": [
+                                                                                {
+                                                                                  "id": "hjointM_9",
+                                                                                  "invertAxis": "xy",
+                                                                                  "translate": [
+                                                                                    -0.0,
+                                                                                    -0.0,
+                                                                                    1.5
+                                                                                  ],
+                                                                                  "boxes": [
+                                                                                    {
+                                                                                      "textureOffset": [
+                                                                                        6,
+                                                                                        37
+                                                                                      ],
+                                                                                      "coordinates": [
+                                                                                        -0.5,
+                                                                                        23.5,
+                                                                                        -2.5,
+                                                                                        1.0,
+                                                                                        1.0,
+                                                                                        1.0
+                                                                                      ]
+                                                                                    }
+                                                                                  ],
+                                                                                  "submodels": [
+                                                                                    {
+                                                                                      "id": "hair_29",
+                                                                                      "invertAxis": "xy",
+                                                                                      "translate": [
+                                                                                        -0.0,
+                                                                                        -0.0,
+                                                                                        -1.5
+                                                                                      ],
+                                                                                      "rotate": [
+                                                                                        35.000000103246116,
+                                                                                        -0.0,
+                                                                                        -0.0
+                                                                                      ],
+                                                                                      "boxes": [
+                                                                                        {
+                                                                                          "textureOffset": [
+                                                                                            50,
+                                                                                            47
+                                                                                          ],
+                                                                                          "coordinates": [
+                                                                                            -0.5,
+                                                                                            23.5,
+                                                                                            -1.0,
+                                                                                            1.0,
+                                                                                            1.0,
+                                                                                            4.0
+                                                                                          ]
+                                                                                        }
+                                                                                      ]
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointH",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            16.9,
+            7.699999999999999
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                34,
+                4
+              ],
+              "coordinates": [
+                -0.5,
+                6.600000000000001,
+                -9.7,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "head",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -19.5,
+                -6.299999999999999
+              ],
+              "rotate": [
+                -73.19999928610324,
+                14.400001014869632,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    2,
+                    11
+                  ],
+                  "coordinates": [
+                    -4.0,
+                    26.6,
+                    -5.4,
+                    8.0,
+                    6.0,
+                    8.0
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "mouth",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    2.6000000000000014,
+                    2.6
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        26,
+                        11
+                      ],
+                      "coordinates": [
+                        -3.0,
+                        22.0,
+                        -8.0,
+                        6.0,
+                        2.0,
+                        4.0
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "jointM",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.0,
+                        1.0,
+                        -8.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            58,
+                            5
+                          ],
+                          "coordinates": [
+                            -1.0,
+                            22.0,
+                            4.0,
+                            1.0,
+                            1.0,
+                            1.0
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "mouth_1",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.0,
+                            -1.0,
+                            3.7
+                          ],
+                          "rotate": [
+                            21.000000405722346,
+                            -0.0,
+                            -0.0
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                34,
+                                17
+                              ],
+                              "coordinates": [
+                                -4.0,
+                                22.0,
+                                -4.0,
+                                8.0,
+                                2.0,
+                                5.0
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jd",
+          "invertAxis": "xy",
+          "translate": [
+            2.0,
+            14.0,
+            3.0
+          ],
+          "rotate": [
+            0.0,
+            -28.800001456781466,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                5,
+                25
+              ],
+              "coordinates": [
+                -2.5,
+                9.5,
+                -3.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jd_1",
+          "invertAxis": "xy",
+          "translate": [
+            -2.0,
+            14.0,
+            3.0
+          ],
+          "rotate": [
+            0.0,
+            28.800001456781466,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                58,
+                27
+              ],
+              "coordinates": [
+                1.5,
+                9.5,
+                -3.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.ry": "this.ry + sin(age * 0.08) * 0.015"
+        }
+      ]
+    },
+    {
+      "part": "right_arm",
+      "id": "srp_right_arm",
+      "invertAxis": "xy",
+      "translate": [
+        -5,
+        -22,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "jointRAX",
+          "invertAxis": "xy",
+          "translate": [
+            5.0,
+            12.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                40,
+                0
+              ],
+              "coordinates": [
+                1.5,
+                9.5,
+                -3.5,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b_3",
+          "invertAxis": "xy",
+          "translate": [
+            5.0,
+            12.0,
+            3.0
+          ],
+          "rotate": [
+            14.400001014869632,
+            25.19999991390902,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                34,
+                4
+              ],
+              "coordinates": [
+                0.0,
+                6.300000000000001,
+                -3.2,
+                3.0,
+                3.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointRL2",
+          "invertAxis": "xy",
+          "translate": [
+            3.0,
+            12.0,
+            -3.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                26,
+                8
+              ],
+              "coordinates": [
+                1.5,
+                3.5,
+                2.5,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointRAY",
+          "invertAxis": "xy",
+          "translate": [
+            3.0,
+            12.0,
+            3.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                5,
+                29
+              ],
+              "coordinates": [
+                1.5,
+                9.5,
+                -3.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "leftarm_3",
+              "invertAxis": "xy",
+              "translate": [
+                2.0,
+                -14.0,
+                -2.5
+              ],
+              "rotate": [
+                161.99999494474676,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    8,
+                    37
+                  ],
+                  "coordinates": [
+                    -1.0,
+                    18.0,
+                    -1.5,
+                    2.0,
+                    6.0,
+                    2.0
+                  ],
+                  "mirrorTexture": [
+                    true,
+                    false
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "jointRA1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    6.0,
+                    -0.5
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        13,
+                        29
+                      ],
+                      "coordinates": [
+                        -0.5,
+                        17.5,
+                        -0.5,
+                        1.0,
+                        1.0,
+                        1.0
+                      ],
+                      "mirrorTexture": [
+                        true,
+                        false
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "leftarm_4",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -0.5,
+                        -6.0,
+                        0.0
+                      ],
+                      "rotate": [
+                        -125.99999670475611,
+                        -0.0,
+                        -0.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            16,
+                            37
+                          ],
+                          "coordinates": [
+                            -0.5,
+                            18.0,
+                            -1.0,
+                            2.0,
+                            6.0,
+                            2.0
+                          ],
+                          "mirrorTexture": [
+                            true,
+                            false
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "jointRA2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            0.5,
+                            6.0,
+                            0.0
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                21,
+                                29
+                              ],
+                              "coordinates": [
+                                -0.5,
+                                17.5,
+                                -0.5,
+                                1.0,
+                                1.0,
+                                1.0
+                              ],
+                              "mirrorTexture": [
+                                true,
+                                false
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "leftarm_5",
+                              "invertAxis": "xy",
+                              "translate": [
+                                -0.5,
+                                -6.0,
+                                0.0
+                              ],
+                              "rotate": [
+                                -36.00000110477959,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    46,
+                                    38
+                                  ],
+                                  "coordinates": [
+                                    -0.5,
+                                    13.0,
+                                    -1.0,
+                                    2.0,
+                                    11.0,
+                                    2.0
+                                  ],
+                                  "mirrorTexture": [
+                                    true,
+                                    false
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    },
+    {
+      "part": "left_arm",
+      "id": "srp_left_arm",
+      "invertAxis": "xy",
+      "translate": [
+        5,
+        -22,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "jointLAX",
+          "invertAxis": "xy",
+          "translate": [
+            -5.0,
+            12.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                36,
+                0
+              ],
+              "coordinates": [
+                -2.5,
+                9.5,
+                -3.5,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b_2",
+          "invertAxis": "xy",
+          "translate": [
+            -5.0,
+            12.0,
+            3.0
+          ],
+          "rotate": [
+            -93.5999954239756,
+            25.19999991390902,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                24,
+                2
+              ],
+              "coordinates": [
+                -3.0,
+                6.800000000000001,
+                -1.9,
+                3.0,
+                2.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b_4",
+          "invertAxis": "xy",
+          "translate": [
+            -5.0,
+            12.0,
+            3.0
+          ],
+          "rotate": [
+            -7.200000220955919,
+            -18.0000002659109,
+            32.399999561907144
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                48,
+                6
+              ],
+              "coordinates": [
+                -3.0,
+                6.800000000000001,
+                -1.7999999999999998,
+                3.0,
+                2.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointLL2",
+          "invertAxis": "xy",
+          "translate": [
+            -3.0,
+            12.0,
+            -3.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                58,
+                7
+              ],
+              "coordinates": [
+                -2.5,
+                3.5,
+                2.5,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jointLAY",
+          "invertAxis": "xy",
+          "translate": [
+            -3.0,
+            12.0,
+            3.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                13,
+                25
+              ],
+              "coordinates": [
+                -2.5,
+                9.5,
+                -3.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "leftarm",
+              "invertAxis": "xy",
+              "translate": [
+                -2.0,
+                -14.0,
+                -2.5
+              ],
+              "rotate": [
+                161.99999494474676,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    30,
+                    36
+                  ],
+                  "coordinates": [
+                    -1.0,
+                    18.0,
+                    -1.5,
+                    2.0,
+                    6.0,
+                    2.0
+                  ],
+                  "mirrorTexture": [
+                    true,
+                    false
+                  ]
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "jointLA1",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -0.0,
+                    6.0,
+                    -0.5
+                  ],
+                  "boxes": [
+                    {
+                      "textureOffset": [
+                        21,
+                        25
+                      ],
+                      "coordinates": [
+                        -0.5,
+                        17.5,
+                        -0.5,
+                        1.0,
+                        1.0,
+                        1.0
+                      ],
+                      "mirrorTexture": [
+                        true,
+                        false
+                      ]
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "leftarm_1",
+                      "invertAxis": "xy",
+                      "translate": [
+                        0.5,
+                        -6.0,
+                        0.0
+                      ],
+                      "rotate": [
+                        -125.99999670475611,
+                        -0.0,
+                        -0.0
+                      ],
+                      "boxes": [
+                        {
+                          "textureOffset": [
+                            38,
+                            36
+                          ],
+                          "coordinates": [
+                            -1.5,
+                            18.0,
+                            -1.0,
+                            2.0,
+                            6.0,
+                            2.0
+                          ],
+                          "mirrorTexture": [
+                            true,
+                            false
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "jointLA2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -0.5,
+                            6.0,
+                            0.0
+                          ],
+                          "boxes": [
+                            {
+                              "textureOffset": [
+                                57,
+                                25
+                              ],
+                              "coordinates": [
+                                -0.5,
+                                17.5,
+                                -0.5,
+                                1.0,
+                                1.0,
+                                1.0
+                              ],
+                              "mirrorTexture": [
+                                true,
+                                false
+                              ]
+                            }
+                          ],
+                          "submodels": [
+                            {
+                              "id": "leftarm_2",
+                              "invertAxis": "xy",
+                              "translate": [
+                                0.5,
+                                -6.0,
+                                0.0
+                              ],
+                              "rotate": [
+                                -36.00000110477959,
+                                -0.0,
+                                -0.0
+                              ],
+                              "boxes": [
+                                {
+                                  "textureOffset": [
+                                    0,
+                                    37
+                                  ],
+                                  "coordinates": [
+                                    -1.5,
+                                    13.0,
+                                    -1.0,
+                                    2.0,
+                                    11.0,
+                                    2.0
+                                  ],
+                                  "mirrorTexture": [
+                                    true,
+                                    false
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    },
+    {
+      "part": "right_leg",
+      "id": "srp_right_leg",
+      "invertAxis": "xy",
+      "translate": [
+        -1.9,
+        -12,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "leg_2",
+          "invertAxis": "xy",
+          "translate": [
+            -0.10000000000000009,
+            2.0,
+            -3.0
+          ],
+          "rotate": [
+            -43.20000075277771,
+            -25.19999991390902,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                40,
+                24
+              ],
+              "coordinates": [
+                1.0,
+                4.0,
+                2.0,
+                2.0,
+                6.0,
+                2.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_3",
+          "invertAxis": "xy",
+          "translate": [
+            -0.10000000000000009,
+            8.0,
+            -3.0
+          ],
+          "rotate": [
+            50.39999982781804,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                48,
+                24
+              ],
+              "coordinates": [
+                1.0,
+                -2.0,
+                2.0,
+                2.0,
+                6.0,
+                2.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    },
+    {
+      "part": "left_leg",
+      "id": "srp_left_leg",
+      "invertAxis": "xy",
+      "translate": [
+        1.9,
+        -12,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "leg",
+          "invertAxis": "xy",
+          "translate": [
+            0.10000000000000009,
+            2.0,
+            -3.0
+          ],
+          "rotate": [
+            -43.20000075277771,
+            25.19999991390902,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                55,
+                12
+              ],
+              "coordinates": [
+                -3.0,
+                4.0,
+                2.0,
+                2.0,
+                6.0,
+                2.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_1",
+          "invertAxis": "xy",
+          "translate": [
+            0.10000000000000009,
+            8.0,
+            -3.0
+          ],
+          "rotate": [
+            50.39999982781804,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                32,
+                24
+              ],
+              "coordinates": [
+                -3.0,
+                -2.0,
+                2.0,
+                2.0,
+                6.0,
+                2.0
+              ],
+              "mirrorTexture": [
+                true,
+                false
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    }
+  ]
+}

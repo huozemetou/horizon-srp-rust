@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "variant=eme": [
+      {
+        "model": "srp_core:block/infestedore_eme"
+      },
+      {
+        "model": "srp_core:block/infestedore_eme"
+      },
+      {
+        "model": "srp_core:block/infestedore_eme"
+      },
+      {
+        "model": "srp_core:block/infestedore_eme"
+      }
+    ]
+  }
+}

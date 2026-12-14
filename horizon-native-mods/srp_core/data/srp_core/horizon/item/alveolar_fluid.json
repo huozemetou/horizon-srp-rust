@@ -1,0 +1,27 @@
+{
+  "components": {
+    "minecraft:consumable": {
+      "animation": "drink",
+      "consume_seconds": 1.6,
+      "on_consume_effects": [
+        {
+          "effects": [
+            {
+              "amplifier": 0,
+              "duration": 600,
+              "id": "minecraft:jump_boost"
+            },
+            {
+              "amplifier": 0,
+              "duration": 600,
+              "id": "minecraft:speed"
+            }
+          ],
+          "type": "minecraft:apply_effects"
+        }
+      ]
+    }
+  },
+  "max_stack_size": 1,
+  "template": "minecraft:potion"
+}

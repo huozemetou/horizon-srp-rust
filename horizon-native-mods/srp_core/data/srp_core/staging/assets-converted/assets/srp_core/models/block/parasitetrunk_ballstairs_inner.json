@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "srp_core:block/parasitetrunk_ball",
+    "top": "srp_core:block/parasitetrunk_ball",
+    "side": "srp_core:block/parasitetrunk_ball_side"
+  }
+}

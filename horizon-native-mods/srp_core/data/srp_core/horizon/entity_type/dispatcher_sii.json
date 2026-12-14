@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 70.0,
+    "minecraft:movement_speed": 0.0,
+    "minecraft:attack_damage": 7.0
+  },
+  "model": "srp_core:monster/dodsii",
+  "texture": "srp_core:entity/monster/dodsii"
+}

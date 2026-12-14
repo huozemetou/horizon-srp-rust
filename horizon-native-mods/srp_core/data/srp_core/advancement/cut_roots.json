@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "reached_1000_rupter_kills": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.cut_roots.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "minecraft:shears"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.cut_roots.title"
+    }
+  },
+  "parent": "srp_core:sepeku"
+}

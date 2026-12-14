@@ -1,0 +1,7 @@
+{
+  "components": {
+    "minecraft:max_damage": 1561
+  },
+  "max_stack_size": 64,
+  "template": "minecraft:iron_nugget"
+}

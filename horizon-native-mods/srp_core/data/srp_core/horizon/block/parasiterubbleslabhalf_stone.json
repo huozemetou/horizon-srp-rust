@@ -1,0 +1,24 @@
+{
+  "properties": {
+    "hardness": 2.3,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": true
+  },
+  "state_properties": {
+    "half": {
+      "type": "enum",
+      "values": [
+        "bottom",
+        "top"
+      ]
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "stone"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

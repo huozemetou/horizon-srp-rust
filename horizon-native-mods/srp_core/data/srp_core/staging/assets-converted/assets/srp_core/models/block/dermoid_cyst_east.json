@@ -1,0 +1,53 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "srp_core:block/dermoid_cyst_side",
+    "front": "srp_core:block/dermoid_cyst_front",
+    "back": "srp_core:block/dermoid_cyst_back",
+    "side": "srp_core:block/dermoid_cyst_side",
+    "top": "srp_core:block/dermoid_cyst_top",
+    "bottom": "srp_core:block/dermoid_cyst_bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#front"
+        },
+        "west": {
+          "texture": "#back"
+        },
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side",
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#top",
+          "rotation": 90
+        },
+        "down": {
+          "texture": "#bottom",
+          "rotation": 90
+        }
+      }
+    }
+  ]
+}

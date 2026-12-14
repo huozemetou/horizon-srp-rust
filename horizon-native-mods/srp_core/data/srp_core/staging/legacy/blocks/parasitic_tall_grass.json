@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:tall_grass",
+  "properties": {
+    "hardness": 0.0
+  }
+}

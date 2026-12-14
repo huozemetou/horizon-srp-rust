@@ -1,0 +1,65 @@
+{
+  "blocks_count": 24,
+  "bytes": 400,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:meteor_fragment_small2",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasiterubbledense",
+      "Properties": {
+        "variant": "wall"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "bone"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "mud"
+      }
+    },
+    {
+      "Name": "srparasites:infestedbush",
+      "Properties": {
+        "end": "false",
+        "node": "false",
+        "variant": "grass1"
+      }
+    },
+    {
+      "Name": "srparasites:deadblood",
+      "Properties": {
+        "level": "0"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestainslabhalf",
+      "Properties": {
+        "half": "bottom",
+        "variant": "mud"
+      }
+    }
+  ],
+  "size": [
+    4,
+    3,
+    4
+  ],
+  "source_path": "assets/srparasites/structures/meteor_fragment_small2.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

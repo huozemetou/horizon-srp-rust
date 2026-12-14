@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "part=top": {
+      "model": "srp_core:block/deadhead_grass_tall_top"
+    },
+    "part=bottom": {
+      "model": "srp_core:block/deadhead_grass_tall_bottom"
+    }
+  }
+}

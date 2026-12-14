@@ -1,0 +1,9 @@
+{
+  "$schema": "srp-core-staging/biome/1",
+  "horizon_support": "unsupported; staged only, not loaded from data/<id>/horizon/",
+  "id": "srp_core:biomeheart",
+  "note": "registry/biome-ids.txt includes this id, but SRPBlocks.java declares it as a block (already generated at srp_core:biomeheart); no biome fields exist in the reference.",
+  "reference_id": "srparasites:biomeheart",
+  "spawners": {},
+  "status": "block_not_a_biome"
+}

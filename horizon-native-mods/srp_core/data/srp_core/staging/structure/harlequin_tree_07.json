@@ -1,0 +1,71 @@
+{
+  "blocks_count": 87,
+  "bytes": 657,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:harlequin_tree_07",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:hair_follicle_block",
+      "Properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "Name": "srparasites:locs_block",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:alveoli_growth",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:alveoli",
+      "Properties": {
+        "active": "true",
+        "depleted": "false"
+      }
+    },
+    {
+      "Name": "srparasites:tresses_hair",
+      "Properties": {
+        "facing": "north",
+        "half": "lower",
+        "variant": "sunflower"
+      }
+    },
+    {
+      "Name": "srparasites:tresses_hair",
+      "Properties": {
+        "facing": "north",
+        "half": "upper",
+        "variant": "sunflower"
+      }
+    },
+    {
+      "Name": "srparasites:lipoma_mass",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:hirsute_hair",
+      "Properties": {}
+    }
+  ],
+  "size": [
+    7,
+    12,
+    7
+  ],
+  "source_path": "assets/srparasites/structures/harlequin_tree_07.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

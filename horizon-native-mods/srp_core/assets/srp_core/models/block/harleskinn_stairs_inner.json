@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "srp_core:block/harleskinn_block",
+    "top": "srp_core:block/harleskinn_block",
+    "side": "srp_core:block/harleskinn_block"
+  }
+}

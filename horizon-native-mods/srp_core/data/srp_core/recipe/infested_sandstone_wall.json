@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": "srp_core:inf_ss"
+  },
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "count": 6,
+    "id": "srp_core:infested_sandstone_wall"
+  },
+  "type": "minecraft:crafting_shaped"
+}

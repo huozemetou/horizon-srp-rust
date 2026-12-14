@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "srp_core:block/infuser_furnace"
+    },
+    "facing=south": {
+      "model": "srp_core:block/infuser_furnace",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "srp_core:block/infuser_furnace",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "srp_core:block/infuser_furnace",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "detected_beckon_siv": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.monument.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:beckon_drop"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.monument.title"
+    }
+  },
+  "parent": "srp_core:kill_beckon_s4"
+}

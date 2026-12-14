@@ -1,0 +1,10 @@
+{
+  "ingredients": [
+    "srp_core:ada_yelloweye_drop"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:infested_bonemeal"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,24 @@
+{
+  "properties": {
+    "hardness": 0.4,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:grass_block"
+  },
+  "state_properties": {
+    "end": {
+      "type": "boolean"
+    },
+    "node": {
+      "type": "boolean"
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "infected"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

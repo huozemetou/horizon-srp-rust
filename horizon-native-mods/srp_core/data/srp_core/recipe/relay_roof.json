@@ -1,0 +1,18 @@
+{
+  "key": {
+    "B": "srp_core:bone",
+    "R": "minecraft:repeater",
+    "S": "srp_core:tissue_spike",
+    "X": "srp_core:semiorganic_ingot"
+  },
+  "pattern": [
+    " B ",
+    "XSX",
+    "XRX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:relay_roof"
+  },
+  "type": "minecraft:crafting_shaped"
+}

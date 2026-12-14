@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=wall": [
+      {
+        "model": "srp_core:block/parasiterubbledense_wall"
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_wall",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_wall",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_wall",
+        "y": 270
+      }
+    ]
+  }
+}

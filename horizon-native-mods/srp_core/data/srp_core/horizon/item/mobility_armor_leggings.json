@@ -1,0 +1,27 @@
+{
+  "components": {
+    "minecraft:attribute_modifiers": [
+      {
+        "amount": 6.0,
+        "id": "minecraft:base_armor",
+        "operation": "add_value",
+        "slot": "legs",
+        "type": "minecraft:armor"
+      },
+      {
+        "amount": 1.0,
+        "id": "minecraft:base_armor_toughness",
+        "operation": "add_value",
+        "slot": "legs",
+        "type": "minecraft:armor_toughness"
+      }
+    ],
+    "minecraft:equippable": {
+      "asset_id": "minecraft:iron",
+      "slot": "legs"
+    },
+    "minecraft:max_damage": 28
+  },
+  "max_stack_size": 1,
+  "template": "minecraft:iron_nugget"
+}

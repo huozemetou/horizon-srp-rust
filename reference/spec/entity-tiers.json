@@ -1,0 +1,1117 @@
+{
+  "entities": {
+    "abo_bodies": {
+      "category": "EntityAboBodies",
+      "config_field": "nexussiLoosingEPValue",
+      "death_penalty": 3,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityAboBodies",
+      "source": "EntityAboBodies.java:102"
+    },
+    "abo_head": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityAboHead",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "ada_arachnida": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityRanracAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_bolster": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityBanoAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_burrower": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityZaaAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_devourer": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLumAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_longarms": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityShycoAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_manducater": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHullAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_reeker": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityNoglaAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_summoner": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityCanraAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_tozoon": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityWymoAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_vermin": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityIkiAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_viscera": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityGimAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "ada_yelloweye": {
+      "category": "EntityPAdapted",
+      "config_field": "adaptedLoosingEPValue",
+      "death_penalty": 200,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityEmanaAdapted",
+      "source": "EntityPAdapted.java:100"
+    },
+    "airscrew": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLeer",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "anc_dreadnaut": {
+      "category": "EntityPAncient",
+      "config_field": "ancientLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityOronco",
+      "source": "EntityPAncient.java:65"
+    },
+    "anc_dreadnaut_ten": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityOroncoTen",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "anc_overlord": {
+      "category": "EntityPAncient",
+      "config_field": "ancientLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityTerla",
+      "source": "EntityPAncient.java:65"
+    },
+    "anc_pod": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityDropPod",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "ancientball": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileAncientball",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "antiinfestedblock": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityThrowableAntiInfestedBlock",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "architect": {
+      "category": "EntityPPreeminent",
+      "config_field": "preeminentLoosingEPValue",
+      "death_penalty": 30000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityTenn",
+      "source": "EntityPPreeminent.java:123"
+    },
+    "ballball": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileAngedball",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "ballmall": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileLenciaBall",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "balltall": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileElviaBall",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "beckon_si": {
+      "category": "EntityVenkrol",
+      "config_field": "nexussiLoosingEPValue",
+      "death_penalty": 3,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityVenkrol",
+      "source": "EntityVenkrol.java:69"
+    },
+    "beckon_sii": {
+      "category": "EntityVenkrolSII",
+      "config_field": "nexussiiLoosingEPValue",
+      "death_penalty": 15,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityVenkrolSII",
+      "source": "EntityVenkrolSII.java:64"
+    },
+    "beckon_siii": {
+      "category": "EntityVenkrolSIII",
+      "config_field": "nexussiiiLoosingEPValue",
+      "death_penalty": 150,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityVenkrolSIII",
+      "source": "EntityVenkrolSIII.java:64"
+    },
+    "beckon_siv": {
+      "category": "EntityVenkrolSIV",
+      "config_field": "nexussivLoosingEPValue",
+      "death_penalty": 20000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityVenkrolSIV",
+      "source": "EntityVenkrolSIV.java:96"
+    },
+    "biomass": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityBiomass",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "biomassball": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileBiomass",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "bogle": {
+      "category": "EntityPPreeminent",
+      "config_field": "preeminentLoosingEPValue",
+      "death_penalty": 30000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLencia",
+      "source": "EntityPPreeminent.java:123"
+    },
+    "bomb": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityBomb",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "bomber_heavy": {
+      "category": "EntityPPreeminent",
+      "config_field": "preeminentLoosingEPValue",
+      "death_penalty": 30000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityJinjo",
+      "source": "EntityPPreeminent.java:123"
+    },
+    "bomber_light": {
+      "category": "EntityPPure",
+      "config_field": "pureLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityOmboo",
+      "source": "EntityPPure.java:129"
+    },
+    "buglin": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLodo",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "carrier_colony": {
+      "category": "EntityPPreeminent",
+      "config_field": "preeminentLoosingEPValue",
+      "death_penalty": 30000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityVesta",
+      "source": "EntityPPreeminent.java:123"
+    },
+    "carrier_flying": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityButhol",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "carrier_heavy": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityRathol",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "carrier_light": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityGothol",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "carrier_worm": {
+      "category": "EntityQuac",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityQuac",
+      "source": "EntityQuac.java:132"
+    },
+    "cloudtoxic": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityToxicCloud",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "crux": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityCruxA",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "crux_incomplete": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityCruxB",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "dispatcher_si": {
+      "category": "EntityDod",
+      "config_field": "nexussiLoosingEPValue",
+      "death_penalty": 3,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityDod",
+      "source": "EntityDod.java:51"
+    },
+    "dispatcher_sii": {
+      "category": "EntityDodSII",
+      "config_field": "nexussiiLoosingEPValue",
+      "death_penalty": 15,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityDodSII",
+      "source": "EntityDodSII.java:55"
+    },
+    "dispatcher_siii": {
+      "category": "EntityDodSIII",
+      "config_field": "nexussiiiLoosingEPValue",
+      "death_penalty": 150,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityDodSIII",
+      "source": "EntityDodSIII.java:55"
+    },
+    "dispatcher_siv": {
+      "category": "EntityDodSIV",
+      "config_field": "nexussivLoosingEPValue",
+      "death_penalty": 20000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityDodSIV",
+      "source": "EntityDodSIV.java:79"
+    },
+    "dispatcherten": {
+      "category": "EntityPStationary",
+      "config_field": "turretLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityDodT",
+      "source": "EntityPStationary.java:103"
+    },
+    "draconite": {
+      "category": "EntityPDerived",
+      "config_field": "derivedLoosingEPValue",
+      "death_penalty": 45000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHeblu",
+      "source": "EntityPDerived.java:63"
+    },
+    "dredge": {
+      "category": "EntityDone",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityDone",
+      "source": "EntityDone.java:132"
+    },
+    "fer_bear": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerBear",
+      "source": "EntityPFeral.java:91"
+    },
+    "fer_cow": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerCow",
+      "source": "EntityPFeral.java:91"
+    },
+    "fer_enderman": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerEnderman",
+      "source": "EntityPFeral.java:91"
+    },
+    "fer_horse": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerHorse",
+      "source": "EntityPFeral.java:91"
+    },
+    "fer_human": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerHuman",
+      "source": "EntityPFeral.java:91"
+    },
+    "fer_pig": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerPig",
+      "source": "EntityPFeral.java:91"
+    },
+    "fer_sheep": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerSheep",
+      "source": "EntityPFeral.java:91"
+    },
+    "fer_villager": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerVillager",
+      "source": "EntityPFeral.java:91"
+    },
+    "fer_wolf": {
+      "category": "EntityPFeral",
+      "config_field": "feralLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFerWolf",
+      "source": "EntityPFeral.java:91"
+    },
+    "gnat": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityAta",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "gore": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityGore",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "grunt": {
+      "category": "EntityPPure",
+      "config_field": "pureLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFlog",
+      "source": "EntityPPure.java:129"
+    },
+    "haunter": {
+      "category": "EntityPPreeminent",
+      "config_field": "preeminentLoosingEPValue",
+      "death_penalty": 30000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityPheon",
+      "source": "EntityPPreeminent.java:123"
+    },
+    "heblu_light": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileHebluLight",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "heed": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHeed",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "hi_blaze": {
+      "category": "EntityPHijacked",
+      "config_field": "hijackedLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHiBlaze",
+      "source": "EntityPHijacked.java:68"
+    },
+    "hi_golem": {
+      "category": "EntityPHijacked",
+      "config_field": "hijackedLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHiGolem",
+      "source": "EntityPHijacked.java:68"
+    },
+    "hi_skeleton": {
+      "category": "EntityPHijacked",
+      "config_field": "hijackedLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHiSkeleton",
+      "source": "EntityPHijacked.java:68"
+    },
+    "homming": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileHomming",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "host": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHost",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "hostii": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHostII",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "incompleteform_medium": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInhooM",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "incompleteform_small": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInhooS",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "kirin": {
+      "category": "EntityPDerived",
+      "config_field": "derivedLoosingEPValue",
+      "death_penalty": 45000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityKirin",
+      "source": "EntityPDerived.java:63"
+    },
+    "kirin_slash": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileKirinSlash",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "kyphosis": {
+      "category": "EntityPStationary",
+      "config_field": "turretLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityTonro",
+      "source": "EntityPStationary.java:103"
+    },
+    "lice": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityViin",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "mangler": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityNuuh",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "mar_bear": {
+      "category": "EntityPAssimara",
+      "config_field": "assimaraLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntitySpeBear",
+      "source": "EntityPAssimara.java:24"
+    },
+    "mar_cow": {
+      "category": "EntityPAssimara",
+      "config_field": "assimaraLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntitySpeCow",
+      "source": "EntityPAssimara.java:24"
+    },
+    "mar_enderman": {
+      "category": "EntityPAssimara",
+      "config_field": "assimaraLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntitySpeEnderman",
+      "source": "EntityPAssimara.java:24"
+    },
+    "mar_human": {
+      "category": "EntityPAssimara",
+      "config_field": "assimaraLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntitySpeHuman",
+      "source": "EntityPAssimara.java:24"
+    },
+    "mar_sheep": {
+      "category": "EntityPAssimara",
+      "config_field": "assimaraLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntitySpeSheep",
+      "source": "EntityPAssimara.java:24"
+    },
+    "mar_villager": {
+      "category": "EntityPAssimara",
+      "config_field": "assimaraLoosingEPValue",
+      "death_penalty": 5,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntitySpeVillager",
+      "source": "EntityPAssimara.java:24"
+    },
+    "marauder": {
+      "category": "EntityPPure",
+      "config_field": "pureLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityEsor",
+      "source": "EntityPPure.java:129"
+    },
+    "meteor": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityMeteor",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "missile": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileDragonE",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "monarch": {
+      "category": "EntityPPure",
+      "config_field": "pureLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityOrch",
+      "source": "EntityPPure.java:129"
+    },
+    "movingflesh": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLesh",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "nade": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityNade",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "nadeball": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileNade",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "orbboom": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityOrbBoom",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "orbscary": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityOrbScary",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "orbvoid": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityOrbVoid",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "overseer": {
+      "category": "EntityPPure",
+      "config_field": "pureLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityAlafha",
+      "source": "EntityPPure.java:129"
+    },
+    "pri_arachnida": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityRanrac",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_bolster": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityBano",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_burrower": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityZaa",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_devourer": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLum",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_longarms": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityShyco",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_manducater": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityHull",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_reeker": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityNogla",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_summoner": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityCanra",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_tozoon": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityWymo",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_vermin": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityIki",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_viscera": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityGim",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pri_yelloweye": {
+      "category": "EntityPPrimitive",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityEmana",
+      "source": "EntityPPrimitive.java:114"
+    },
+    "pullingball": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectilePullball",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "remain": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityRemain",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "rooter_si": {
+      "category": "EntityLeem",
+      "config_field": "nexussiLoosingEPValue",
+      "death_penalty": 3,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLeem",
+      "source": "EntityLeem.java:57"
+    },
+    "rooter_sii": {
+      "category": "EntityLeemSII",
+      "config_field": "nexussiiLoosingEPValue",
+      "death_penalty": 15,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLeemSII",
+      "source": "EntityLeemSII.java:61"
+    },
+    "rooter_siii": {
+      "category": "EntityLeemSIII",
+      "config_field": "nexussiiiLoosingEPValue",
+      "death_penalty": 150,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLeemSIII",
+      "source": "EntityLeemSIII.java:72"
+    },
+    "rooter_siv": {
+      "category": "EntityLeemSIV",
+      "config_field": "nexussivLoosingEPValue",
+      "death_penalty": 20000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLeemSIV",
+      "source": "EntityLeemSIV.java:71"
+    },
+    "rooterball": {
+      "category": "EntityPStationary",
+      "config_field": "turretLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityLeemB",
+      "source": "EntityPStationary.java:103"
+    },
+    "rupter": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityMudo",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "salivaball": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileAlafhaBall",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "salivaeff": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileEffects",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "scent": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityParasiticScent",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "seeker": {
+      "category": "EntityPPure",
+      "config_field": "pureLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntitySoo",
+      "source": "EntityPPure.java:129"
+    },
+    "seizer": {
+      "category": "EntityPStationary",
+      "config_field": "turretLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityNak",
+      "source": "EntityPStationary.java:103"
+    },
+    "sentry": {
+      "category": "EntityPStationary",
+      "config_field": "turretLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityUnvo",
+      "source": "EntityPStationary.java:103"
+    },
+    "sim_adventurer": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfPlayer",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_adventurerhead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfPlayerHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_bear": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfBear",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_bigspider": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityDorpa",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_cow": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfCow",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_cowhead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfCowHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_dragone": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfDragonE",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_dragonehead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfDragonEHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_enderman": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfEnderman",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_endermanhead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfEndermanHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_horse": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfHorse",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_horsehead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfHorseHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_human": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfHuman",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_humanhead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfHumanHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_pig": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfPig",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_pighead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfPigHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_sheep": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfSheep",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_sheephead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfSheepHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_squid": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfSquid",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_villager": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfVillager",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_villagerhead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfVillagerHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_wolf": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfWolf",
+      "source": "EntityPInfected.java:120"
+    },
+    "sim_wolfhead": {
+      "category": "EntityPInfected",
+      "config_field": "infectedLoosingEPValue",
+      "death_penalty": 1,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityInfWolfHead",
+      "source": "EntityPInfected.java:120"
+    },
+    "source": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntitySource",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "spineball": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileSpineball",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "succor": {
+      "category": "EntityPPreeminent",
+      "config_field": "preeminentLoosingEPValue",
+      "death_penalty": 30000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityFlam",
+      "source": "EntityPPreeminent.java:123"
+    },
+    "tendril": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityTendril",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "thrall": {
+      "category": "EntityMes",
+      "config_field": "primitiveLoosingEPValue",
+      "death_penalty": 10,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityMes",
+      "source": "EntityMes.java:122"
+    },
+    "vigilante": {
+      "category": "EntityPPure",
+      "config_field": "pureLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityAnged",
+      "source": "EntityPPure.java:129"
+    },
+    "warden": {
+      "category": "EntityPPure",
+      "config_field": "pureLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityGanro",
+      "source": "EntityPPure.java:129"
+    },
+    "wave": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityWave",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "waveshock": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityWaveShock",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "webball": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityProjectileWebball",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "worker": {
+      "category": "none",
+      "config_field": null,
+      "death_penalty": 0,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityKol",
+      "source": "EntityParasiteBase.java:243 (uninitialized int default)"
+    },
+    "worm": {
+      "category": "EntityPStationary",
+      "config_field": "turretLoosingEPValue",
+      "death_penalty": 1000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityRof",
+      "source": "EntityPStationary.java:103"
+    },
+    "wraith": {
+      "category": "EntityPPreeminent",
+      "config_field": "preeminentLoosingEPValue",
+      "death_penalty": 30000,
+      "registry_class": "com.dhanantry.scapeandrunparasites.entity.EntityElvia",
+      "source": "EntityPPreeminent.java:123"
+    }
+  },
+  "entity_count": 158,
+  "exception_count": 0,
+  "exceptions": [],
+  "generator": "tools/recover_entity_tiers.py",
+  "reference": "SRParasites 1.10.9 (Forge 1.12.2)",
+  "schema": 1,
+  "semantics": "EP lost on parasite death unless DEBAR (EntityParasiteBase.java:1287-1289)"
+}

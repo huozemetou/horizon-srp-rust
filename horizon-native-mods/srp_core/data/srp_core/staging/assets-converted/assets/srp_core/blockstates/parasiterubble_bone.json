@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=bone": [
+      {
+        "model": "srp_core:block/parasiterubble_bone"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bone",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bone",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bone",
+        "y": 270
+      }
+    ]
+  }
+}

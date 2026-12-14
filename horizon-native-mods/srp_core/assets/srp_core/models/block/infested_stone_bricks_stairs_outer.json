@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "srp_core:block/infested_stone_bricks",
+    "top": "srp_core:block/infested_stone_bricks",
+    "side": "srp_core:block/infested_stone_bricks"
+  }
+}

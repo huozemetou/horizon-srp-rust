@@ -1,0 +1,60 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "srp_core:block/harleskinn_fence_post",
+        "textures": {
+          "texture": "srp_core:block/harleskinn_block"
+        }
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "srp_core:block/harleskinn_fence_side",
+        "y": 0,
+        "textures": {
+          "texture": "srp_core:block/harleskinn_block"
+        }
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "srp_core:block/harleskinn_fence_side",
+        "y": 180,
+        "textures": {
+          "texture": "srp_core:block/harleskinn_block"
+        }
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "srp_core:block/harleskinn_fence_side",
+        "y": 90,
+        "textures": {
+          "texture": "srp_core:block/harleskinn_block"
+        }
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "srp_core:block/harleskinn_fence_side",
+        "y": 270,
+        "textures": {
+          "texture": "srp_core:block/harleskinn_block"
+        }
+      }
+    }
+  ]
+}

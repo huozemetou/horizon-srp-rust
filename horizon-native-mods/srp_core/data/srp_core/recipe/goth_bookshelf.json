@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "srp_core:goth_planks",
+    "B": "minecraft:book"
+  },
+  "pattern": [
+    "###",
+    "BBB",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:goth_bookshelf"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,56 @@
+{
+  "blocks_count": 11,
+  "bytes": 308,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:harlequin_rock_01",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:locs_block",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:hair_follicle_block",
+      "Properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "Name": "srparasites:hirsute_hair",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:tresses_hair",
+      "Properties": {
+        "facing": "north",
+        "half": "lower",
+        "variant": "sunflower"
+      }
+    },
+    {
+      "Name": "srparasites:tresses_hair",
+      "Properties": {
+        "facing": "north",
+        "half": "upper",
+        "variant": "sunflower"
+      }
+    }
+  ],
+  "size": [
+    3,
+    4,
+    3
+  ],
+  "source_path": "assets/srparasites/structures/harlequin_rock_01.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

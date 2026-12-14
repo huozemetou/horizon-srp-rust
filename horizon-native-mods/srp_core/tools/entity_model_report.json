@@ -1,0 +1,3062 @@
+{
+  "summary": {
+    "ok": 137,
+    "skipped": 6,
+    "errors": 0
+  },
+  "ok": [
+    {
+      "id": "abo_bodies",
+      "model_class": "ModelAboBodies",
+      "model_field": "srp_core:monster/abobodies",
+      "texture_field": "srp_core:entity/monster/abobodies",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/abobodies.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/abobodies.png",
+      "boxes": 297,
+      "textureSize": [
+        256,
+        256
+      ],
+      "parts": {
+        "body": 78,
+        "head": 123,
+        "right_arm": 17,
+        "left_arm": 7,
+        "right_leg": 37,
+        "left_leg": 35
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "abo_head",
+      "model_class": "ModelAboHead",
+      "model_field": "srp_core:monster/abohead",
+      "texture_field": "srp_core:entity/monster/abohead",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/abohead.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/abohead.png",
+      "boxes": 178,
+      "textureSize": [
+        256,
+        256
+      ],
+      "parts": {
+        "body": 51,
+        "head": 48,
+        "right_arm": 15,
+        "left_arm": 16,
+        "right_leg": 26,
+        "left_leg": 22
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_arachnida",
+      "model_class": "ModelRanracAdapted",
+      "model_field": "srp_core:monster/ranraca",
+      "texture_field": "srp_core:entity/monster/ranraca",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ranraca.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ranraca.png",
+      "boxes": 173,
+      "textureSize": [
+        256,
+        250
+      ],
+      "parts": {
+        "body": 94,
+        "head": 7,
+        "right_arm": 12,
+        "left_arm": 18,
+        "right_leg": 14,
+        "left_leg": 28
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_bolster",
+      "model_class": "ModelBanoAdapted",
+      "model_field": "srp_core:monster/banoa",
+      "texture_field": "srp_core:entity/monster/banoa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/banoa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/banoa.png",
+      "boxes": 214,
+      "textureSize": [
+        502,
+        200
+      ],
+      "parts": {
+        "body": 50,
+        "head": 60,
+        "right_arm": 52,
+        "left_arm": 52,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_burrower",
+      "model_class": "ModelZaaAdapted",
+      "model_field": "srp_core:monster/zaaa",
+      "texture_field": "srp_core:entity/monster/zaaa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/zaaa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/zaaa.png",
+      "boxes": 186,
+      "textureSize": [
+        256,
+        128
+      ],
+      "parts": {
+        "body": 69,
+        "head": 4,
+        "right_arm": 10,
+        "left_arm": 30,
+        "right_leg": 46,
+        "left_leg": 27
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_devourer",
+      "model_class": "ModelLumAdapted",
+      "model_field": "srp_core:monster/luma",
+      "texture_field": "srp_core:entity/monster/luma",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/luma.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/luma.png",
+      "boxes": 233,
+      "textureSize": [
+        256,
+        512
+      ],
+      "parts": {
+        "body": 171,
+        "head": 21,
+        "right_arm": 21,
+        "left_arm": 0,
+        "right_leg": 10,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_longarms",
+      "model_class": "ModelShycoAdapted",
+      "model_field": "srp_core:monster/shycoa",
+      "texture_field": "srp_core:entity/monster/shycoa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/shycoa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/shycoa.png",
+      "boxes": 155,
+      "textureSize": [
+        256,
+        80
+      ],
+      "parts": {
+        "body": 22,
+        "head": 70,
+        "right_arm": 23,
+        "left_arm": 21,
+        "right_leg": 9,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_manducater",
+      "model_class": "ModelHullAdapted",
+      "model_field": "srp_core:monster/hulla_old",
+      "texture_field": "srp_core:entity/monster/hulla_old",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/hulla_old.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/hulla_old.png",
+      "boxes": 74,
+      "textureSize": [
+        128,
+        110
+      ],
+      "parts": {
+        "body": 26,
+        "head": 22,
+        "right_arm": 1,
+        "left_arm": 0,
+        "right_leg": 12,
+        "left_leg": 13
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_reeker",
+      "model_class": "ModelNoglaAdapted",
+      "model_field": "srp_core:monster/noglaa",
+      "texture_field": "srp_core:entity/monster/noglaa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/noglaa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/noglaa.png",
+      "boxes": 160,
+      "textureSize": [
+        256,
+        120
+      ],
+      "parts": {
+        "body": 40,
+        "head": 45,
+        "right_arm": 16,
+        "left_arm": 23,
+        "right_leg": 18,
+        "left_leg": 18
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_summoner",
+      "model_class": "ModelCanraAdapted",
+      "model_field": "srp_core:monster/canraa",
+      "texture_field": "srp_core:entity/monster/canraa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/canraa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/canraa.png",
+      "boxes": 125,
+      "textureSize": [
+        256,
+        120
+      ],
+      "parts": {
+        "body": 70,
+        "head": 22,
+        "right_arm": 9,
+        "left_arm": 2,
+        "right_leg": 11,
+        "left_leg": 11
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_tozoon",
+      "model_class": "ModelWymoAdapted",
+      "model_field": "srp_core:monster/wymoa",
+      "texture_field": "srp_core:entity/monster/wymoa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/wymoa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/wymoa.png",
+      "boxes": 159,
+      "textureSize": [
+        256,
+        256
+      ],
+      "parts": {
+        "body": 85,
+        "head": 3,
+        "right_arm": 19,
+        "left_arm": 3,
+        "right_leg": 40,
+        "left_leg": 9
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_vermin",
+      "model_class": "ModelIkiAdapted",
+      "model_field": "srp_core:monster/ikia",
+      "texture_field": "srp_core:entity/monster/ikia",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ikia.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ikia.png",
+      "boxes": 156,
+      "textureSize": [
+        256,
+        256
+      ],
+      "parts": {
+        "body": 53,
+        "head": 18,
+        "right_arm": 0,
+        "left_arm": 2,
+        "right_leg": 35,
+        "left_leg": 48
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_viscera",
+      "model_class": "ModelGimAdapted",
+      "model_field": "srp_core:monster/gima",
+      "texture_field": "srp_core:entity/monster/gima",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/gima.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/gima.png",
+      "boxes": 172,
+      "textureSize": [
+        256,
+        128
+      ],
+      "parts": {
+        "body": 69,
+        "head": 3,
+        "right_arm": 40,
+        "left_arm": 0,
+        "right_leg": 35,
+        "left_leg": 25
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "ada_yelloweye",
+      "model_class": "ModelEmanaAdapted",
+      "model_field": "srp_core:monster/emanaa",
+      "texture_field": "srp_core:entity/monster/emanaa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/emanaa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/emanaa.png",
+      "boxes": 167,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 104,
+        "head": 1,
+        "right_arm": 28,
+        "left_arm": 33,
+        "right_leg": 0,
+        "left_leg": 1
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "airscrew",
+      "model_class": "ModelLeer",
+      "model_field": "srp_core:monster/leer",
+      "texture_field": "srp_core:entity/monster/leer",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/leer.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/leer.png",
+      "boxes": 319,
+      "textureSize": [
+        512,
+        256
+      ],
+      "parts": {
+        "body": 145,
+        "head": 20,
+        "right_arm": 21,
+        "left_arm": 26,
+        "right_leg": 35,
+        "left_leg": 72
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "anc_dreadnaut",
+      "model_class": "ModelOronco",
+      "model_field": "srp_core:monster/oronco",
+      "texture_field": "srp_core:entity/monster/oronco",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/oronco.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/oronco.png",
+      "boxes": 557,
+      "textureSize": [
+        600,
+        300
+      ],
+      "parts": {
+        "body": 183,
+        "head": 262,
+        "right_arm": 50,
+        "left_arm": 50,
+        "right_leg": 4,
+        "left_leg": 8
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "anc_dreadnaut_ten",
+      "model_class": "ModelOroncoTen",
+      "model_field": "srp_core:monster/oroncoten0",
+      "texture_field": "srp_core:entity/monster/oroncoten0",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/oroncoten0.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/oroncoten0.png",
+      "boxes": 44,
+      "textureSize": [
+        256,
+        85
+      ],
+      "parts": {
+        "body": 22,
+        "head": 22,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "anc_overlord",
+      "model_class": "ModelTerla",
+      "model_field": "srp_core:monster/terla",
+      "texture_field": "srp_core:entity/monster/terla",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/terla.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/terla.png",
+      "boxes": 246,
+      "textureSize": [
+        600,
+        300
+      ],
+      "parts": {
+        "body": 100,
+        "head": 36,
+        "right_arm": 18,
+        "left_arm": 18,
+        "right_leg": 37,
+        "left_leg": 37
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "anc_pod",
+      "model_class": "ModelDropPod",
+      "model_field": "srp_core:monster/ancientpod",
+      "texture_field": "srp_core:entity/monster/ancientpod",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ancientpod.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ancientpod.png",
+      "boxes": 141,
+      "textureSize": [
+        256,
+        70
+      ],
+      "parts": {
+        "body": 17,
+        "head": 124,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "architect",
+      "model_class": "ModelTenn",
+      "model_field": "srp_core:monster/test",
+      "texture_field": "srp_core:entity/monster/test",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/test.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/test.png",
+      "boxes": 455,
+      "textureSize": [
+        512,
+        512
+      ],
+      "parts": {
+        "body": 189,
+        "head": 100,
+        "right_arm": 43,
+        "left_arm": 42,
+        "right_leg": 40,
+        "left_leg": 41
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "beckon_si",
+      "model_class": "ModelVenkrol",
+      "model_field": "srp_core:monster/venkrol",
+      "texture_field": "srp_core:entity/monster/venkrol",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/venkrol.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/venkrol.png",
+      "boxes": 65,
+      "textureSize": [
+        128,
+        40
+      ],
+      "parts": {
+        "body": 10,
+        "head": 25,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 11,
+        "left_leg": 19
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "beckon_sii",
+      "model_class": "ModelVenkrolSII",
+      "model_field": "srp_core:monster/venkrolsii",
+      "texture_field": "srp_core:entity/monster/venkrolsii",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/venkrolsii.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/venkrolsii.png",
+      "boxes": 114,
+      "textureSize": [
+        128,
+        100
+      ],
+      "parts": {
+        "body": 19,
+        "head": 41,
+        "right_arm": 10,
+        "left_arm": 10,
+        "right_leg": 12,
+        "left_leg": 22
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "beckon_siii",
+      "model_class": "ModelVenkrolSIII",
+      "model_field": "srp_core:monster/venkrolsiii",
+      "texture_field": "srp_core:entity/monster/venkrolsiii",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/venkrolsiii.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/venkrolsiii.png",
+      "boxes": 130,
+      "textureSize": [
+        256,
+        100
+      ],
+      "parts": {
+        "body": 27,
+        "head": 9,
+        "right_arm": 28,
+        "left_arm": 28,
+        "right_leg": 13,
+        "left_leg": 25
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "beckon_siv",
+      "model_class": "ModelVenkrolSIV",
+      "model_field": "srp_core:monster/venkrolsiv",
+      "texture_field": "srp_core:entity/monster/venkrolsiv",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/venkrolsiv.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/venkrolsiv.png",
+      "boxes": 204,
+      "textureSize": [
+        256,
+        240
+      ],
+      "parts": {
+        "body": 116,
+        "head": 12,
+        "right_arm": 22,
+        "left_arm": 22,
+        "right_leg": 8,
+        "left_leg": 24
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "beckon_sv",
+      "model_class": "ModelVenkrolSVMid",
+      "model_field": "srp_core:monster/venkrolsvmid",
+      "texture_field": "srp_core:entity/monster/venkrolsvmid",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/venkrolsvmid.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/venkrolsvmid.png",
+      "boxes": 289,
+      "textureSize": [
+        355,
+        355
+      ],
+      "parts": {
+        "body": 128,
+        "head": 13,
+        "right_arm": 50,
+        "left_arm": 34,
+        "right_leg": 16,
+        "left_leg": 48
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "biomass",
+      "model_class": "ModelBiomassVenkrol",
+      "model_field": "srp_core:monster/biomassvenkrol",
+      "texture_field": "srp_core:entity/monster/biomassvenkrol",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/biomassvenkrol.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/biomassvenkrol.png",
+      "boxes": 26,
+      "textureSize": [
+        80,
+        64
+      ],
+      "parts": {
+        "body": 22,
+        "head": 2,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "bogle",
+      "model_class": "ModelLencia",
+      "model_field": "srp_core:monster/lencia",
+      "texture_field": "srp_core:entity/monster/lencia",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/lencia.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/lencia.png",
+      "boxes": 317,
+      "textureSize": [
+        400,
+        270
+      ],
+      "parts": {
+        "body": 162,
+        "head": 2,
+        "right_arm": 74,
+        "left_arm": 74,
+        "right_leg": 2,
+        "left_leg": 3
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "bomb",
+      "model_class": "ModelBombOmboo",
+      "model_field": "srp_core:monster/bombo",
+      "texture_field": "srp_core:entity/monster/bombo",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/bombo.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/bombo.png",
+      "boxes": 6,
+      "textureSize": [
+        64,
+        32
+      ],
+      "parts": {
+        "body": 6,
+        "head": 0,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "bomber_heavy",
+      "model_class": "ModelJinjo",
+      "model_field": "srp_core:monster/jinjo",
+      "texture_field": "srp_core:entity/monster/jinjo",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/jinjo.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/jinjo.png",
+      "boxes": 256,
+      "textureSize": [
+        502,
+        580
+      ],
+      "parts": {
+        "body": 126,
+        "head": 17,
+        "right_arm": 11,
+        "left_arm": 10,
+        "right_leg": 48,
+        "left_leg": 44
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "bomber_light",
+      "model_class": "ModelOmboo",
+      "model_field": "srp_core:monster/omboo",
+      "texture_field": "srp_core:entity/monster/omboo",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/omboo.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/omboo.png",
+      "boxes": 84,
+      "textureSize": [
+        350,
+        140
+      ],
+      "parts": {
+        "body": 37,
+        "head": 6,
+        "right_arm": 2,
+        "left_arm": 13,
+        "right_leg": 12,
+        "left_leg": 14
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "buglin",
+      "model_class": "ModelLodo",
+      "model_field": "srp_core:monster/lodo",
+      "texture_field": "srp_core:entity/monster/lodo",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/lodo.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/lodo.png",
+      "boxes": 27,
+      "textureSize": [
+        64,
+        16
+      ],
+      "parts": {
+        "body": 22,
+        "head": 0,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 5
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "carrier_colony",
+      "model_class": "ModelVesta",
+      "model_field": "srp_core:monster/vesta",
+      "texture_field": "srp_core:entity/monster/vesta",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/vesta.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/vesta.png",
+      "boxes": 226,
+      "textureSize": [
+        370,
+        320
+      ],
+      "parts": {
+        "body": 45,
+        "head": 19,
+        "right_arm": 44,
+        "left_arm": 3,
+        "right_leg": 73,
+        "left_leg": 42
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "carrier_flying",
+      "model_class": "ModelButhol",
+      "model_field": "srp_core:monster/buthol",
+      "texture_field": "srp_core:entity/monster/buthol",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/buthol.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/buthol.png",
+      "boxes": 43,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 10,
+        "head": 2,
+        "right_arm": 7,
+        "left_arm": 3,
+        "right_leg": 19,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "carrier_heavy",
+      "model_class": "ModelRathol",
+      "model_field": "srp_core:monster/rathol",
+      "texture_field": "srp_core:entity/monster/rathol",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/rathol.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/rathol.png",
+      "boxes": 30,
+      "textureSize": [
+        256,
+        120
+      ],
+      "parts": {
+        "body": 11,
+        "head": 6,
+        "right_arm": 6,
+        "left_arm": 1,
+        "right_leg": 3,
+        "left_leg": 3
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "carrier_light",
+      "model_class": "ModelGothol",
+      "model_field": "srp_core:monster/gothol",
+      "texture_field": "srp_core:entity/monster/gothol",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/gothol.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/gothol.png",
+      "boxes": 124,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 46,
+        "head": 68,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 5,
+        "left_leg": 5
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "carrier_worm",
+      "model_class": "ModelQuac",
+      "model_field": "srp_core:monster/quac",
+      "texture_field": "srp_core:entity/monster/quac",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/quac.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/quac.png",
+      "boxes": 353,
+      "textureSize": [
+        256,
+        256
+      ],
+      "parts": {
+        "body": 59,
+        "head": 164,
+        "right_arm": 31,
+        "left_arm": 28,
+        "right_leg": 33,
+        "left_leg": 38
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "crux",
+      "model_class": "ModelCruxA",
+      "model_field": "srp_core:monster/cruxa",
+      "texture_field": "srp_core:entity/monster/cruxa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/cruxa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/cruxa.png",
+      "boxes": 262,
+      "textureSize": [
+        200,
+        200
+      ],
+      "parts": {
+        "body": 147,
+        "head": 40,
+        "right_arm": 42,
+        "left_arm": 23,
+        "right_leg": 7,
+        "left_leg": 3
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "crux_incomplete",
+      "model_class": "ModelCruxB",
+      "model_field": "srp_core:monster/cruxb",
+      "texture_field": "srp_core:entity/monster/cruxb",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/cruxb.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/cruxb.png",
+      "boxes": 75,
+      "textureSize": [
+        256,
+        128
+      ],
+      "parts": {
+        "body": 40,
+        "head": 3,
+        "right_arm": 3,
+        "left_arm": 0,
+        "right_leg": 15,
+        "left_leg": 14
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "dispatcher_si",
+      "model_class": "ModelDod",
+      "model_field": "srp_core:monster/dod",
+      "texture_field": "srp_core:entity/monster/dod",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/dod.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/dod.png",
+      "boxes": 191,
+      "textureSize": [
+        200,
+        140
+      ],
+      "parts": {
+        "body": 26,
+        "head": 122,
+        "right_arm": 7,
+        "left_arm": 0,
+        "right_leg": 18,
+        "left_leg": 18
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "dispatcher_sii",
+      "model_class": "ModelDodSII",
+      "model_field": "srp_core:monster/dodsii",
+      "texture_field": "srp_core:entity/monster/dodsii",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/dodsii.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/dodsii.png",
+      "boxes": 250,
+      "textureSize": [
+        250,
+        250
+      ],
+      "parts": {
+        "body": 43,
+        "head": 146,
+        "right_arm": 7,
+        "left_arm": 0,
+        "right_leg": 26,
+        "left_leg": 28
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "dispatcher_siii",
+      "model_class": "ModelDodSIII",
+      "model_field": "srp_core:monster/dodsiii",
+      "texture_field": "srp_core:entity/monster/dodsiii",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/dodsiii.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/dodsiii.png",
+      "boxes": 354,
+      "textureSize": [
+        400,
+        280
+      ],
+      "parts": {
+        "body": 75,
+        "head": 220,
+        "right_arm": 10,
+        "left_arm": 6,
+        "right_leg": 25,
+        "left_leg": 18
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "dispatcher_siv",
+      "model_class": "ModelDodSIV",
+      "model_field": "srp_core:monster/dodsiv",
+      "texture_field": "srp_core:entity/monster/dodsiv",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/dodsiv.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/dodsiv.png",
+      "boxes": 386,
+      "textureSize": [
+        450,
+        450
+      ],
+      "parts": {
+        "body": 92,
+        "head": 220,
+        "right_arm": 11,
+        "left_arm": 1,
+        "right_leg": 33,
+        "left_leg": 29
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "dispatcherten",
+      "model_class": "ModelDodT",
+      "model_field": "srp_core:monster/dodt",
+      "texture_field": "srp_core:entity/monster/dodt",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/dodt.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/dodt.png",
+      "boxes": 105,
+      "textureSize": [
+        100,
+        50
+      ],
+      "parts": {
+        "body": 21,
+        "head": 54,
+        "right_arm": 6,
+        "left_arm": 6,
+        "right_leg": 6,
+        "left_leg": 12
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "done",
+      "model_class": "ModelDone",
+      "model_field": "srp_core:monster/done",
+      "texture_field": "srp_core:entity/monster/done",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/done.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/done.png",
+      "boxes": 172,
+      "textureSize": [
+        256,
+        128
+      ],
+      "parts": {
+        "body": 24,
+        "head": 93,
+        "right_arm": 34,
+        "left_arm": 21,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "draconite",
+      "model_class": "ModelHeblu",
+      "model_field": "srp_core:monster/heblu",
+      "texture_field": "srp_core:entity/monster/heblu",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/heblu.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/heblu.png",
+      "boxes": 350,
+      "textureSize": [
+        1024,
+        512
+      ],
+      "parts": {
+        "body": 34,
+        "head": 165,
+        "right_arm": 0,
+        "left_arm": 128,
+        "right_leg": 5,
+        "left_leg": 18
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "dredge",
+      "model_class": "ModelDone",
+      "model_field": "srp_core:monster/done",
+      "texture_field": "srp_core:entity/monster/done",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/done.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/done.png",
+      "boxes": 172,
+      "textureSize": [
+        256,
+        128
+      ],
+      "parts": {
+        "body": 24,
+        "head": 93,
+        "right_arm": 34,
+        "left_arm": 21,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_bear",
+      "model_class": "ModelFerBear",
+      "model_field": "srp_core:monster/ferbear",
+      "texture_field": "srp_core:entity/monster/ferbear",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ferbear.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ferbear.png",
+      "boxes": 124,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 88,
+        "head": 25,
+        "right_arm": 3,
+        "left_arm": 8,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_cow",
+      "model_class": "ModelFerCow",
+      "model_field": "srp_core:monster/fercow",
+      "texture_field": "srp_core:entity/monster/fercow",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/fercow.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/fercow.png",
+      "boxes": 93,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 24,
+        "head": 23,
+        "right_arm": 16,
+        "left_arm": 10,
+        "right_leg": 10,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_enderman",
+      "model_class": "ModelFerEnderman",
+      "model_field": "srp_core:monster/ferenderman",
+      "texture_field": "srp_core:entity/monster/ferenderman",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ferenderman.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ferenderman.png",
+      "boxes": 173,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 30,
+        "head": 109,
+        "right_arm": 10,
+        "left_arm": 8,
+        "right_leg": 8,
+        "left_leg": 8
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_horse",
+      "model_class": "ModelFerHorse",
+      "model_field": "srp_core:monster/ferhorse",
+      "texture_field": "srp_core:entity/monster/ferhorse",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ferhorse.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ferhorse.png",
+      "boxes": 89,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 70,
+        "head": 7,
+        "right_arm": 2,
+        "left_arm": 2,
+        "right_leg": 4,
+        "left_leg": 4
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_human",
+      "model_class": "ModelFerHuman",
+      "model_field": "srp_core:monster/ferhuman",
+      "texture_field": "srp_core:entity/monster/ferhuman",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ferhuman.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ferhuman.png",
+      "boxes": 102,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 24,
+        "head": 37,
+        "right_arm": 22,
+        "left_arm": 13,
+        "right_leg": 4,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_pig",
+      "model_class": "ModelFerPig",
+      "model_field": "srp_core:monster/ferpig",
+      "texture_field": "srp_core:entity/monster/ferpig",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ferpig.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ferpig.png",
+      "boxes": 84,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 30,
+        "head": 28,
+        "right_arm": 8,
+        "left_arm": 2,
+        "right_leg": 8,
+        "left_leg": 8
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_sheep",
+      "model_class": "ModelFerSheep",
+      "model_field": "srp_core:monster/fersheep",
+      "texture_field": "srp_core:entity/monster/fersheep",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/fersheep.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/fersheep.png",
+      "boxes": 83,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 17,
+        "head": 34,
+        "right_arm": 9,
+        "left_arm": 2,
+        "right_leg": 10,
+        "left_leg": 11
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_villager",
+      "model_class": "ModelFerVillager",
+      "model_field": "srp_core:monster/fervillager",
+      "texture_field": "srp_core:entity/monster/fervillager",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/fervillager.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/fervillager.png",
+      "boxes": 102,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 39,
+        "head": 26,
+        "right_arm": 17,
+        "left_arm": 14,
+        "right_leg": 4,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "fer_wolf",
+      "model_class": "ModelFerWolf",
+      "model_field": "srp_core:monster/ferwolf",
+      "texture_field": "srp_core:entity/monster/ferwolf",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ferwolf.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ferwolf.png",
+      "boxes": 101,
+      "textureSize": [
+        64,
+        64
+      ],
+      "parts": {
+        "body": 22,
+        "head": 34,
+        "right_front_leg": 5,
+        "right_hind_leg": 8,
+        "upper_body": 17,
+        "tail": 2,
+        "left_hind_leg": 8,
+        "left_front_leg": 5
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "gnat",
+      "model_class": "ModelAta",
+      "model_field": "srp_core:monster/gnat",
+      "texture_field": "srp_core:entity/monster/gnat",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/gnat.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/gnat.png",
+      "boxes": 100,
+      "textureSize": [
+        64,
+        64
+      ],
+      "parts": {
+        "body": 13,
+        "head": 47,
+        "right_arm": 1,
+        "left_arm": 1,
+        "right_leg": 19,
+        "left_leg": 19
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "gore",
+      "model_class": "ModelGore",
+      "model_field": "srp_core:monster/gore",
+      "texture_field": "srp_core:entity/monster/gore",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/gore.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/gore.png",
+      "boxes": 12,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 8,
+        "head": 1,
+        "right_arm": 2,
+        "left_arm": 0,
+        "right_leg": 1,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "grunt",
+      "model_class": "ModelFlog",
+      "model_field": "srp_core:monster/flog",
+      "texture_field": "srp_core:entity/monster/flog",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/flog.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/flog.png",
+      "boxes": 77,
+      "textureSize": [
+        100,
+        75
+      ],
+      "parts": {
+        "body": 15,
+        "head": 2,
+        "right_arm": 27,
+        "left_arm": 19,
+        "right_leg": 9,
+        "left_leg": 5
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "haunter",
+      "model_class": "ModelPheon",
+      "model_field": "srp_core:monster/pheon",
+      "texture_field": "srp_core:entity/monster/pheon",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/pheon.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/pheon.png",
+      "boxes": 275,
+      "textureSize": [
+        600,
+        300
+      ],
+      "parts": {
+        "body": 121,
+        "head": 32,
+        "right_arm": 3,
+        "left_arm": 3,
+        "right_leg": 58,
+        "left_leg": 58
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "heed",
+      "model_class": "ModelHeed",
+      "model_field": "srp_core:monster/heed",
+      "texture_field": "srp_core:entity/monster/heed",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/heed.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/heed.png",
+      "boxes": 400,
+      "textureSize": [
+        250,
+        130
+      ],
+      "parts": {
+        "body": 150,
+        "head": 98,
+        "right_arm": 30,
+        "left_arm": 10,
+        "right_leg": 79,
+        "left_leg": 33
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "hi_blaze",
+      "model_class": "ModelHiBlaze",
+      "model_field": "srp_core:monster/hiblaze",
+      "texture_field": "srp_core:entity/monster/hiblaze",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/hiblaze.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/hiblaze.png",
+      "boxes": 103,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 5,
+        "head": 45,
+        "right_arm": 2,
+        "left_arm": 2,
+        "right_leg": 14,
+        "left_leg": 35
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "hi_golem",
+      "model_class": "ModelHiGolem",
+      "model_field": "srp_core:monster/higolem",
+      "texture_field": "srp_core:entity/monster/higolem",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/higolem.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/higolem.png",
+      "boxes": 92,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 18,
+        "head": 36,
+        "right_arm": 13,
+        "left_arm": 11,
+        "right_leg": 7,
+        "left_leg": 7
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "hi_skeleton",
+      "model_class": "ModelHiSkeleton",
+      "model_field": "srp_core:monster/hiskeleton",
+      "texture_field": "srp_core:entity/monster/hiskeleton",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/hiskeleton.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/hiskeleton.png",
+      "boxes": 109,
+      "textureSize": [
+        64,
+        64
+      ],
+      "parts": {
+        "body": 3,
+        "head": 83,
+        "right_arm": 9,
+        "left_arm": 10,
+        "right_leg": 2,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "host",
+      "model_class": "ModelHost",
+      "model_field": "srp_core:monster/host",
+      "texture_field": "srp_core:entity/monster/host",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/host.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/host.png",
+      "boxes": 218,
+      "textureSize": [
+        200,
+        130
+      ],
+      "parts": {
+        "body": 51,
+        "head": 112,
+        "right_arm": 12,
+        "left_arm": 12,
+        "right_leg": 20,
+        "left_leg": 11
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "hostii",
+      "model_class": "ModelHostII",
+      "model_field": "srp_core:monster/hostii",
+      "texture_field": "srp_core:entity/monster/hostii",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/hostii.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/hostii.png",
+      "boxes": 272,
+      "textureSize": [
+        300,
+        270
+      ],
+      "parts": {
+        "body": 86,
+        "head": 120,
+        "right_arm": 25,
+        "left_arm": 28,
+        "right_leg": 11,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "incompleteform_medium",
+      "model_class": "ModelInhooM",
+      "model_field": "srp_core:monster/inhoom",
+      "texture_field": "srp_core:entity/monster/inhoom",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/inhoom.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/inhoom.png",
+      "boxes": 157,
+      "textureSize": [
+        128,
+        55
+      ],
+      "parts": {
+        "body": 91,
+        "head": 34,
+        "right_arm": 5,
+        "left_arm": 11,
+        "right_leg": 8,
+        "left_leg": 8
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "incompleteform_small",
+      "model_class": "ModelInhooS",
+      "model_field": "srp_core:monster/inhoos",
+      "texture_field": "srp_core:entity/monster/inhoos",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/inhoos.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/inhoos.png",
+      "boxes": 84,
+      "textureSize": [
+        64,
+        35
+      ],
+      "parts": {
+        "body": 37,
+        "head": 7,
+        "right_arm": 5,
+        "left_arm": 7,
+        "right_leg": 13,
+        "left_leg": 15
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "kirin",
+      "model_class": "ModelKirin",
+      "model_field": "srp_core:monster/kirin",
+      "texture_field": "srp_core:entity/monster/kirin",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/kirin.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/kirin.png",
+      "boxes": 141,
+      "textureSize": [
+        256,
+        256
+      ],
+      "parts": {
+        "body": 94,
+        "head": 26,
+        "right_arm": 20,
+        "left_arm": 1,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "kyphosis",
+      "model_class": "ModelTonro",
+      "model_field": "srp_core:monster/tonro",
+      "texture_field": "srp_core:entity/monster/tonro",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/tonro.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/tonro.png",
+      "boxes": 140,
+      "textureSize": [
+        150,
+        128
+      ],
+      "parts": {
+        "body": 97,
+        "head": 0,
+        "right_arm": 11,
+        "left_arm": 11,
+        "right_leg": 5,
+        "left_leg": 16
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "lice",
+      "model_class": "ModelViin",
+      "model_field": "srp_core:monster/lice",
+      "texture_field": "srp_core:entity/monster/lice",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/lice.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/lice.png",
+      "boxes": 101,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 7,
+        "head": 91,
+        "right_arm": 1,
+        "left_arm": 1,
+        "right_leg": 0,
+        "left_leg": 1
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "mangler",
+      "model_class": "ModelNuuh",
+      "model_field": "srp_core:monster/nuuh",
+      "texture_field": "srp_core:entity/monster/nuuh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/nuuh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/nuuh.png",
+      "boxes": 248,
+      "textureSize": [
+        128,
+        65
+      ],
+      "parts": {
+        "body": 23,
+        "head": 126,
+        "right_arm": 29,
+        "left_arm": 30,
+        "right_leg": 20,
+        "left_leg": 20
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "mar_bear",
+      "model_class": "ModelSpeBear",
+      "model_field": "srp_core:monster/spebear",
+      "texture_field": "srp_core:entity/monster/spebear",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/spebear.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/spebear.png",
+      "boxes": 145,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 99,
+        "head": 13,
+        "right_arm": 14,
+        "left_arm": 13,
+        "right_leg": 0,
+        "left_leg": 6
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "mar_cow",
+      "model_class": "ModelSpeCow",
+      "model_field": "srp_core:monster/specow",
+      "texture_field": "srp_core:entity/monster/specow",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/specow.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/specow.png",
+      "boxes": 40,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 8,
+        "head": 8,
+        "right_arm": 2,
+        "left_arm": 2,
+        "right_leg": 10,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "mar_enderman",
+      "model_class": "ModelSpeEnderman",
+      "model_field": "srp_core:monster/speenderman",
+      "texture_field": "srp_core:entity/monster/speenderman",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/speenderman.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/speenderman.png",
+      "boxes": 154,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 56,
+        "head": 28,
+        "right_arm": 19,
+        "left_arm": 37,
+        "right_leg": 7,
+        "left_leg": 7
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "mar_human",
+      "model_class": "ModelSpeHuman",
+      "model_field": "srp_core:monster/spehuman",
+      "texture_field": "srp_core:entity/monster/spehuman",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/spehuman.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/spehuman.png",
+      "boxes": 52,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 16,
+        "head": 13,
+        "right_arm": 5,
+        "left_arm": 12,
+        "right_leg": 4,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "mar_sheep",
+      "model_class": "ModelSpeSheep",
+      "model_field": "srp_core:monster/spesheep",
+      "texture_field": "srp_core:entity/monster/spesheep",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/spesheep.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/spesheep.png",
+      "boxes": 46,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 6,
+        "head": 16,
+        "right_arm": 6,
+        "left_arm": 6,
+        "right_leg": 6,
+        "left_leg": 6
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "mar_villager",
+      "model_class": "ModelSpeVillager",
+      "model_field": "srp_core:monster/spevillager",
+      "texture_field": "srp_core:entity/monster/spevillager",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/spevillager.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/spevillager.png",
+      "boxes": 44,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 12,
+        "head": 18,
+        "right_arm": 3,
+        "left_arm": 3,
+        "right_leg": 5,
+        "left_leg": 3
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "marauder",
+      "model_class": "ModelEsor",
+      "model_field": "srp_core:monster/esor",
+      "texture_field": "srp_core:entity/monster/esor",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/esor.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/esor.png",
+      "boxes": 175,
+      "textureSize": [
+        256,
+        120
+      ],
+      "parts": {
+        "body": 44,
+        "head": 70,
+        "right_arm": 17,
+        "left_arm": 21,
+        "right_leg": 12,
+        "left_leg": 11
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "meteor",
+      "model_class": "ModelMeteor",
+      "model_field": "srp_core:projectile/meteor",
+      "texture_field": "srp_core:entity/projectile/meteor",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/projectile/meteor.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/projectile/meteor.png",
+      "boxes": 92,
+      "textureSize": [
+        580,
+        580
+      ],
+      "parts": {
+        "body": 44,
+        "head": 9,
+        "right_arm": 4,
+        "left_arm": 4,
+        "right_leg": 13,
+        "left_leg": 18
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "monarch",
+      "model_class": "ModelOrch",
+      "model_field": "srp_core:monster/orch",
+      "texture_field": "srp_core:entity/monster/orch",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/orch.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/orch.png",
+      "boxes": 196,
+      "textureSize": [
+        220,
+        170
+      ],
+      "parts": {
+        "body": 59,
+        "head": 85,
+        "right_arm": 3,
+        "left_arm": 3,
+        "right_leg": 21,
+        "left_leg": 25
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "movingflesh",
+      "model_class": "ModelLesh",
+      "model_field": "srp_core:monster/lesh",
+      "texture_field": "srp_core:entity/monster/lesh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/lesh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/lesh.png",
+      "boxes": 35,
+      "textureSize": [
+        64,
+        50
+      ],
+      "parts": {
+        "body": 20,
+        "head": 3,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 7,
+        "left_leg": 5
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "orbboom",
+      "model_class": "ModelOrbScary",
+      "model_field": "srp_core:monster/orbboom",
+      "texture_field": "srp_core:entity/monster/orbboom",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/orbboom.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/orbboom.png",
+      "boxes": 1,
+      "textureSize": [
+        64,
+        32
+      ],
+      "parts": {
+        "body": 1,
+        "head": 0,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "orbscary",
+      "model_class": "ModelOrbScary",
+      "model_field": "srp_core:monster/orbscary",
+      "texture_field": "srp_core:entity/monster/orbscary",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/orbscary.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/orbscary.png",
+      "boxes": 1,
+      "textureSize": [
+        64,
+        32
+      ],
+      "parts": {
+        "body": 1,
+        "head": 0,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "orbvoid",
+      "model_class": "ModelOrbScary",
+      "model_field": "srp_core:monster/orbvoid",
+      "texture_field": "srp_core:entity/monster/orbvoid",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/orbvoid.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/orbvoid.png",
+      "boxes": 1,
+      "textureSize": [
+        64,
+        32
+      ],
+      "parts": {
+        "body": 1,
+        "head": 0,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "overseer",
+      "model_class": "ModelAlafha",
+      "model_field": "srp_core:monster/alafha",
+      "texture_field": "srp_core:entity/monster/alafha",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/alafha.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/alafha.png",
+      "boxes": 165,
+      "textureSize": [
+        256,
+        190
+      ],
+      "parts": {
+        "body": 108,
+        "head": 5,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 26,
+        "left_leg": 26
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_arachnida",
+      "model_class": "ModelRanrac",
+      "model_field": "srp_core:monster/ranrac",
+      "texture_field": "srp_core:entity/monster/ranrac",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ranrac.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ranrac.png",
+      "boxes": 113,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 53,
+        "head": 5,
+        "right_arm": 8,
+        "left_arm": 23,
+        "right_leg": 10,
+        "left_leg": 14
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_bolster",
+      "model_class": "ModelBano",
+      "model_field": "srp_core:monster/bano",
+      "texture_field": "srp_core:entity/monster/bano",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/bano.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/bano.png",
+      "boxes": 62,
+      "textureSize": [
+        128,
+        110
+      ],
+      "parts": {
+        "body": 14,
+        "head": 12,
+        "right_arm": 8,
+        "left_arm": 10,
+        "right_leg": 10,
+        "left_leg": 8
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_burrower",
+      "model_class": "ModelZaa",
+      "model_field": "srp_core:monster/zaa",
+      "texture_field": "srp_core:entity/monster/zaa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/zaa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/zaa.png",
+      "boxes": 108,
+      "textureSize": [
+        256,
+        128
+      ],
+      "parts": {
+        "body": 47,
+        "head": 4,
+        "right_arm": 10,
+        "left_arm": 12,
+        "right_leg": 31,
+        "left_leg": 4
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_devourer",
+      "model_class": "ModelLum",
+      "model_field": "srp_core:monster/lum",
+      "texture_field": "srp_core:entity/monster/lum",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/lum.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/lum.png",
+      "boxes": 179,
+      "textureSize": [
+        250,
+        150
+      ],
+      "parts": {
+        "body": 111,
+        "head": 24,
+        "right_arm": 5,
+        "left_arm": 0,
+        "right_leg": 14,
+        "left_leg": 25
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_longarms",
+      "model_class": "ModelShyco",
+      "model_field": "srp_core:monster/shyco",
+      "texture_field": "srp_core:entity/monster/shyco",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/shyco.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/shyco.png",
+      "boxes": 98,
+      "textureSize": [
+        128,
+        60
+      ],
+      "parts": {
+        "body": 22,
+        "head": 34,
+        "right_arm": 11,
+        "left_arm": 11,
+        "right_leg": 10,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_manducater",
+      "model_class": "ModelHull",
+      "model_field": "srp_core:monster/hull",
+      "texture_field": "srp_core:entity/monster/hull",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/hull.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/hull.png",
+      "boxes": 61,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 9,
+        "head": 14,
+        "right_arm": 4,
+        "left_arm": 4,
+        "right_leg": 15,
+        "left_leg": 15
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_reeker",
+      "model_class": "ModelNogla",
+      "model_field": "srp_core:monster/nogla",
+      "texture_field": "srp_core:entity/monster/nogla",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/nogla.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/nogla.png",
+      "boxes": 93,
+      "textureSize": [
+        128,
+        110
+      ],
+      "parts": {
+        "body": 18,
+        "head": 11,
+        "right_arm": 19,
+        "left_arm": 19,
+        "right_leg": 13,
+        "left_leg": 13
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_summoner",
+      "model_class": "ModelCanra",
+      "model_field": "srp_core:monster/canra",
+      "texture_field": "srp_core:entity/monster/canra",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/canra.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/canra.png",
+      "boxes": 64,
+      "textureSize": [
+        128,
+        75
+      ],
+      "parts": {
+        "body": 9,
+        "head": 10,
+        "right_arm": 3,
+        "left_arm": 0,
+        "right_leg": 22,
+        "left_leg": 20
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_tozoon",
+      "model_class": "ModelWymo",
+      "model_field": "srp_core:monster/wymo",
+      "texture_field": "srp_core:entity/monster/wymo",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/wymo.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/wymo.png",
+      "boxes": 165,
+      "textureSize": [
+        256,
+        128
+      ],
+      "parts": {
+        "body": 81,
+        "head": 3,
+        "right_arm": 8,
+        "left_arm": 0,
+        "right_leg": 58,
+        "left_leg": 15
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_vermin",
+      "model_class": "ModelIki",
+      "model_field": "srp_core:monster/vermin",
+      "texture_field": "srp_core:entity/monster/vermin",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/vermin.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/vermin.png",
+      "boxes": 83,
+      "textureSize": [
+        256,
+        128
+      ],
+      "parts": {
+        "body": 29,
+        "head": 3,
+        "right_arm": 3,
+        "left_arm": 3,
+        "right_leg": 21,
+        "left_leg": 24
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_viscera",
+      "model_class": "ModelGim",
+      "model_field": "srp_core:monster/gim",
+      "texture_field": "srp_core:entity/monster/gim",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/gim.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/gim.png",
+      "boxes": 128,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 30,
+        "head": 15,
+        "right_arm": 27,
+        "left_arm": 6,
+        "right_leg": 28,
+        "left_leg": 22
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "pri_yelloweye",
+      "model_class": "ModelEmana",
+      "model_field": "srp_core:monster/emana",
+      "texture_field": "srp_core:entity/monster/emana",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/emana.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/emana.png",
+      "boxes": 25,
+      "textureSize": [
+        64,
+        64
+      ],
+      "parts": {
+        "body": 19,
+        "head": 0,
+        "right_arm": 2,
+        "left_arm": 4,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "rooter_si",
+      "model_class": "ModelLeem",
+      "model_field": "srp_core:monster/leem",
+      "texture_field": "srp_core:entity/monster/leem",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/leem.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/leem.png",
+      "boxes": 42,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 18,
+        "head": 15,
+        "right_arm": 4,
+        "left_arm": 1,
+        "right_leg": 4,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "rooter_sii",
+      "model_class": "ModelLeemSII",
+      "model_field": "srp_core:monster/leemsii",
+      "texture_field": "srp_core:entity/monster/leemsii",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/leemsii.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/leemsii.png",
+      "boxes": 88,
+      "textureSize": [
+        256,
+        256
+      ],
+      "parts": {
+        "body": 32,
+        "head": 36,
+        "right_arm": 15,
+        "left_arm": 0,
+        "right_leg": 5,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "rooter_siii",
+      "model_class": "ModelLeemSIII",
+      "model_field": "srp_core:monster/leemsiii",
+      "texture_field": "srp_core:entity/monster/leemsiii",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/leemsiii.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/leemsiii.png",
+      "boxes": 205,
+      "textureSize": [
+        256,
+        502
+      ],
+      "parts": {
+        "body": 108,
+        "head": 51,
+        "right_arm": 30,
+        "left_arm": 7,
+        "right_leg": 9,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "rooter_siv",
+      "model_class": "ModelLeemSIV",
+      "model_field": "srp_core:monster/leemsiv",
+      "texture_field": "srp_core:entity/monster/leemsiv",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/leemsiv.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/leemsiv.png",
+      "boxes": 396,
+      "textureSize": [
+        1024,
+        512
+      ],
+      "parts": {
+        "body": 254,
+        "head": 37,
+        "right_arm": 47,
+        "left_arm": 46,
+        "right_leg": 12,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "rooterball",
+      "model_class": "ModelLeemB",
+      "model_field": "srp_core:monster/leemb",
+      "texture_field": "srp_core:entity/monster/leemb",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/leemb.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/leemb.png",
+      "boxes": 38,
+      "textureSize": [
+        128,
+        128
+      ],
+      "parts": {
+        "body": 14,
+        "head": 2,
+        "right_arm": 0,
+        "left_arm": 12,
+        "right_leg": 7,
+        "left_leg": 3
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "rupter",
+      "model_class": "ModelMudo",
+      "model_field": "srp_core:monster/mudo",
+      "texture_field": "srp_core:entity/monster/mudo",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/mudo.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/mudo.png",
+      "boxes": 113,
+      "textureSize": [
+        64,
+        50
+      ],
+      "parts": {
+        "body": 12,
+        "head": 73,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 14,
+        "left_leg": 14
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "seizer",
+      "model_class": "ModelNak",
+      "model_field": "srp_core:monster/nak",
+      "texture_field": "srp_core:entity/monster/nak",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/nak.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/nak.png",
+      "boxes": 66,
+      "textureSize": [
+        64,
+        64
+      ],
+      "parts": {
+        "body": 4,
+        "head": 11,
+        "right_arm": 21,
+        "left_arm": 20,
+        "right_leg": 5,
+        "left_leg": 5
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sentry",
+      "model_class": "ModelUnvo",
+      "model_field": "srp_core:monster/unvo",
+      "texture_field": "srp_core:entity/monster/unvo",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/unvo.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/unvo.png",
+      "boxes": 128,
+      "textureSize": [
+        128,
+        135
+      ],
+      "parts": {
+        "body": 59,
+        "head": 39,
+        "right_arm": 11,
+        "left_arm": 11,
+        "right_leg": 2,
+        "left_leg": 6
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_adventurer",
+      "model_class": "ModelInfPlayer",
+      "model_field": "srp_core:monster/infplayer",
+      "texture_field": "srp_core:entity/monster/infplayer",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/infplayer.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/infplayer.png",
+      "boxes": 90,
+      "textureSize": [
+        64,
+        55
+      ],
+      "parts": {
+        "body": 38,
+        "head": 46,
+        "right_arm": 2,
+        "left_arm": 2,
+        "right_leg": 1,
+        "left_leg": 1
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_adventurerhead",
+      "model_class": "ModelInfPlayerHead",
+      "model_field": "srp_core:monster/playerh",
+      "texture_field": "srp_core:entity/monster/playerh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/playerh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/playerh.png",
+      "boxes": 95,
+      "textureSize": [
+        64,
+        40
+      ],
+      "parts": {
+        "body": 11,
+        "head": 16,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 22,
+        "left_leg": 46
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_bear",
+      "model_class": "ModelInfBear",
+      "model_field": "srp_core:monster/infbear",
+      "texture_field": "srp_core:entity/monster/infbear",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/infbear.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/infbear.png",
+      "boxes": 87,
+      "textureSize": [
+        128,
+        55
+      ],
+      "parts": {
+        "body": 72,
+        "head": 7,
+        "right_arm": 1,
+        "left_arm": 7,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_bigspider",
+      "model_class": "ModelDorpa",
+      "model_field": "srp_core:monster/dorpa",
+      "texture_field": "srp_core:entity/monster/dorpa",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/dorpa.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/dorpa.png",
+      "boxes": 118,
+      "textureSize": [
+        256,
+        90
+      ],
+      "parts": {
+        "body": 11,
+        "head": 21,
+        "right_arm": 6,
+        "left_arm": 32,
+        "right_leg": 24,
+        "left_leg": 24
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_cow",
+      "model_class": "ModelInfCow",
+      "model_field": "srp_core:monster/cow",
+      "texture_field": "srp_core:entity/monster/cow",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/cow.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/cow.png",
+      "boxes": 54,
+      "textureSize": [
+        128,
+        43
+      ],
+      "parts": {
+        "body": 8,
+        "head": 16,
+        "right_arm": 4,
+        "left_arm": 6,
+        "right_leg": 10,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_cowhead",
+      "model_class": "ModelInfCowHead",
+      "model_field": "srp_core:monster/cowh",
+      "texture_field": "srp_core:entity/monster/cowh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/cowh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/cowh.png",
+      "boxes": 110,
+      "textureSize": [
+        64,
+        46
+      ],
+      "parts": {
+        "body": 11,
+        "head": 40,
+        "right_arm": 0,
+        "left_arm": 22,
+        "right_leg": 18,
+        "left_leg": 19
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_dragone",
+      "model_class": "ModelInfDragonE",
+      "model_field": "srp_core:monster/infdragone",
+      "texture_field": "srp_core:entity/monster/infdragone",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/infdragone.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/infdragone.png",
+      "boxes": 256,
+      "textureSize": [
+        350,
+        400
+      ],
+      "parts": {
+        "body": 76,
+        "head": 20,
+        "right_arm": 3,
+        "left_arm": 147,
+        "right_leg": 0,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_dragonehead",
+      "model_class": "ModelInfDragonEHead",
+      "model_field": "srp_core:monster/dragoneh",
+      "texture_field": "srp_core:entity/monster/dragoneh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/dragoneh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/dragoneh.png",
+      "boxes": 243,
+      "textureSize": [
+        200,
+        100
+      ],
+      "parts": {
+        "body": 10,
+        "head": 89,
+        "right_arm": 0,
+        "left_arm": 62,
+        "right_leg": 28,
+        "left_leg": 54
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_dragonhead",
+      "model_class": "ModelInfDragonEHead",
+      "model_field": "srp_core:monster/dragoneh",
+      "texture_field": "srp_core:entity/monster/dragoneh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/dragoneh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/dragoneh.png",
+      "boxes": 243,
+      "textureSize": [
+        200,
+        100
+      ],
+      "parts": {
+        "body": 10,
+        "head": 89,
+        "right_arm": 0,
+        "left_arm": 62,
+        "right_leg": 28,
+        "left_leg": 54
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_enderman",
+      "model_class": "ModelInfEnderman",
+      "model_field": "srp_core:monster/infenderman",
+      "texture_field": "srp_core:entity/monster/infenderman",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/infenderman.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/infenderman.png",
+      "boxes": 136,
+      "textureSize": [
+        128,
+        50
+      ],
+      "parts": {
+        "body": 49,
+        "head": 22,
+        "right_arm": 24,
+        "left_arm": 27,
+        "right_leg": 7,
+        "left_leg": 7
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_endermanhead",
+      "model_class": "ModelInfEndermanHead",
+      "model_field": "srp_core:monster/endermanh",
+      "texture_field": "srp_core:entity/monster/endermanh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/endermanh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/endermanh.png",
+      "boxes": 117,
+      "textureSize": [
+        64,
+        45
+      ],
+      "parts": {
+        "body": 18,
+        "head": 35,
+        "right_arm": 0,
+        "left_arm": 14,
+        "right_leg": 18,
+        "left_leg": 32
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_horse",
+      "model_class": "ModelInfHorse",
+      "model_field": "srp_core:monster/infhorse",
+      "texture_field": "srp_core:entity/monster/infhorse",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/infhorse.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/infhorse.png",
+      "boxes": 71,
+      "textureSize": [
+        128,
+        50
+      ],
+      "parts": {
+        "body": 45,
+        "head": 3,
+        "right_arm": 7,
+        "left_arm": 8,
+        "right_leg": 4,
+        "left_leg": 4
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_horsehead",
+      "model_class": "ModelInfHorseHead",
+      "model_field": "srp_core:monster/horseh",
+      "texture_field": "srp_core:entity/monster/horseh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/horseh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/horseh.png",
+      "boxes": 89,
+      "textureSize": [
+        64,
+        46
+      ],
+      "parts": {
+        "body": 25,
+        "head": 0,
+        "right_arm": 0,
+        "left_arm": 1,
+        "right_leg": 18,
+        "left_leg": 45
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_human",
+      "model_class": "ModelInfHuman",
+      "model_field": "srp_core:monster/human",
+      "texture_field": "srp_core:entity/monster/human",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/human.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/human.png",
+      "boxes": 58,
+      "textureSize": [
+        64,
+        55
+      ],
+      "parts": {
+        "body": 17,
+        "head": 16,
+        "right_arm": 9,
+        "left_arm": 10,
+        "right_leg": 4,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_humanhead",
+      "model_class": "ModelInfHumanHead",
+      "model_field": "srp_core:monster/humanh",
+      "texture_field": "srp_core:entity/monster/humanh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/humanh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/humanh.png",
+      "boxes": 78,
+      "textureSize": [
+        64,
+        32
+      ],
+      "parts": {
+        "body": 5,
+        "head": 12,
+        "right_arm": 0,
+        "left_arm": 10,
+        "right_leg": 18,
+        "left_leg": 33
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_pig",
+      "model_class": "ModelInfPig",
+      "model_field": "srp_core:monster/pig",
+      "texture_field": "srp_core:entity/monster/pig",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/pig.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/pig.png",
+      "boxes": 51,
+      "textureSize": [
+        64,
+        64
+      ],
+      "parts": {
+        "body": 7,
+        "head": 15,
+        "right_arm": 5,
+        "left_arm": 4,
+        "right_leg": 10,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_pighead",
+      "model_class": "ModelInfPigHead",
+      "model_field": "srp_core:monster/pigh",
+      "texture_field": "srp_core:entity/monster/pigh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/pigh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/pigh.png",
+      "boxes": 109,
+      "textureSize": [
+        64,
+        46
+      ],
+      "parts": {
+        "body": 7,
+        "head": 41,
+        "right_arm": 0,
+        "left_arm": 24,
+        "right_leg": 18,
+        "left_leg": 19
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_sheep",
+      "model_class": "ModelInfSheep",
+      "model_field": "srp_core:monster/sheep",
+      "texture_field": "srp_core:entity/monster/sheep",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/sheep.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/sheep.png",
+      "boxes": 83,
+      "textureSize": [
+        128,
+        40
+      ],
+      "parts": {
+        "body": 12,
+        "head": 28,
+        "right_arm": 14,
+        "left_arm": 9,
+        "right_leg": 10,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_sheephead",
+      "model_class": "ModelInfSheepHead",
+      "model_field": "srp_core:monster/sheeph",
+      "texture_field": "srp_core:entity/monster/sheeph",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/sheeph.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/sheeph.png",
+      "boxes": 108,
+      "textureSize": [
+        64,
+        46
+      ],
+      "parts": {
+        "body": 7,
+        "head": 38,
+        "right_arm": 0,
+        "left_arm": 11,
+        "right_leg": 18,
+        "left_leg": 34
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_squid",
+      "model_class": "ModelInfSquid",
+      "model_field": "srp_core:monster/squid",
+      "texture_field": "srp_core:entity/monster/squid",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/squid.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/squid.png",
+      "boxes": 122,
+      "textureSize": [
+        128,
+        64
+      ],
+      "parts": {
+        "body": 44,
+        "head": 22,
+        "right_arm": 19,
+        "left_arm": 11,
+        "right_leg": 13,
+        "left_leg": 13
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_villager",
+      "model_class": "ModelInfVillager",
+      "model_field": "srp_core:monster/villager",
+      "texture_field": "srp_core:entity/monster/villager",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/villager.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/villager.png",
+      "boxes": 58,
+      "textureSize": [
+        128,
+        45
+      ],
+      "parts": {
+        "body": 16,
+        "head": 13,
+        "right_arm": 11,
+        "left_arm": 10,
+        "right_leg": 6,
+        "left_leg": 2
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_villagerhead",
+      "model_class": "ModelInfVillagerHead",
+      "model_field": "srp_core:monster/villagerh",
+      "texture_field": "srp_core:entity/monster/villagerh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/villagerh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/villagerh.png",
+      "boxes": 78,
+      "textureSize": [
+        64,
+        34
+      ],
+      "parts": {
+        "body": 5,
+        "head": 11,
+        "right_arm": 0,
+        "left_arm": 10,
+        "right_leg": 18,
+        "left_leg": 34
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_wolf",
+      "model_class": "ModelInfWolf",
+      "model_field": "srp_core:monster/wolf",
+      "texture_field": "srp_core:entity/monster/wolf",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/wolf.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/wolf.png",
+      "boxes": 55,
+      "textureSize": [
+        64,
+        36
+      ],
+      "parts": {
+        "body": 7,
+        "head": 13,
+        "right_front_leg": 6,
+        "right_hind_leg": 9,
+        "upper_body": 2,
+        "tail": 7,
+        "left_hind_leg": 6,
+        "left_front_leg": 5
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "sim_wolfhead",
+      "model_class": "ModelInfWolfHead",
+      "model_field": "srp_core:monster/wolfh",
+      "texture_field": "srp_core:entity/monster/wolfh",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/wolfh.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/wolfh.png",
+      "boxes": 61,
+      "textureSize": [
+        64,
+        32
+      ],
+      "parts": {
+        "body": 6,
+        "head": 10,
+        "right_front_leg": 6,
+        "right_hind_leg": 8,
+        "upper_body": 0,
+        "tail": 0,
+        "left_hind_leg": 18,
+        "left_front_leg": 13
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "succor",
+      "model_class": "ModelFlam",
+      "model_field": "srp_core:monster/flam",
+      "texture_field": "srp_core:entity/monster/flam",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/flam.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/flam.png",
+      "boxes": 156,
+      "textureSize": [
+        128,
+        110
+      ],
+      "parts": {
+        "body": 13,
+        "head": 100,
+        "right_arm": 16,
+        "left_arm": 8,
+        "right_leg": 9,
+        "left_leg": 10
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "tendril",
+      "model_class": "ModelTendrilShyco",
+      "model_field": "srp_core:monster/tendrilshyco",
+      "texture_field": "srp_core:entity/monster/tendrilshyco",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/tendrilshyco.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/tendrilshyco.png",
+      "boxes": 10,
+      "textureSize": [
+        64,
+        32
+      ],
+      "parts": {
+        "body": 6,
+        "head": 4,
+        "right_arm": 0,
+        "left_arm": 0,
+        "right_leg": 0,
+        "left_leg": 0
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "thrall",
+      "model_class": "ModelMes",
+      "model_field": "srp_core:monster/mes",
+      "texture_field": "srp_core:entity/monster/mes",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/mes.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/mes.png",
+      "boxes": 233,
+      "textureSize": [
+        100,
+        105
+      ],
+      "parts": {
+        "body": 38,
+        "head": 105,
+        "right_arm": 49,
+        "left_arm": 28,
+        "right_leg": 6,
+        "left_leg": 7
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "vigilante",
+      "model_class": "ModelAnged",
+      "model_field": "srp_core:monster/anged",
+      "texture_field": "srp_core:entity/monster/anged",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/anged.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/anged.png",
+      "boxes": 130,
+      "textureSize": [
+        256,
+        85
+      ],
+      "parts": {
+        "body": 45,
+        "head": 2,
+        "right_arm": 32,
+        "left_arm": 0,
+        "right_leg": 26,
+        "left_leg": 25
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "warden",
+      "model_class": "ModelGanro",
+      "model_field": "srp_core:monster/ganro",
+      "texture_field": "srp_core:entity/monster/ganro",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/ganro.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/ganro.png",
+      "boxes": 135,
+      "textureSize": [
+        256,
+        100
+      ],
+      "parts": {
+        "body": 35,
+        "head": 43,
+        "right_arm": 5,
+        "left_arm": 26,
+        "right_leg": 13,
+        "left_leg": 13
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "worker",
+      "model_class": "ModelKol",
+      "model_field": "srp_core:monster/kol",
+      "texture_field": "srp_core:entity/monster/kol",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/kol.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/kol.png",
+      "boxes": 24,
+      "textureSize": [
+        64,
+        32
+      ],
+      "parts": {
+        "body": 3,
+        "head": 5,
+        "right_arm": 1,
+        "left_arm": 1,
+        "right_leg": 6,
+        "left_leg": 8
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "worm",
+      "model_class": "ModelRof",
+      "model_field": "srp_core:monster/rof",
+      "texture_field": "srp_core:entity/monster/rof",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/rof.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/rof.png",
+      "boxes": 121,
+      "textureSize": [
+        256,
+        256
+      ],
+      "parts": {
+        "body": 42,
+        "head": 34,
+        "right_arm": 10,
+        "left_arm": 14,
+        "right_leg": 6,
+        "left_leg": 15
+      },
+      "dropped_parts": []
+    },
+    {
+      "id": "wraith",
+      "model_class": "ModelElvia",
+      "model_field": "srp_core:monster/elvia",
+      "texture_field": "srp_core:entity/monster/elvia",
+      "jem": "horizon-native-mods/srp_core/assets/srp_core/optifine/cem/monster/elvia.jem",
+      "png": "horizon-native-mods/srp_core/assets/srp_core/textures/entity/monster/elvia.png",
+      "boxes": 289,
+      "textureSize": [
+        400,
+        330
+      ],
+      "parts": {
+        "body": 156,
+        "head": 39,
+        "right_arm": 17,
+        "left_arm": 19,
+        "right_leg": 24,
+        "left_leg": 34
+      },
+      "dropped_parts": []
+    }
+  ],
+  "skipped": [
+    {
+      "id": "cloudtoxic",
+      "reason": "no_model_effect",
+      "note": "effect entity; RenderTCloud uses vanilla fangs texture, no ModelBase"
+    },
+    {
+      "id": "remain",
+      "reason": "no_model_effect",
+      "note": "effect entity; RenderRemain uses vanilla fangs texture, no ModelBase"
+    },
+    {
+      "id": "scent",
+      "reason": "no_model_effect",
+      "note": "effect entity; RenderScent uses vanilla fangs texture, no ModelBase"
+    },
+    {
+      "id": "seeker",
+      "reason": "no_model_effect",
+      "note": "utility entity (EntitySoo); no renderer/model found in ref"
+    },
+    {
+      "id": "wave",
+      "reason": "empty_model",
+      "note": "ModelNULL has no addBox() geometry"
+    },
+    {
+      "id": "waveshock",
+      "reason": "no_model_effect",
+      "note": "shockwave entity; RenderWaveShock renders textured quad, no ModelBase"
+    }
+  ],
+  "errors": []
+}

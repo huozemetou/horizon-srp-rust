@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "srp_core:item/hijacked_iron_axe"
+  }
+}

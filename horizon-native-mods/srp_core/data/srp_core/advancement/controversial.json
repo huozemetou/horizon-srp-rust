@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "kill_sim_enderman": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_enderman"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.controversial.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:pearl"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.controversial.title"
+    }
+  },
+  "parent": "srp_core:secret_root"
+}

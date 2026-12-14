@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "kill_fer_enderman": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:fer_enderman"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.fermented_arrogance.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:ada_summoner_drop"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.fermented_arrogance.title"
+    }
+  },
+  "parent": "srp_core:brew_fear"
+}

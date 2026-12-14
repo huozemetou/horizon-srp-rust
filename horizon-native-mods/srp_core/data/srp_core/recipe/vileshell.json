@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": "srp_core:ada_longarms_drop",
+    "C": "srp_core:assimilated_flesh"
+  },
+  "pattern": [
+    " A ",
+    "CAC",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:vile_shell"
+  },
+  "type": "minecraft:crafting_shaped"
+}

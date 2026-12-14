@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "axis=x,variant=ball": {
+      "model": "srp_core:block/parasitetrunk_ball",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

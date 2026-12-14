@@ -1,0 +1,102 @@
+{
+  "blocks_count": 574,
+  "bytes": 1962,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:dh_village_medium_house1",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "weathb"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "weathfs"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "y",
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "srparasites:parasiteplank",
+      "Properties": {
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "minecraft:air",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:shrouded_glass_pane",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_plank_stairs",
+      "Properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_plank_stairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_plank_stairs",
+      "Properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "minecraft:torch",
+      "Properties": {
+        "facing": "west"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_plank_stairs",
+      "Properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    }
+  ],
+  "size": [
+    12,
+    7,
+    9
+  ],
+  "source_path": "assets/srparasites/structures/dh_village_medium_house1.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

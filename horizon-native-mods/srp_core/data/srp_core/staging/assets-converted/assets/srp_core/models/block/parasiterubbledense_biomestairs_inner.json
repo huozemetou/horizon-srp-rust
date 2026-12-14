@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "srp_core:block/parasiterubbledense_biome",
+    "top": "srp_core:block/parasiterubbledense_biome",
+    "side": "srp_core:block/parasiterubbledense_biome"
+  }
+}

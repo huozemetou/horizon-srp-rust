@@ -1,0 +1,1156 @@
+{
+  "texture": "assets/srp_core/textures/entity/monster/leemb.png",
+  "textureSize": [
+    128,
+    128
+  ],
+  "models": [
+    {
+      "part": "body",
+      "id": "srp_body",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "mainbody",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            22.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                8,
+                0
+              ],
+              "coordinates": [
+                -0.5,
+                1.5,
+                -0.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b_4",
+          "invertAxis": "xy",
+          "translate": [
+            -2.0,
+            12.0,
+            -3.0
+          ],
+          "rotate": [
+            -14.400001014869632,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                48
+              ],
+              "coordinates": [
+                -4.3,
+                7.5,
+                7.5,
+                8.0,
+                15.0,
+                9.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle",
+          "invertAxis": "xy",
+          "translate": [
+            -8.0,
+            17.0,
+            3.0
+          ],
+          "rotate": [
+            10.800000044954981,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                89,
+                0
+              ],
+              "coordinates": [
+                7.0,
+                6.0,
+                -4.0,
+                2.0,
+                2.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_1",
+          "invertAxis": "xy",
+          "translate": [
+            -8.0,
+            17.0,
+            12.0
+          ],
+          "rotate": [
+            -39.59999920990527,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                91,
+                18
+              ],
+              "coordinates": [
+                6.5,
+                5.5,
+                -14.0,
+                3.0,
+                3.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_2",
+          "invertAxis": "xy",
+          "translate": [
+            -8.0,
+            17.0,
+            22.0
+          ],
+          "rotate": [
+            -36.00000110477959,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                96,
+                33
+              ],
+              "coordinates": [
+                7.0,
+                6.0,
+                -24.0,
+                2.0,
+                2.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_3",
+          "invertAxis": "xy",
+          "translate": [
+            -8.0,
+            17.0,
+            32.0
+          ],
+          "rotate": [
+            50.39999982781804,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                96,
+                47
+              ],
+              "coordinates": [
+                7.5,
+                6.5,
+                -34.0,
+                1.0,
+                1.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_4",
+          "invertAxis": "xy",
+          "translate": [
+            9.0,
+            13.0,
+            -7.0
+          ],
+          "rotate": [
+            0.0,
+            -10.800000044954981,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                22,
+                60
+              ],
+              "coordinates": [
+                -10.0,
+                10.0,
+                6.0,
+                2.0,
+                2.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_5",
+          "invertAxis": "xy",
+          "translate": [
+            9.0,
+            13.0,
+            2.0
+          ],
+          "rotate": [
+            0.0,
+            32.399999561907144,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                84,
+                60
+              ],
+              "coordinates": [
+                -10.5,
+                9.5,
+                -4.0,
+                3.0,
+                3.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_6",
+          "invertAxis": "xy",
+          "translate": [
+            9.0,
+            13.0,
+            12.0
+          ],
+          "rotate": [
+            0.0,
+            28.800001456781466,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                38,
+                63
+              ],
+              "coordinates": [
+                -10.0,
+                10.0,
+                -14.0,
+                2.0,
+                2.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_7",
+          "invertAxis": "xy",
+          "translate": [
+            9.0,
+            13.0,
+            22.0
+          ],
+          "rotate": [
+            0.0,
+            -21.600000089909962,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                49,
+                63
+              ],
+              "coordinates": [
+                -9.5,
+                10.5,
+                -24.0,
+                1.0,
+                1.0,
+                17.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_8",
+          "invertAxis": "xy",
+          "translate": [
+            6.0,
+            15.0,
+            6.0
+          ],
+          "rotate": [
+            14.400001014869632,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                68,
+                63
+              ],
+              "coordinates": [
+                -7.0,
+                8.0,
+                -7.0,
+                2.0,
+                2.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_9",
+          "invertAxis": "xy",
+          "translate": [
+            6.0,
+            15.0,
+            15.0
+          ],
+          "rotate": [
+            36.00000110477959,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                102,
+                60
+              ],
+              "coordinates": [
+                -7.5,
+                7.5,
+                -17.0,
+                3.0,
+                3.0,
+                9.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_10",
+          "invertAxis": "xy",
+          "translate": [
+            6.0,
+            15.0,
+            22.0
+          ],
+          "rotate": [
+            -28.800001456781466,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                72
+              ],
+              "coordinates": [
+                -7.0,
+                8.0,
+                -24.0,
+                2.0,
+                2.0,
+                12.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tentacle_11",
+          "invertAxis": "xy",
+          "translate": [
+            6.0,
+            15.0,
+            32.0
+          ],
+          "rotate": [
+            -25.19999991390902,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                12,
+                2
+              ],
+              "coordinates": [
+                -6.5,
+                8.5,
+                -34.0,
+                1.0,
+                1.0,
+                5.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.ry": "this.ry + sin(age * 0.08) * 0.015"
+        }
+      ]
+    },
+    {
+      "part": "head",
+      "id": "srp_head",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "joint",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                0
+              ],
+              "coordinates": [
+                -0.5,
+                23.5,
+                -0.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jd",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                4,
+                0
+              ],
+              "coordinates": [
+                -0.5,
+                23.5,
+                -0.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.ry": "this.ry + sin(age * 0.08) * 0.015"
+        }
+      ]
+    },
+    {
+      "part": "right_arm",
+      "id": "srp_right_arm",
+      "invertAxis": "xy",
+      "translate": [
+        -5,
+        -22,
+        0
+      ],
+      "submodels": []
+    },
+    {
+      "part": "left_arm",
+      "id": "srp_left_arm",
+      "invertAxis": "xy",
+      "translate": [
+        5,
+        -22,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "jd_2",
+          "invertAxis": "xy",
+          "translate": [
+            4.0,
+            11.0,
+            -7.0
+          ],
+          "rotate": [
+            115.20000582712586,
+            -45.59999777065478,
+            -32.399999561907144
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                16,
+                0
+              ],
+              "coordinates": [
+                -9.5,
+                10.5,
+                6.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "d_1",
+              "invertAxis": "xy",
+              "translate": [
+                -9.0,
+                -13.0,
+                7.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    105,
+                    0
+                  ],
+                  "coordinates": [
+                    -3.5,
+                    21.5,
+                    -3.5,
+                    5.0,
+                    5.0,
+                    5.0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "taclejoint_4",
+              "invertAxis": "xy",
+              "translate": [
+                -9.0,
+                -13.0,
+                7.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    62,
+                    0
+                  ],
+                  "coordinates": [
+                    -0.5,
+                    23.5,
+                    -0.5,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jd_3",
+          "invertAxis": "xy",
+          "translate": [
+            1.0,
+            13.0,
+            6.0
+          ],
+          "rotate": [
+            54.0000002247749,
+            -60.00000279622898,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                20,
+                0
+              ],
+              "coordinates": [
+                -6.5,
+                8.5,
+                -6.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "d_2",
+              "invertAxis": "xy",
+              "translate": [
+                -6.0,
+                -15.0,
+                -6.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    0,
+                    2
+                  ],
+                  "coordinates": [
+                    -1.5,
+                    22.5,
+                    -4.5,
+                    3.0,
+                    3.0,
+                    6.0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "taclejoint_8",
+              "invertAxis": "xy",
+              "translate": [
+                -6.0,
+                -15.0,
+                -6.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    105,
+                    0
+                  ],
+                  "coordinates": [
+                    -0.5,
+                    23.5,
+                    -0.5,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_5",
+          "invertAxis": "xy",
+          "translate": [
+            4.0,
+            11.0,
+            -7.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                89,
+                0
+              ],
+              "coordinates": [
+                -9.5,
+                10.5,
+                -2.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_6",
+          "invertAxis": "xy",
+          "translate": [
+            4.0,
+            11.0,
+            3.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                93,
+                0
+              ],
+              "coordinates": [
+                -9.5,
+                10.5,
+                -12.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_7",
+          "invertAxis": "xy",
+          "translate": [
+            4.0,
+            11.0,
+            13.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                97,
+                0
+              ],
+              "coordinates": [
+                -9.5,
+                10.5,
+                -22.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_9",
+          "invertAxis": "xy",
+          "translate": [
+            1.0,
+            13.0,
+            6.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                120,
+                0
+              ],
+              "coordinates": [
+                -6.5,
+                8.5,
+                -15.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_10",
+          "invertAxis": "xy",
+          "translate": [
+            1.0,
+            13.0,
+            16.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                123,
+                1
+              ],
+              "coordinates": [
+                -6.5,
+                8.5,
+                -22.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_11",
+          "invertAxis": "xy",
+          "translate": [
+            1.0,
+            13.0,
+            23.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                2
+              ],
+              "coordinates": [
+                -6.5,
+                8.5,
+                -32.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    },
+    {
+      "part": "right_leg",
+      "id": "srp_right_leg",
+      "invertAxis": "xy",
+      "translate": [
+        -1.9,
+        -12,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "jd_1",
+          "invertAxis": "xy",
+          "translate": [
+            -6.1,
+            5.0,
+            3.0
+          ],
+          "rotate": [
+            122.39999974554605,
+            -132.00000500578815,
+            -7.200000220955919
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                12,
+                0
+              ],
+              "coordinates": [
+                7.5,
+                6.5,
+                -3.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "taclejoint",
+              "invertAxis": "xy",
+              "translate": [
+                8.0,
+                -17.0,
+                -3.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    40,
+                    0
+                  ],
+                  "coordinates": [
+                    -0.5,
+                    23.5,
+                    -0.5,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "d",
+              "invertAxis": "xy",
+              "translate": [
+                8.0,
+                -17.0,
+                -3.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    41,
+                    0
+                  ],
+                  "coordinates": [
+                    -1.5,
+                    22.5,
+                    -1.5,
+                    3.0,
+                    3.0,
+                    3.0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "invertAxis": "xy",
+          "translate": [
+            1.9,
+            10.0,
+            0.0
+          ],
+          "rotate": [
+            0.0,
+            -0.0,
+            46.799998284945595
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                11,
+                0
+              ],
+              "coordinates": [
+                10.5,
+                -3.5,
+                -4.5,
+                8.0,
+                12.0,
+                13.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_1",
+          "invertAxis": "xy",
+          "translate": [
+            -6.1,
+            5.0,
+            3.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                50,
+                0
+              ],
+              "coordinates": [
+                7.5,
+                6.5,
+                -12.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_2",
+          "invertAxis": "xy",
+          "translate": [
+            -6.1,
+            5.0,
+            13.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                54,
+                0
+              ],
+              "coordinates": [
+                7.5,
+                6.5,
+                -22.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taclejoint_3",
+          "invertAxis": "xy",
+          "translate": [
+            -6.1,
+            5.0,
+            23.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                58,
+                0
+              ],
+              "coordinates": [
+                7.5,
+                6.5,
+                -32.5,
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    },
+    {
+      "part": "left_leg",
+      "id": "srp_left_leg",
+      "invertAxis": "xy",
+      "translate": [
+        1.9,
+        -12,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "b_1",
+          "invertAxis": "xy",
+          "translate": [
+            -1.9,
+            10.0,
+            0.0
+          ],
+          "rotate": [
+            25.19999991390902,
+            -21.600000089909962,
+            -61.19999987277303
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                53,
+                0
+              ],
+              "coordinates": [
+                -16.5,
+                -8.5,
+                5.5,
+                11.0,
+                16.0,
+                14.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b_2",
+          "invertAxis": "xy",
+          "translate": [
+            -1.9,
+            10.0,
+            0.0
+          ],
+          "rotate": [
+            -61.19999987277303,
+            -0.0,
+            -0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                25
+              ],
+              "coordinates": [
+                -5.5,
+                -3.5,
+                -17.5,
+                9.0,
+                12.0,
+                11.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b_3",
+          "invertAxis": "xy",
+          "translate": [
+            -1.9,
+            10.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                40,
+                30
+              ],
+              "coordinates": [
+                -6.5,
+                -5.5,
+                -1.5,
+                14.0,
+                19.0,
+                14.0
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.rx": "this.rx + sin(limb_swing) * 0.02 * limb_speed"
+        }
+      ]
+    }
+  ]
+}

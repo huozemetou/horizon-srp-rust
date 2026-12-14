@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 20.0,
+    "minecraft:movement_speed": 0.274172325,
+    "minecraft:attack_damage": 13.0
+  },
+  "model": "srp_core:monster/flog",
+  "texture": "srp_core:entity/monster/flog"
+}

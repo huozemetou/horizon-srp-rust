@@ -1,0 +1,19 @@
+{
+  "properties": {
+    "explosion_resistance": 10.0,
+    "hardness": 1.0,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": false,
+    "sounds": "minecraft:slime_block"
+  },
+  "state_properties": {
+    "active": {
+      "type": "boolean"
+    },
+    "depleted": {
+      "type": "boolean"
+    }
+  },
+  "template": "minecraft:clay"
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=thorntwo": [
+      {
+        "model": "srp_core:block/parasitebush_thorntwo"
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorntwo",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorntwo",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorntwo",
+        "y": 270
+      }
+    ]
+  }
+}

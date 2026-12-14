@@ -1,0 +1,478 @@
+{
+  "schema": 1,
+  "generated_by": "manual classification (deterministic evidence from jar/spec/lang)",
+  "jar": {
+    "path": "/tmp/srp-ref/SRParasites-1.10.9.jar"
+  },
+  "totals": {
+    "total": 31,
+    "reference_exists_missing_assets": 18,
+    "generated_extension": 13,
+    "blockstates": 2,
+    "item_models": 29
+  },
+  "rows": [
+    {
+      "id": "parasiterubble_boneslabdouble",
+      "kind": "blockstate",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "tile.srparasites.parasiterubble_boneslabdouble.name"
+        ],
+        "spec_files": [
+          "blocks.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "parasiterubble_boneslabhalf",
+      "kind": "blockstate",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "tile.srparasites.parasiterubble_boneslabhalf.name"
+        ],
+        "spec_files": [
+          "blocks.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "ada_burrower_drop",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.ada_burrower_drop.name"
+        ],
+        "spec_files": [
+          "items.json",
+          "loot.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "bow_core",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.bow_core.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "bow_grip",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.bow_grip.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "bow_lowerlimb",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.bow_lowerlimb.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "bow_string",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.bow_string.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "bow_upperlimb",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.bow_upperlimb.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "itemmobspawner_flam",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.itemmobspawner_flam.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "itemmobspawner_worker",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.itemmobspawner_worker.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "relay_report",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.relay_report.lore.global_loaded",
+          "item.srparasites.relay_report.lore.percent",
+          "item.srparasites.relay_report.lore.ratio",
+          "item.srparasites.relay_report.lore.tier",
+          "item.srparasites.relay_report.lore.total_other",
+          "item.srparasites.relay_report.lore.total_parasites",
+          "item.srparasites.relay_report.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "scan_report",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.scan_report.dimension",
+          "item.srparasites.scan_report.header",
+          "item.srparasites.scan_report.name",
+          "item.srparasites.scan_report.percent",
+          "item.srparasites.scan_report.ratio",
+          "item.srparasites.scan_report.tier_line",
+          "item.srparasites.scan_report.tiers",
+          "item.srparasites.scan_report.total_mobs",
+          "item.srparasites.scan_report.total_parasites"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "scythe_back",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.scythe_back.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "scythe_blade",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.scythe_blade.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "scythe_core",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.scythe_core.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "scythe_handle",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.scythe_handle.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "scythe_head",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.scythe_head.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    },
+    {
+      "id": "spawn_biomass",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_bomb",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_cloudtoxic",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_gore",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_meteor",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_orbboom",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_orbscary",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_orbvoid",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_remain",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_scent",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_tendril",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_wave",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "spawn_waveshock",
+      "kind": "item_model",
+      "classification": "generated_extension",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [],
+        "spec_files": []
+      },
+      "required_action": "author asset for Horizon extension (not SRP parity gap); not required for reference parity"
+    },
+    {
+      "id": "vector_report",
+      "kind": "item_model",
+      "classification": "reference_exists_missing_assets",
+      "evidence": {
+        "jar_asset_paths_by_name": [],
+        "jar_texture_paths_by_name": [],
+        "lang_keys": [
+          "item.srparasites.vector_report.lore.header",
+          "item.srparasites.vector_report.lore.line",
+          "item.srparasites.vector_report.lore.none",
+          "item.srparasites.vector_report.name"
+        ],
+        "spec_files": [
+          "items.json"
+        ]
+      },
+      "required_action": "author/obtain asset from reference source (no jar model/texture found)"
+    }
+  ]
+}

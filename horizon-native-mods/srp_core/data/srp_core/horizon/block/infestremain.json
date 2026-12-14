@@ -1,0 +1,33 @@
+{
+  "properties": {
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": true,
+    "sounds": "minecraft:slime_block"
+  },
+  "shapes": {
+    "default": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.125,
+        1.0
+      ]
+    ]
+  },
+  "state_properties": {
+    "infested_base": {
+      "type": "boolean"
+    },
+    "source": {
+      "type": "enum",
+      "values": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

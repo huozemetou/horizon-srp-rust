@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "srp_core:block/infested_furnace_top",
+    "front": "srp_core:block/infested_furnace_front_lit",
+    "side": "srp_core:block/infested_furnace_side"
+  }
+}

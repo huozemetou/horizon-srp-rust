@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 9.0,
+    "minecraft:movement_speed": 0.25,
+    "minecraft:attack_damage": 3.5
+  },
+  "model": "srp_core:monster/pig",
+  "texture": "srp_core:entity/monster/pig",
+  "sounds": {
+    "ambient": "srp_core:infectedpig.growl",
+    "hurt": "srp_core:infectedpig.hurt",
+    "death": "srp_core:infectedpig.death"
+  }
+}

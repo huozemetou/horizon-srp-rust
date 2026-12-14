@@ -1,0 +1,6509 @@
+{
+  "schema": "srp-content/1",
+  "item_count": 285,
+  "items": [
+    {
+      "id": "ada_arachnida_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_bolster_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_burrower_drop",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_devourer_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_longarms_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_manducater_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_reeker_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_summoner_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_vermin_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_viscera_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ada_yelloweye_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "adapted_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "alveolar_fluid",
+      "namespace": "srparasites",
+      "java_class": "ItemAlveolarFluid",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAlveolarFluid.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "consume": {
+        "value": {
+          "ticks": 32,
+          "animation": "drink"
+        },
+        "status": "recovered",
+        "source": "/item/ItemAlveolarFluid.java"
+      },
+      "effects": {
+        "value": [
+          {
+            "id": "minecraft:jump_boost",
+            "duration": 600,
+            "amplifier": 0
+          },
+          {
+            "id": "minecraft:speed",
+            "duration": 600,
+            "amplifier": 0
+          }
+        ],
+        "status": "recovered",
+        "source": "/item/ItemAlveolarFluid.java"
+      }
+    },
+    {
+      "id": "alveoligrowth",
+      "namespace": "srparasites",
+      "java_class": "ItemAlveoli",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "consume": {
+        "value": {
+          "ticks": 32,
+          "animation": "eat"
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      }
+    },
+    {
+      "id": "armor_boots",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "equip_slot": {
+        "value": "feet",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor": {
+        "value": 4,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor_toughness": {
+        "value": 3.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      }
+    },
+    {
+      "id": "armor_boots_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1500,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "equip_slot": {
+        "value": "feet",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor": {
+        "value": 5,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor_toughness": {
+        "value": 4.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      }
+    },
+    {
+      "id": "armor_chest",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "equip_slot": {
+        "value": "chest",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor": {
+        "value": 10,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor_toughness": {
+        "value": 3.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      }
+    },
+    {
+      "id": "armor_chest_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1500,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "equip_slot": {
+        "value": "chest",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor": {
+        "value": 12,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor_toughness": {
+        "value": 4.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      }
+    },
+    {
+      "id": "armor_helm",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "equip_slot": {
+        "value": "head",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor": {
+        "value": 4,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor_toughness": {
+        "value": 3.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      }
+    },
+    {
+      "id": "armor_helm_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1500,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "equip_slot": {
+        "value": "head",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor": {
+        "value": 5,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor_toughness": {
+        "value": 4.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      }
+    },
+    {
+      "id": "armor_pants",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "equip_slot": {
+        "value": "legs",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor": {
+        "value": 8,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor_toughness": {
+        "value": 3.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      }
+    },
+    {
+      "id": "armor_pants_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1500,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "equip_slot": {
+        "value": "legs",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor": {
+        "value": 10,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      },
+      "armor_toughness": {
+        "value": 4.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolArmorBase.java"
+      }
+    },
+    {
+      "id": "assimilated_flesh",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "beckon_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "bloody_bone",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "bloody_iron_ingot",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "bloody_rod",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "bone",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "book_of_vengeance",
+      "namespace": "srparasites",
+      "java_class": "ItemBookOfVengeance",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBookOfVengeance.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "java_source": "/item/ItemBookOfVengeance.java"
+    },
+    {
+      "id": "bough",
+      "namespace": "srparasites",
+      "java_class": "ItemBough",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "consume": {
+        "value": {
+          "ticks": 20,
+          "animation": "block"
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      }
+    },
+    {
+      "id": "bow_core",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "bow_grip",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "bow_lowerlimb",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "bow_string",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "bow_upperlimb",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "brusewood_door",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "colonycompass",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemCompass.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "consumed_door",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "cosmic_structural_failure_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "crude_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "dark_days_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "deadblood_fluid",
+      "namespace": "srparasites",
+      "java_class": "ItemDeadBlood",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemDeadBlood.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "consume": {
+        "value": {
+          "ticks": 32,
+          "animation": "drink"
+        },
+        "status": "recovered",
+        "source": "/item/ItemDeadBlood.java"
+      }
+    },
+    {
+      "id": "discone",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "discthree",
+      "namespace": "srparasites",
+      "java_class": "ItemDiscRecord",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemDiscRecord.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "disctwo",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "dislodgement_report",
+      "namespace": "srparasites",
+      "java_class": "ItemDislodgementReport",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "dispatcher_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "dried_tendons",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "ecstasy_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "enemy_of_enemy_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "evclock",
+      "namespace": "srparasites",
+      "java_class": "ItemClockEvolution",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "false_apple",
+      "namespace": "srparasites",
+      "java_class": "ItemFalseApple",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "food": {
+        "value": {
+          "nutrition": 4,
+          "saturation": 0.3,
+          "can_always_eat": true
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "consume": {
+        "value": {
+          "ticks": 32,
+          "animation": "eat"
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "effects": {
+        "value": [
+          {
+            "id": "minecraft:nausea",
+            "duration": 200,
+            "amplifier": 0
+          },
+          {
+            "id": "minecraft:hunger",
+            "duration": 600,
+            "amplifier": 0
+          }
+        ],
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      }
+    },
+    {
+      "id": "fishlin",
+      "namespace": "srparasites",
+      "java_class": "ItemFishlin",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "food": {
+        "value": {
+          "nutrition": 3,
+          "saturation": 0.2,
+          "can_always_eat": true
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "consume": {
+        "value": {
+          "ticks": 32,
+          "animation": "eat"
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      }
+    },
+    {
+      "id": "fog_bottle",
+      "namespace": "srparasites",
+      "java_class": "ItemFogBottle",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "java_source": "/item/ItemFogBottle.java"
+    },
+    {
+      "id": "fog_nullifier_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "goth_door",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "greek_fire",
+      "namespace": "srparasites",
+      "java_class": "ItemGreekFire",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 4,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      }
+    },
+    {
+      "id": "guerilla_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hardened_bone_handle",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hellfire_chemical_warfare_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hijacked_drop",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hijacked_iron_axe",
+      "namespace": "srparasites",
+      "java_class": "ItemHijackedIronAxe",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronAxe.java"
+      },
+      "tool": {
+        "value": "ItemAxe",
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronAxe.java"
+      },
+      "harvest_level": {
+        "value": 2,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronAxe.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1561,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronAxe.java"
+      },
+      "mining_speed": {
+        "value": 7.0,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronAxe.java"
+      },
+      "attack_damage_material": {
+        "value": 2.5,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronAxe.java"
+      }
+    },
+    {
+      "id": "hijacked_iron_boots",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/SRPArmorSetBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hijacked_iron_chestpiece",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/SRPArmorSetBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hijacked_iron_helmet",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/SRPArmorSetBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hijacked_iron_hoe",
+      "namespace": "srparasites",
+      "java_class": "ItemHijackedIronHoe",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronHoe.java"
+      },
+      "tool": {
+        "value": "ItemHoe",
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronHoe.java"
+      },
+      "harvest_level": {
+        "value": 2,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronHoe.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1561,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronHoe.java"
+      },
+      "mining_speed": {
+        "value": 7.0,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronHoe.java"
+      },
+      "attack_damage_material": {
+        "value": 2.5,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronHoe.java"
+      }
+    },
+    {
+      "id": "hijacked_iron_leggings",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/SRPArmorSetBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hijacked_iron_pickaxe",
+      "namespace": "srparasites",
+      "java_class": "ItemHijackedIronPickaxe",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronPickaxe.java"
+      },
+      "tool": {
+        "value": "ItemPickaxe",
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronPickaxe.java"
+      },
+      "harvest_level": {
+        "value": 2,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronPickaxe.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1561,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronPickaxe.java"
+      },
+      "mining_speed": {
+        "value": 7.0,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronPickaxe.java"
+      },
+      "attack_damage_material": {
+        "value": 2.5,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronPickaxe.java"
+      }
+    },
+    {
+      "id": "hijacked_iron_shovel",
+      "namespace": "srparasites",
+      "java_class": "ItemHijackedIronShovel",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronShovel.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": 2,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronShovel.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1561,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronShovel.java"
+      },
+      "mining_speed": {
+        "value": 7.0,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronShovel.java"
+      },
+      "attack_damage_material": {
+        "value": 2.5,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronShovel.java"
+      }
+    },
+    {
+      "id": "hijacked_iron_sword",
+      "namespace": "srparasites",
+      "java_class": "ItemHijackedIronSword",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronSword.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronSword.java"
+      },
+      "harvest_level": {
+        "value": 2,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronSword.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1561,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronSword.java"
+      },
+      "mining_speed": {
+        "value": 7.0,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronSword.java"
+      },
+      "attack_damage_material": {
+        "value": 2.5,
+        "status": "recovered",
+        "source": "/item/hijacked/ItemHijackedIronSword.java"
+      }
+    },
+    {
+      "id": "hive_scrap",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "hunt_season_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "infectious_blade_fragment",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "infested_bonemeal",
+      "namespace": "srparasites",
+      "java_class": "ItemInfestedBonemeal",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemInfestedBonemeal.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemassimilate",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemdevolve",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemevolve",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_abobodies",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_abohead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_alafha",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_anged",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ata",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_bano",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_banoadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_buthol",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_canra",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_canraadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_cruxa",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_cruxb",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_dod",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_dodsii",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_dodsiii",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_dodsiv",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_done",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_dorpa",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_elvia",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_emana",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_emanaadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_esor",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ferbear",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_fercow",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ferenderman",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ferhorse",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ferhuman",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ferpig",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_fersheep",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_fervillager",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ferwolf",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_flam",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_flog",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ganro",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_gim",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_gimadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_gothol",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_heblu",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_heed",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_hiblaze",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_higolem",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_hiskeleton",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_host",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_hostii",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_hull",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_hulladapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_iki",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ikiadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infbear",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infcow",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infcowhead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infdragone",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infdragonehead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infenderman",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infendermanhead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infhorse",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infhorsehead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infhuman",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infhumanhead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infpig",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infpighead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infplayer",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infplayerhead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infsheep",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infsheephead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infsquid",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infvillager",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infvillagerhead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infwolf",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_infwolfhead",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_inhoom",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_inhoos",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_jinjo",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_kirin",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_leem",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_leemsii",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_leemsiii",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_leemsiv",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_leer",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_lencia",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_lesh",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_lodo",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_lum",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_lumadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_marbear",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_marcow",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_marenderman",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_marhuman",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_marsheep",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_marvillager",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_mes",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_mudo",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_nak",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_nogla",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_noglaadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_nuuh",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_omboo",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_orch",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_oronco",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_pheon",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_pod",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_quac",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ranrac",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_ranracadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_rathol",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_shyco",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_shycoadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_soo",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_tenn",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_terla",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_tonro",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_unvo",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_venkrol",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_venkrolsii",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_venkrolsiii",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_venkrolsiv",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_venkrolsv",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_vesta",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_worker",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_wymo",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_wymoadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_zaa",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemmobspawner_zaaadapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemtab",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemthrow",
+      "namespace": "srparasites",
+      "java_class": "ItemThrowable",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemThrowable.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "itemvariant",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "levelclock",
+      "namespace": "srparasites",
+      "java_class": "ItemClockDevelopment",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "living_core",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent1",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent10",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent2",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent3",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent4",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent5",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent6",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent7",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent8",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "lurecomponent9",
+      "namespace": "srparasites",
+      "java_class": "ItemLure",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "mobility_armor_boots",
+      "namespace": "srparasites",
+      "java_class": "ItemMobilityArmor",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "tool": {
+        "value": "ItemArmor",
+        "status": "recovered",
+        "source": "Java class /tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/item/ItemMobilityArmor.java"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 28,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "equip_slot": {
+        "value": "feet",
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "armor": {
+        "value": 3,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "armor_toughness": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      }
+    },
+    {
+      "id": "mobility_armor_chestpiece",
+      "namespace": "srparasites",
+      "java_class": "ItemMobilityArmor",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "tool": {
+        "value": "ItemArmor",
+        "status": "recovered",
+        "source": "Java class /tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/item/ItemMobilityArmor.java"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 28,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "equip_slot": {
+        "value": "chest",
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "armor": {
+        "value": 7,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "armor_toughness": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      }
+    },
+    {
+      "id": "mobility_armor_helmet",
+      "namespace": "srparasites",
+      "java_class": "ItemMobilityArmor",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "tool": {
+        "value": "ItemArmor",
+        "status": "recovered",
+        "source": "Java class /tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/item/ItemMobilityArmor.java"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 28,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "equip_slot": {
+        "value": "head",
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "armor": {
+        "value": 3,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "armor_toughness": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      }
+    },
+    {
+      "id": "mobility_armor_leggings",
+      "namespace": "srparasites",
+      "java_class": "ItemMobilityArmor",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "tool": {
+        "value": "ItemArmor",
+        "status": "recovered",
+        "source": "Java class /tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/item/ItemMobilityArmor.java"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 28,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "equip_slot": {
+        "value": "legs",
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "armor": {
+        "value": 6,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      },
+      "armor_toughness": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/ItemMobilityArmor.java"
+      }
+    },
+    {
+      "id": "module_adapted",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_ancient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_assimara",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_assimilated",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_base",
+      "namespace": "srparasites",
+      "java_class": "ItemBaseNoTooltip",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBaseNoTooltip.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_crude",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_derived",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_desmoid",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_deterrent",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_dislodgement",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_eschar",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_feral",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_hijacked",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_ideal",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_inborn",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_nexus",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_origin",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_phase",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_preeminent",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_primitive",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_pure",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_resistance",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "module_vectors",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemModule.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "nodecompass",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemCompass.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "organ_synth",
+      "namespace": "srparasites",
+      "java_class": "ItemBaseNoTooltip",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBaseNoTooltip.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "origincompass",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemCompass.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "pearl",
+      "namespace": "srparasites",
+      "java_class": "ItemBeholderPearl",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBeholderPearl.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "java_source": "/item/ItemBeholderPearl.java"
+    },
+    {
+      "id": "phase_report",
+      "namespace": "srparasites",
+      "java_class": "ItemPhaseReport",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "potion_columbus_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "potion_stolas_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "primitive_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "pure_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "relay_report",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "roots_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "scan_report",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "scythe_back",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "scythe_blade",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "scythe_core",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "scythe_handle",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "scythe_head",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "self_destruct_icon",
+      "namespace": "srparasites",
+      "java_class": "ItemAdvancementIcon",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemAdvancementIcon.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "semiorganic_ingot",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "shrimp",
+      "namespace": "srparasites",
+      "java_class": "ItemShrimp",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemShrimp.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "food": {
+        "value": {
+          "nutrition": 4,
+          "saturation": 0.4,
+          "can_always_eat": true
+        },
+        "status": "recovered",
+        "source": "/item/ItemShrimp.java"
+      }
+    },
+    {
+      "id": "srp_field_guide",
+      "namespace": "srparasites",
+      "java_class": "ItemSRPFieldGuide",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemSRPFieldGuide.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "java_source": "/item/ItemSRPFieldGuide.java"
+    },
+    {
+      "id": "the_sign_charm",
+      "namespace": "srparasites",
+      "java_class": "ItemTheSignCharm",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "thornshade_berry",
+      "namespace": "srparasites",
+      "java_class": "ItemThornshadeBerry",
+      "stack_size": {
+        "value": 64,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "java_source": "/item/ItemThornshadeBerry.java",
+      "food": {
+        "value": {
+          "nutrition": 2,
+          "saturation": 0.1,
+          "can_always_eat": false
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "consume": {
+        "value": {
+          "ticks": 10,
+          "animation": "eat"
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      }
+    },
+    {
+      "id": "thornshade_decanter",
+      "namespace": "srparasites",
+      "java_class": "ItemThornshadeDecanter",
+      "stack_size": {
+        "value": 16,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "java_source": "/item/ItemThornshadeDecanter.java",
+      "consume": {
+        "value": {
+          "ticks": 32,
+          "animation": "drink"
+        },
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      }
+    },
+    {
+      "id": "tissue_spike",
+      "namespace": "srparasites",
+      "java_class": "ItemBaseNoTooltip",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBaseNoTooltip.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "vector_map",
+      "namespace": "srparasites",
+      "java_class": "ItemVectorMapReport",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemVectorMapReport.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "vector_report",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "venkrol_boots",
+      "namespace": "srparasites",
+      "java_class": "ItemVenkrolBoots",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemVenkrolBoots.java"
+      },
+      "tool": {
+        "value": "ItemArmor",
+        "status": "recovered",
+        "source": "Java class /tmp/srp-ref/decompiled/com/dhanantry/scapeandrunparasites/item/ItemVenkrolBoots.java"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 40,
+        "status": "recovered",
+        "source": "/item/ItemVenkrolBoots.java"
+      },
+      "equip_slot": {
+        "value": "feet",
+        "status": "recovered",
+        "source": "/item/ItemVenkrolBoots.java"
+      },
+      "armor": {
+        "value": 4,
+        "status": "recovered",
+        "source": "/item/ItemVenkrolBoots.java"
+      },
+      "armor_toughness": {
+        "value": 3.0,
+        "status": "recovered",
+        "source": "/item/ItemVenkrolBoots.java"
+      }
+    },
+    {
+      "id": "vile_shell",
+      "namespace": "srparasites",
+      "java_class": "ItemBase",
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/ItemBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": []
+    },
+    {
+      "id": "weapon_axe",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 20.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_axe_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 41.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.3,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_bow",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolRangeBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolRangeBase.java"
+      }
+    },
+    {
+      "id": "weapon_bow_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolRangeBase.java"
+      },
+      "tool": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "harvest_level": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolRangeBase.java"
+      }
+    },
+    {
+      "id": "weapon_cleaver",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 18.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_cleaver_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 37.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.3,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_lance",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 16.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_lance_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 33.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.3,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_maul",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 20.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_maul_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 41.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.3,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_scythe",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 16.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_scythe_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 33.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.3,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_sword",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 18.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    },
+    {
+      "id": "weapon_sword_sentient",
+      "namespace": "srparasites",
+      "java_class": null,
+      "stack_size": {
+        "value": 1,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "tool": {
+        "value": "ItemSword",
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "harvest_level": {
+        "value": 0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "model": null,
+      "texture_refs": [],
+      "max_damage": {
+        "value": 1000,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage": {
+        "value": 37.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_speed": {
+        "value": -3.3,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "mining_speed": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      },
+      "attack_damage_material": {
+        "value": 1.0,
+        "status": "recovered",
+        "source": "/item/tool/WeaponToolMeleeBase.java"
+      }
+    }
+  ],
+  "class_mapped": 92
+}

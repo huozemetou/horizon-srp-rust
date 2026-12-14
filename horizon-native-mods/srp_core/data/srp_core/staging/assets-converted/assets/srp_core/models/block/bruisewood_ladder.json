@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/ladder",
+  "textures": {
+    "texture": "srp_core:block/bruisewood_ladder"
+  }
+}

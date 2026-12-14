@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x,variant=tree": {
+      "model": "srp_core:block/parasitetrunk_tree",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,variant=tree": {
+      "model": "srp_core:block/parasitetrunk_tree"
+    },
+    "axis=z,variant=tree": {
+      "model": "srp_core:block/parasitetrunk_tree",
+      "x": 90
+    }
+  }
+}

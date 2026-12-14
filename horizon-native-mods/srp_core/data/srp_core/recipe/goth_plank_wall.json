@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": "srp_core:goth_planks"
+  },
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "count": 6,
+    "id": "srp_core:goth_plank_wall"
+  },
+  "type": "minecraft:crafting_shaped"
+}

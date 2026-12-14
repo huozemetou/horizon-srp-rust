@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=arc": [
+      {
+        "model": "srp_core:block/infestedbush_arc"
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 270
+      }
+    ]
+  }
+}

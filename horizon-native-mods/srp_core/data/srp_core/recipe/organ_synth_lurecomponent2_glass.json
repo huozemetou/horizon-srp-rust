@@ -1,0 +1,18 @@
+{
+  "key": {
+    "U": "srp_core:lurecomponent2",
+    "X": "minecraft:iron_ingot",
+    "Y": "minecraft:glass",
+    "Z": "minecraft:redstone"
+  },
+  "pattern": [
+    "XXX",
+    "YUY",
+    "XZX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:organ_synth"
+  },
+  "type": "minecraft:crafting_shaped"
+}

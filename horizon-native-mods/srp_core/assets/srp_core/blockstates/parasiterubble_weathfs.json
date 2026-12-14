@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=weathfs": [
+      {
+        "model": "srp_core:block/parasiterubble_weathfs"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfs",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfs",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfs",
+        "y": 270
+      }
+    ]
+  }
+}

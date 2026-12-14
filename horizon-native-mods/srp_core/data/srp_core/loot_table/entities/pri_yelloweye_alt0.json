@@ -1,0 +1,26 @@
+{
+  "pools": [
+    {
+      "condition": {
+        "chance": 0.6,
+        "type": "minecraft:random_chance"
+      },
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": {
+                "max": 2,
+                "min": 1
+              },
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:lurecomponent3",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

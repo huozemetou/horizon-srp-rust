@@ -1,0 +1,71 @@
+{
+  "blocks_count": 26,
+  "bytes": 450,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:beckon_4x4_1",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:infestedstain",
+      "Properties": {
+        "snowy": "false",
+        "stage": "0"
+      }
+    },
+    {
+      "Name": "srparasites:infestedrubble",
+      "Properties": {
+        "stage": "0"
+      }
+    },
+    {
+      "Name": "srparasites:infested_dirt_slab",
+      "Properties": {
+        "half": "bottom",
+        "variant": "default"
+      }
+    },
+    {
+      "Name": "srparasites:infestedbush",
+      "Properties": {
+        "end": "false",
+        "node": "false",
+        "variant": "grass1"
+      }
+    },
+    {
+      "Name": "srparasites:infestedstain_wall",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "variant": "cobblestone",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:deadblood",
+      "Properties": {
+        "level": "0"
+      }
+    }
+  ],
+  "size": [
+    4,
+    3,
+    4
+  ],
+  "source_path": "assets/srparasites/structures/beckon_4x4_1.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

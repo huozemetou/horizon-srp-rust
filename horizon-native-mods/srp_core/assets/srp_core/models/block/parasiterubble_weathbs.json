@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "particle": "srp_core:block/parasiterubble_weathb_snow",
+    "down": "srp_core:block/parasiterubble_weathb",
+    "up": "srp_core:block/parasite_snow",
+    "east": "srp_core:block/parasiterubble_weathb_snow",
+    "west": "srp_core:block/parasiterubble_weathb_snow",
+    "north": "srp_core:block/parasiterubble_weathb_snow",
+    "south": "srp_core:block/parasiterubble_weathb_snow"
+  }
+}

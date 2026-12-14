@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "srp_core:block/hair_block",
+    "side": "srp_core:block/hair_block_snowy"
+  }
+}

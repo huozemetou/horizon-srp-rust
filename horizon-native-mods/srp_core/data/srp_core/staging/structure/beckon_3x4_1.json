@@ -1,0 +1,73 @@
+{
+  "blocks_count": 19,
+  "bytes": 401,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:beckon_3x4_1",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasiterubbledense",
+      "Properties": {
+        "variant": "wall"
+      }
+    },
+    {
+      "Name": "srparasites:infestedstain",
+      "Properties": {
+        "snowy": "false",
+        "stage": "0"
+      }
+    },
+    {
+      "Name": "srparasites:infestedrubble",
+      "Properties": {
+        "stage": "0"
+      }
+    },
+    {
+      "Name": "srparasites:deadblood",
+      "Properties": {
+        "level": "0"
+      }
+    },
+    {
+      "Name": "srparasites:infestedrubble_wall",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "variant": "cobblestone",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubbledense_colony_wall",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "variant": "cobblestone",
+        "west": "false"
+      }
+    }
+  ],
+  "size": [
+    4,
+    6,
+    3
+  ],
+  "source_path": "assets/srparasites/structures/beckon_3x4_1.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

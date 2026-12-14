@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/half_slab",
+  "textures": {
+    "particle": "srp_core:block/assimilated_fungus",
+    "bottom": "srp_core:block/assimilated_fungus",
+    "top": "srp_core:block/assimilated_fungus",
+    "side": "srp_core:block/assimilated_fungus"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "properties": {
+    "hardness": 0.0,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:grass_block"
+  },
+  "state_properties": {
+    "texture": {
+      "type": "enum",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  },
+  "template": "minecraft:grass_block"
+}

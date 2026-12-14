@@ -1,0 +1,27 @@
+{
+  "group": "srparasites:biomass",
+  "key": {
+    "B": "srp_core:beckon_drop",
+    "L": [
+      "srp_core:lurecomponent1",
+      "srp_core:lurecomponent2",
+      "srp_core:lurecomponent3",
+      "srp_core:lurecomponent4",
+      "srp_core:lurecomponent5",
+      "srp_core:lurecomponent6",
+      "srp_core:lurecomponent7",
+      "srp_core:lurecomponent8",
+      "srp_core:lurecomponent9",
+      "srp_core:lurecomponent10"
+    ]
+  },
+  "pattern": [
+    "LL",
+    "LB"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:biomass_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

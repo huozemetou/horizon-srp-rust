@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "srp_core:block/relay_roof"
+    }
+  }
+}

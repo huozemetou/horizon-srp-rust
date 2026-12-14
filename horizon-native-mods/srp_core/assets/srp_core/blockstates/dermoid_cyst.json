@@ -1,0 +1,17 @@
+{
+  "forge_marker": 1,
+  "variants": {
+    "facing=north": {
+      "model": "srp_core:block/dermoid_cyst_north"
+    },
+    "facing=east": {
+      "model": "srp_core:block/dermoid_cyst_east"
+    },
+    "facing=south": {
+      "model": "srp_core:block/dermoid_cyst_south"
+    },
+    "facing=west": {
+      "model": "srp_core:block/dermoid_cyst_west"
+    }
+  }
+}

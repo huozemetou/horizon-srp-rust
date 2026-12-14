@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "srp_core:block/potted_consumed_assimilated_blossom"
+      }
+    ]
+  }
+}

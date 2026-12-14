@@ -1,0 +1,120 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/infestedore_co"
+  },
+  "variants": {
+    "variant=co": [
+      {
+        "model": "srp_core:block/infestedore_co"
+      },
+      {
+        "model": "srp_core:block/infestedore_co"
+      },
+      {
+        "model": "srp_core:block/infestedore_co"
+      },
+      {
+        "model": "srp_core:block/infestedore_co"
+      }
+    ],
+    "variant=dia": [
+      {
+        "model": "srp_core:block/infestedore_dia"
+      },
+      {
+        "model": "srp_core:block/infestedore_dia"
+      },
+      {
+        "model": "srp_core:block/infestedore_dia"
+      },
+      {
+        "model": "srp_core:block/infestedore_dia"
+      }
+    ],
+    "variant=eme": [
+      {
+        "model": "srp_core:block/infestedore_eme"
+      },
+      {
+        "model": "srp_core:block/infestedore_eme"
+      },
+      {
+        "model": "srp_core:block/infestedore_eme"
+      },
+      {
+        "model": "srp_core:block/infestedore_eme"
+      }
+    ],
+    "variant=gol": [
+      {
+        "model": "srp_core:block/infestedore_gol"
+      },
+      {
+        "model": "srp_core:block/infestedore_gol"
+      },
+      {
+        "model": "srp_core:block/infestedore_gol"
+      },
+      {
+        "model": "srp_core:block/infestedore_gol"
+      }
+    ],
+    "variant=iro": [
+      {
+        "model": "srp_core:block/infestedore_iro"
+      },
+      {
+        "model": "srp_core:block/infestedore_iro"
+      },
+      {
+        "model": "srp_core:block/infestedore_iro"
+      },
+      {
+        "model": "srp_core:block/infestedore_iro"
+      }
+    ],
+    "variant=lap": [
+      {
+        "model": "srp_core:block/infestedore_lap"
+      },
+      {
+        "model": "srp_core:block/infestedore_lap"
+      },
+      {
+        "model": "srp_core:block/infestedore_lap"
+      },
+      {
+        "model": "srp_core:block/infestedore_lap"
+      }
+    ],
+    "variant=red": [
+      {
+        "model": "srp_core:block/infestedore_red"
+      },
+      {
+        "model": "srp_core:block/infestedore_red"
+      },
+      {
+        "model": "srp_core:block/infestedore_red"
+      },
+      {
+        "model": "srp_core:block/infestedore_red"
+      }
+    ],
+    "variant=un": [
+      {
+        "model": "srp_core:block/infestedore_un"
+      },
+      {
+        "model": "srp_core:block/infestedore_un"
+      },
+      {
+        "model": "srp_core:block/infestedore_un"
+      },
+      {
+        "model": "srp_core:block/infestedore_un"
+      }
+    ]
+  }
+}

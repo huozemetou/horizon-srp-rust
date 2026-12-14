@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:crimson_stem",
+  "properties": {
+    "hardness": 2.0
+  }
+}

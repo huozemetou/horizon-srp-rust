@@ -1,0 +1,10 @@
+{
+  "ingredients": [
+    "srp_core:semiorganic_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "srp_core:semiorganic_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

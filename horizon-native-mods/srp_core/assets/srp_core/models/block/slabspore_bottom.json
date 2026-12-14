@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/half_slab",
+  "textures": {
+    "particle": "srp_core:block/parasitestain_spore",
+    "bottom": "srp_core:block/parasitestain_spore",
+    "top": "srp_core:block/parasitestain_spore",
+    "side": "srp_core:block/parasitestain_spore"
+  }
+}

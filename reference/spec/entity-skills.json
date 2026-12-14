@@ -1,0 +1,196 @@
+{
+  "corpus": "SRP 1.10.9 decompiled (outside the repo)",
+  "entities_with_skill": 56,
+  "generator": "tools/recover_ai_skills.py",
+  "rows": {
+    "ada_arachnida": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 20, 300, 5, true, 1"
+    ],
+    "ada_bolster": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 140, 10, true, 1"
+    ],
+    "ada_burrower": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "ada_devourer": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "ada_longarms": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 80, (int)(SRPConfig.adaptedFollow * 0.7), 2, false, 1"
+    ],
+    "ada_manducater": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "ada_reeker": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 40, 32, 8, true, 1"
+    ],
+    "ada_summoner": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 20 * SRPConfigMobs.canraadaptedsummoningcooldown, 16, true, 1"
+    ],
+    "ada_tozoon": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "ada_vermin": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "ada_viscera": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "ada_yelloweye": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "airscrew": [
+      "2|this, 40, 300, 7, true, 1, true"
+    ],
+    "bomber_light": [
+      "2|this, 60, 5, false, 21"
+    ],
+    "crux": [
+      "2|this, 60, 20, 12, true, 1"
+    ],
+    "draconite": [
+      "2|this, 160, 100, 10, false, 32, true",
+      "2|this, 240, 100, 0, false, 33, true"
+    ],
+    "gnat": [
+      "0|this, 20, 100, 5, true, 14"
+    ],
+    "grunt": [
+      "2|this, 60, 5, false, 21",
+      "0|this, 40, 100, 10, true, 14"
+    ],
+    "heed": [
+      "2|this, 200, 20, false, 1"
+    ],
+    "hi_golem": [
+      "2|this, 100, 32, 3, true, 1, true"
+    ],
+    "host": [
+      "2|this, 40, (int)SRPConfig.primitiveFollow, 2, false, 1, true"
+    ],
+    "hostii": [
+      "2|this, 20, (int)SRPConfig.adaptedFollow, 2, false, 1, true"
+    ],
+    "kirin": [
+      "2|this, 160, 100, 10, false, 32, true",
+      "2|this, 240, 100, 0, false, 33, true",
+      "2|this, 80, 35, true, 1",
+      "2|this, 80, 35, true, 2"
+    ],
+    "kyphosis": [
+      "2|this, 20, 16, 1, true, 1"
+    ],
+    "mangler": [
+      "0|this, 20, 100, 5, true, 14"
+    ],
+    "mar_bear": [
+      "2|this, 40, 300, 5, true, 1, true"
+    ],
+    "marauder": [
+      "2|this, 60, 5, false, 21",
+      "0|this, 100, 100, 10, true, 14",
+      "2|this, 100, 7, true, 1"
+    ],
+    "monarch": [
+      "2|this, 60, 5, false, 21",
+      "0|this, 40, 100, 10, true, 14"
+    ],
+    "overseer": [
+      "2|this, 60, 5, false, 21"
+    ],
+    "pri_arachnida": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 40, 300, 7, true, 1"
+    ],
+    "pri_bolster": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "pri_burrower": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "pri_devourer": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "pri_longarms": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 100, (int)(SRPConfig.primitiveFollow * 0.7), 2, false, 1"
+    ],
+    "pri_manducater": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "pri_reeker": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 40, 32, 8, true, 1"
+    ],
+    "pri_summoner": [
+      "2|this, 80, 4, false, 21",
+      "2|this, 20 * SRPConfigMobs.canraSummoningCooldown, 16, true, 1"
+    ],
+    "pri_tozoon": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "pri_vermin": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "pri_viscera": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "pri_yelloweye": [
+      "2|this, 80, 4, false, 21"
+    ],
+    "rupter": [
+      "0|this, 40, 100, 5, true, 14"
+    ],
+    "seeker": [
+      "2|this, 60, 5, false, 21"
+    ],
+    "sim_adventurerhead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "sim_cow": [
+      "2|this, 60, 32, 8, true, 1"
+    ],
+    "sim_cowhead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "sim_dragone": [
+      "2|this, 60, 32, 7, true, 1"
+    ],
+    "sim_endermanhead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "sim_horsehead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "sim_humanhead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "sim_pighead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "sim_sheephead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "sim_villagerhead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "sim_wolfhead": [
+      "0|this, 40, 100, 3, true, 14"
+    ],
+    "vigilante": [
+      "2|this, 60, 5, false, 21"
+    ],
+    "warden": [
+      "2|this, 60, 5, false, 21",
+      "0|this, 80, 100, 10, true, 14",
+      "2|this, 40, (int)(SRPConfig.pureFollow * 0.7), 2, false, 2",
+      "2|this, 40, 32, 8, true, 1"
+    ]
+  },
+  "schema": 1
+}

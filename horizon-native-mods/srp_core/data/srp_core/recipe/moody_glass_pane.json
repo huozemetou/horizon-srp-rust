@@ -1,0 +1,14 @@
+{
+  "key": {
+    "#": "srp_core:moody_glass"
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 16,
+    "id": "srp_core:moody_glass_pane"
+  },
+  "type": "minecraft:crafting_shaped"
+}

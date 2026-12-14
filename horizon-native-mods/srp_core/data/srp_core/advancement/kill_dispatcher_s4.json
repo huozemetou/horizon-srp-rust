@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "kill_dispatcher_siv": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:dispatcher_siv"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_dispatcher_s4.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:dispatchern"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_dispatcher_s4.title"
+    }
+  },
+  "parent": "srp_core:kill_dispatcher_s3"
+}

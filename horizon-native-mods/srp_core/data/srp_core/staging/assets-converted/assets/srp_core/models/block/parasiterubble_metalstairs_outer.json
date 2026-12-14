@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "srp_core:block/hivesteel",
+    "top": "srp_core:block/hivesteel",
+    "side": "srp_core:block/hivesteel"
+  }
+}

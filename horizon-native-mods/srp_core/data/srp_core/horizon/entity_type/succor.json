@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 85.0,
+    "minecraft:movement_speed": 0.1,
+    "minecraft:attack_damage": 1.0
+  },
+  "model": "srp_core:monster/flam",
+  "texture": "srp_core:entity/monster/flam"
+}

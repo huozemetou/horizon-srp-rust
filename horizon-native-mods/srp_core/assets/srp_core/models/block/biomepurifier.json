@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "particle": "srp_core:block/biomepurifier_down",
+    "down": "srp_core:block/biomepurifier_down",
+    "up": "srp_core:block/biomepurifier_up",
+    "east": "srp_core:block/biomepurifier_side",
+    "west": "srp_core:block/biomepurifier_side",
+    "north": "srp_core:block/biomepurifier_side",
+    "south": "srp_core:block/biomepurifier_side"
+  }
+}

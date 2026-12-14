@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 30.0,
+    "minecraft:movement_speed": 0.35,
+    "minecraft:attack_damage": 12.0
+  },
+  "model": "srp_core:monster/hull",
+  "texture": "srp_core:entity/monster/hull",
+  "sounds": {
+    "ambient": "srp_core:hull.growl",
+    "hurt": "srp_core:hull.hurt",
+    "death": "srp_core:hull.death"
+  }
+}

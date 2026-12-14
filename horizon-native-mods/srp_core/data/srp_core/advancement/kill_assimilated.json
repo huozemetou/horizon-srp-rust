@@ -1,0 +1,275 @@
+{
+  "criteria": {
+    "k_sim_adventurer": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_adventurer"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_adventurerhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_adventurerhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_bear": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_bear"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_bigspider": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_bigspider"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_cow": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_cow"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_cowhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_cowhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_dragone": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_dragone"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_dragonehead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_dragonehead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_enderman": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_enderman"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_endermanhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_endermanhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_horse": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_horse"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_horsehead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_horsehead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_human": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_human"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_humanhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_humanhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_pig": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_pig"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_pighead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_pighead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_sheep": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_sheep"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_sheephead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_sheephead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_squid": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_squid"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_villager": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_villager"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_villagerhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_villagerhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_wolf": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_wolf"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_sim_wolfhead": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:sim_wolfhead"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_assimilated.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:lurecomponent2"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_assimilated.title"
+    }
+  },
+  "parent": "srp_core:kill_inborn",
+  "requirements": [
+    [
+      "k_sim_adventurer"
+    ],
+    [
+      "k_sim_adventurerhead"
+    ],
+    [
+      "k_sim_bear"
+    ],
+    [
+      "k_sim_bigspider"
+    ],
+    [
+      "k_sim_cow"
+    ],
+    [
+      "k_sim_cowhead"
+    ],
+    [
+      "k_sim_dragone"
+    ],
+    [
+      "k_sim_dragonehead"
+    ],
+    [
+      "k_sim_enderman"
+    ],
+    [
+      "k_sim_endermanhead"
+    ],
+    [
+      "k_sim_horse"
+    ],
+    [
+      "k_sim_horsehead"
+    ],
+    [
+      "k_sim_human"
+    ],
+    [
+      "k_sim_humanhead"
+    ],
+    [
+      "k_sim_pig"
+    ],
+    [
+      "k_sim_pighead"
+    ],
+    [
+      "k_sim_sheep"
+    ],
+    [
+      "k_sim_sheephead"
+    ],
+    [
+      "k_sim_squid"
+    ],
+    [
+      "k_sim_villager"
+    ],
+    [
+      "k_sim_villagerhead"
+    ],
+    [
+      "k_sim_wolf"
+    ],
+    [
+      "k_sim_wolfhead"
+    ]
+  ]
+}

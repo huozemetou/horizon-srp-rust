@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "kill_fear_splashed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.guerilla.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:guerilla_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.guerilla.title"
+    }
+  },
+  "parent": "srp_core:controversial"
+}

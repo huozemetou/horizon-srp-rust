@@ -1,0 +1,23 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/colonyoutpost"
+  },
+  "variants": {
+    "": {
+      "model": "srp_core:block/colonyoutpost"
+    },
+    "active=0": {
+      "model": "srp_core:block/colonyoutpost"
+    },
+    "active=1": {
+      "model": "srp_core:block/colonyoutpost"
+    },
+    "active=2": {
+      "model": "srp_core:block/colonyoutpost"
+    },
+    "active=3": {
+      "model": "srp_core:block/colonyoutpost"
+    }
+  }
+}

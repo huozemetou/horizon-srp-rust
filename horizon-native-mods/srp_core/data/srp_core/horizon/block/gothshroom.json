@@ -1,0 +1,30 @@
+{
+  "collision_shapes": {
+    "default": []
+  },
+  "properties": {
+    "explosion_resistance": 0.0,
+    "hardness": 0.0,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:grass_block"
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "down",
+        "east",
+        "north",
+        "south",
+        "up",
+        "west"
+      ]
+    },
+    "group": {
+      "type": "boolean"
+    }
+  },
+  "template": "minecraft:short_grass"
+}

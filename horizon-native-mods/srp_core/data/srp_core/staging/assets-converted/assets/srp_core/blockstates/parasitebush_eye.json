@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=eye": [
+      {
+        "model": "srp_core:block/parasitebush_eye"
+      },
+      {
+        "model": "srp_core:block/parasitebush_eye",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitebush_eye",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitebush_eye",
+        "y": 270
+      }
+    ]
+  }
+}

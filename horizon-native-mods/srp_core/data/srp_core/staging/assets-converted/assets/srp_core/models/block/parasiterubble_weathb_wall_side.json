@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_side",
+  "textures": {
+    "wall": "srp_core:block/parasiterubble_weathb"
+  }
+}

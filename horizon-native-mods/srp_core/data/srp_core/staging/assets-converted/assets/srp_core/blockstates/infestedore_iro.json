@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "variant=iro": [
+      {
+        "model": "srp_core:block/infestedore_iro"
+      },
+      {
+        "model": "srp_core:block/infestedore_iro"
+      },
+      {
+        "model": "srp_core:block/infestedore_iro"
+      },
+      {
+        "model": "srp_core:block/infestedore_iro"
+      }
+    ]
+  }
+}

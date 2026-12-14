@@ -1,0 +1,7 @@
+bestiary.block.srparasites.biomepurifier.desc
+subtitles.biomeheart
+tile.srparasites.biomeheart.name
+tile.srparasites.biomepurifier.name
+tile.srparasites.parasiterubbledense_biome.name
+tile.srparasites.parasiterubbledense_biome_wall.name
+tile.srparasites.parasiterubbledense_biomestairs.name

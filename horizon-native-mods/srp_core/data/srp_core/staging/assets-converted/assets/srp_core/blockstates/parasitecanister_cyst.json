@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=cyst": [
+      {
+        "model": "srp_core:block/parasitecanister_cyst"
+      },
+      {
+        "model": "srp_core:block/parasitecanister_cyst",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitecanister_cyst",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitecanister_cyst",
+        "y": 270
+      }
+    ]
+  }
+}

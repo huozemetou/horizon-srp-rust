@@ -1,0 +1,656 @@
+{
+  "schema": "version-neutral-recipe/1",
+  "source_note": "Recipe classes are Java bytecode (CFR 0.152 decompiled facts), not data JSON. 283 vanilla-style crafting recipe JSONs exist under assets/srparasites/recipes/ and are copied durably to reference/assets/recipes/; none of the 11 custom recipe classes has a matching data JSON.",
+  "recipes": [
+    {
+      "id": "srparasites:infuserfurnacejeirecipe",
+      "status": "recovered_java_facts",
+      "source": "/compatibility/jei/InfuserFurnaceJEIRecipe.java",
+      "raw_args": null,
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "InfuserFurnaceJEIRecipe.java:28-31 wraps InfuserFurnaceRecipe.smeltIn/infuseIn -> ingredients, infusedOut/bottleOut -> outputs"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "JEI IRecipeWrapper over InfuserFurnaceRecipe",
+        "registered_count": 1,
+        "ingredients": [
+          {
+            "id": "<smeltIn.getMatchingStacks()>",
+            "count": 1,
+            "role": "input_list",
+            "reference": "InfuserFurnaceJEIRecipe.java:28"
+          },
+          {
+            "id": "<infuseIn.getMatchingStacks()>",
+            "count": 1,
+            "role": "input_list",
+            "reference": "InfuserFurnaceJEIRecipe.java:29"
+          }
+        ],
+        "results": [
+          {
+            "id": "<infusedOut>",
+            "count": 1,
+            "role": "output",
+            "reference": "InfuserFurnaceJEIRecipe.java:30"
+          },
+          {
+            "id": "<bottleOut>",
+            "count": 1,
+            "role": "output",
+            "reference": "InfuserFurnaceJEIRecipe.java:30"
+          }
+        ],
+        "shaped_pattern": null,
+        "unsupported_reason": "JEI wrapper is display-only, not a crafting recipe kind."
+      },
+      "unsupported_reason": "JEI wrapper is display-only, not a crafting recipe kind."
+    },
+    {
+      "id": "srparasites:srpbrewingjeirecipe",
+      "status": "recovered_java_facts",
+      "source": "/compatibility/jei/SRPBrewingJEIRecipe.java",
+      "raw_args": null,
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "SRPBrewingJEIRecipe.java:20,26-29 constructor(inputs, reagents, output); getIngredients sets two input lists and one output"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "JEI IRecipeWrapper (brewing)",
+        "registered_count": 5,
+        "ingredients": [
+          {
+            "id": "<inputs>",
+            "count": 1,
+            "role": "input_list",
+            "reference": "SRPBrewingJEIRecipe.java:20,26"
+          },
+          {
+            "id": "<reagents>",
+            "count": 1,
+            "role": "reagent_list",
+            "reference": "SRPBrewingJEIRecipe.java:20,26"
+          }
+        ],
+        "results": [
+          {
+            "id": "<output>",
+            "count": 1,
+            "role": "output",
+            "reference": "SRPBrewingJEIRecipe.java:20,29"
+          }
+        ],
+        "shaped_pattern": null,
+        "unsupported_reason": "JEI wrapper is display-only; 5 brews are registered at SRPJEIPlugin.java:61-73 and described by recipe_7..recipe_11."
+      },
+      "unsupported_reason": "JEI wrapper is display-only; 5 brews are registered at SRPJEIPlugin.java:61-73 and described by recipe_7..recipe_11."
+    },
+    {
+      "id": "srparasites:infuserecipes",
+      "status": "recovered_java_facts",
+      "source": "/recipes/InfuseRecipes.java",
+      "raw_args": null,
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "CommonProxy.java:210 InfuseRecipes.instance().add(new ItemStack(Items.field_151042_j), new ItemStack(SRPItems.DEADBLOOD_FLUID), new ItemStack(SRPItems.semiorganicingot))",
+        "InfuseRecipes.java:18-19 add(base, reagent, result) -> map.put(Key(base,reagent), result)"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "InfuseRecipes.add(base,reagent,result)",
+        "registered_count": 1,
+        "ingredients": [
+          {
+            "id": "srp_core:iron_ingot",
+            "count": 1,
+            "role": "base",
+            "reference": "CommonProxy.java:210 Items.field_151042_j = IRON_INGOT"
+          },
+          {
+            "id": "srp_core:deadblood_fluid",
+            "count": 1,
+            "role": "reagent",
+            "reference": "CommonProxy.java:210"
+          }
+        ],
+        "results": [
+          {
+            "id": "srp_core:semiorganic_ingot",
+            "count": 1,
+            "role": "result",
+            "reference": "CommonProxy.java:210 SRPItems.semiorganicingot"
+          }
+        ],
+        "shaped_pattern": null,
+        "unsupported_reason": "InfuseRecipes is an in-memory map, not a loadable engine recipe kind."
+      },
+      "unsupported_reason": "InfuseRecipes is an in-memory map, not a loadable engine recipe kind."
+    },
+    {
+      "id": "srparasites:infuserfurnacerecipes",
+      "status": "recovered_java_facts",
+      "source": "/recipes/InfuserFurnaceRecipes.java",
+      "raw_args": null,
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "InfuserFurnaceRecipes.java:18-20 add(recipe); :22-31 find(smelt, infuse)"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "InfuserFurnaceRecipes static registry",
+        "registered_count": 9,
+        "ingredients": [],
+        "results": [],
+        "shaped_pattern": null,
+        "unsupported_reason": "Container of 9 InfuserFurnaceRecipe entries (see srpinfuserfurnacerecipeinit); no recipe of its own and no loadable infuser serializer."
+      },
+      "unsupported_reason": "Container of 9 InfuserFurnaceRecipe entries (see srpinfuserfurnacerecipeinit); no recipe of its own and no loadable infuser serializer."
+    },
+    {
+      "id": "srparasites:srpinfuserfurnacerecipeinit",
+      "status": "recovered_java_facts",
+      "source": "/recipes/SRPInfuserFurnaceRecipeInit.java",
+      "raw_args": null,
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "SRPInfuserFurnaceRecipeInit.java:24 iron_ingot(Items.field_151042_j) + deadblood_fluid -> semiorganic_ingot + glass_bottle(Items.field_151069_bo), cookTime=200",
+        "SRPInfuserFurnaceRecipeInit.java:25 InfestedSand + deadblood_fluid -> InfestedGlass + glass_bottle, cookTime=200",
+        "SRPInfuserFurnaceRecipeInit.java:26-32 seven addGlassSwap(base16 -> tintedGlass2, cookTime=200): CookedFlesh->BloodyGlass, InfestedTerracotta->AshenGlass, PolandSkinBlock->SepiaGlass, HarleskinnBlock->HarlequinnGlass, Blocks.field_150432_aD->ShroudedGlass, ResidueBlock->MoodyGlass, gothShroom->ShadeGlass",
+        "SRPInfuserFurnaceRecipeInit.java:20 addGlassSwap(InfestedGlass32 + y16 -> x32, cookTime=200)"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "SRPInfuserFurnaceRecipeInit.add / addGlassSwap",
+        "registered_count": 9,
+        "ingredients": [
+          {
+            "id": "srp_core:iron_ingot",
+            "count": 1,
+            "role": "smelt",
+            "reference": "init:24"
+          },
+          {
+            "id": "srp_core:deadblood_fluid",
+            "count": 1,
+            "role": "infuse",
+            "reference": "init:24"
+          },
+          {
+            "id": "srp_core:infestedsand",
+            "count": 1,
+            "role": "smelt",
+            "reference": "init:25 SRPBlocks.InfestedSand"
+          },
+          {
+            "id": "srp_core:deadblood_fluid",
+            "count": 1,
+            "role": "infuse",
+            "reference": "init:25"
+          },
+          {
+            "id": "srp_core:infested_glass",
+            "count": 32,
+            "role": "smelt",
+            "reference": "addGlassSwap:20"
+          },
+          {
+            "id": "srp_core:cooked_flesh",
+            "count": 16,
+            "role": "infuse",
+            "reference": "init:26"
+          },
+          {
+            "id": "srp_core:infested_terracotta",
+            "count": 16,
+            "role": "infuse",
+            "reference": "init:27"
+          },
+          {
+            "id": "srp_core:poland_skin_block",
+            "count": 16,
+            "role": "infuse",
+            "reference": "init:28 SRPBlocks.PolandSkinBlock"
+          },
+          {
+            "id": "srp_core:harleskinn_block",
+            "count": 16,
+            "role": "infuse",
+            "reference": "init:29 SRPBlocks.HarleskinnBlock"
+          },
+          {
+            "id": "minecraft:ice",
+            "count": 16,
+            "role": "infuse",
+            "reference": "init:30 Blocks.field_150432_aD = ICE (1.12.2 MCP)"
+          },
+          {
+            "id": "srp_core:residue_block",
+            "count": 16,
+            "role": "infuse",
+            "reference": "init:31"
+          },
+          {
+            "id": "srp_core:gothshroom",
+            "count": 16,
+            "role": "infuse",
+            "reference": "init:32"
+          }
+        ],
+        "results": [
+          {
+            "id": "srp_core:semiorganic_ingot",
+            "count": 1,
+            "role": "infusedOut",
+            "reference": "init:24"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 1,
+            "role": "bottleOut",
+            "reference": "init:24"
+          },
+          {
+            "id": "srp_core:infested_glass",
+            "count": 1,
+            "role": "infusedOut",
+            "reference": "init:25"
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "count": 1,
+            "role": "bottleOut",
+            "reference": "init:25"
+          },
+          {
+            "id": "srp_core:bloody_glass",
+            "count": 2,
+            "role": "infusedOut",
+            "reference": "init:26"
+          },
+          {
+            "id": "srp_core:ashen_glass",
+            "count": 2,
+            "role": "infusedOut",
+            "reference": "init:27"
+          },
+          {
+            "id": "srp_core:sepia_glass",
+            "count": 2,
+            "role": "infusedOut",
+            "reference": "init:28"
+          },
+          {
+            "id": "srp_core:harlequinn_glass",
+            "count": 2,
+            "role": "infusedOut",
+            "reference": "init:29"
+          },
+          {
+            "id": "srp_core:shrouded_glass",
+            "count": 2,
+            "role": "infusedOut",
+            "reference": "init:30"
+          },
+          {
+            "id": "srp_core:moody_glass",
+            "count": 2,
+            "role": "infusedOut",
+            "reference": "init:31"
+          },
+          {
+            "id": "srp_core:shade_glass",
+            "count": 2,
+            "role": "infusedOut",
+            "reference": "init:32"
+          }
+        ],
+        "cook_time": 200,
+        "shaped_pattern": null,
+        "unsupported_reason": "9 infuser-furnace registrations; no mod-facing infuser serializer exists, so only the read-only passthrough can carry these facts."
+      },
+      "unsupported_reason": "9 infuser-furnace registrations; no mod-facing infuser serializer exists, so only the read-only passthrough can carry these facts."
+    },
+    {
+      "id": "srparasites:infuserfurnacerecipe",
+      "status": "recovered_java_facts",
+      "source": "/recipes/InfuserFurnaceRecipe.java",
+      "raw_args": null,
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "InfuserFurnaceRecipe.java:10-21 fields smeltIn, infuseIn, infusedOut, bottleOut, cookTime"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "InfuserFurnaceRecipe data holder",
+        "registered_count": 1,
+        "ingredients": [
+          {
+            "id": "<Ingredient>",
+            "count": 1,
+            "role": "smeltIn",
+            "reference": "InfuserFurnaceRecipe.java:10-21"
+          },
+          {
+            "id": "<Ingredient>",
+            "count": 1,
+            "role": "infuseIn",
+            "reference": "InfuserFurnaceRecipe.java:10-21"
+          }
+        ],
+        "results": [
+          {
+            "id": "<ItemStack>",
+            "count": 1,
+            "role": "infusedOut",
+            "reference": "InfuserFurnaceRecipe.java:12"
+          },
+          {
+            "id": "<ItemStack>",
+            "count": 1,
+            "role": "bottleOut",
+            "reference": "InfuserFurnaceRecipe.java:13"
+          }
+        ],
+        "cook_time": null,
+        "shaped_pattern": null,
+        "unsupported_reason": "Recipe class holds Ingredient objects; no mod-facing infuser-furnace recipe serializer is registered."
+      },
+      "unsupported_reason": "Recipe class holds Ingredient objects; no mod-facing infuser-furnace recipe serializer is registered."
+    },
+    {
+      "id": "srparasites:recipe_7",
+      "status": "recovered_java_facts",
+      "source": "/potion/Recipe.java",
+      "raw_args": "(IBrewingRecipe)new BaseToFearRecipe(alveolar, FEAR)",
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "Recipe.java:22,25,58 alveolar_fluid + from BaseToFearRecipe -> potion(srparasites:fear); :128 ingredient Items.field_151145_ak; :133 output Items.field_151068_bn with fear"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "forge_IBrewingRecipe/BaseToFearRecipe",
+        "registered_count": 1,
+        "ingredients": [
+          {
+            "id": "srp_core:alveolar_fluid",
+            "count": 1,
+            "role": "input",
+            "reference": "ForgeRegistries.ITEMS srparasites:alveolar_fluid"
+          },
+          {
+            "id": "minecraft:flint",
+            "count": 1,
+            "role": "reagent",
+            "reference": "Items.field_151145_ak = FLINT (Recipe.java:128)"
+          }
+        ],
+        "results": [
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "role": "output",
+            "potion_type": "srparasites:fear",
+            "reference": "Items.field_151068_bn (Recipe.java:133)"
+          }
+        ],
+        "shaped_pattern": null,
+        "unsupported_reason": "Forge IBrewingRecipe is not a mod-facing recipe kind in the generated host surface; srp_core:recovered_recipe is a read-only passthrough."
+      },
+      "unsupported_reason": "Forge IBrewingRecipe is not a mod-facing recipe kind in the generated host surface; srp_core:recovered_recipe is a read-only passthrough."
+    },
+    {
+      "id": "srparasites:recipe_8",
+      "status": "recovered_java_facts",
+      "source": "/potion/Recipe.java",
+      "raw_args": "(IBrewingRecipe)new FearToSplashRecipe(FEAR)",
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "Recipe.java:59,89-107 potion(fear) + Items.field_151016_H -> splash_potion(Items.field_185155_bH) with fear"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "forge_IBrewingRecipe/FearToSplashRecipe",
+        "registered_count": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "role": "input",
+            "potion_type": "srparasites:fear",
+            "reference": "Items.field_151068_bn (Recipe.java:97)"
+          },
+          {
+            "id": "minecraft:gunpowder",
+            "count": 1,
+            "role": "reagent",
+            "reference": "Items.field_151016_H = GUNPOWDER (Recipe.java:102)"
+          }
+        ],
+        "results": [
+          {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "role": "output",
+            "potion_type": "srparasites:fear",
+            "reference": "Items.field_185155_bH (Recipe.java:105)"
+          }
+        ],
+        "shaped_pattern": null,
+        "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+      },
+      "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+    },
+    {
+      "id": "srparasites:recipe_9",
+      "status": "recovered_java_facts",
+      "source": "/potion/Recipe.java",
+      "raw_args": "(IBrewingRecipe)new FearSplashToLingeringRecipe(FEAR)",
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "Recipe.java:60,65-85 splash_potion(fear) + Items.field_185157_bK -> lingering_potion(Items.field_185156_bI) with fear"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "forge_IBrewingRecipe/FearSplashToLingeringRecipe",
+        "registered_count": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "role": "input",
+            "potion_type": "srparasites:fear",
+            "reference": "Items.field_185155_bH (Recipe.java:74)"
+          },
+          {
+            "id": "minecraft:dragon_breath",
+            "count": 1,
+            "role": "reagent",
+            "reference": "Items.field_185157_bK = DRAGON_BREATH (Recipe.java:78)"
+          }
+        ],
+        "results": [
+          {
+            "id": "minecraft:lingering_potion",
+            "count": 1,
+            "role": "output",
+            "potion_type": "srparasites:fear",
+            "reference": "Items.field_185156_bI (Recipe.java:83)"
+          }
+        ],
+        "shaped_pattern": null,
+        "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+      },
+      "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+    },
+    {
+      "id": "srparasites:recipe_10",
+      "status": "recovered_java_facts",
+      "source": "/potion/Recipe.java",
+      "raw_args": "(IBrewingRecipe)new SpongeToDeadbloodRecipe(diseasedSponge, deadblood, WATER, AWKWARD)",
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "Recipe.java:61,176-209 potion(input) + diseased_sponge -> srparasites:deadblood_fluid, water/awkward gate"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "forge_IBrewingRecipe/SpongeToDeadbloodRecipe",
+        "registered_count": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "role": "input",
+            "potion_types": [
+              "minecraft:water",
+              "minecraft:awkward"
+            ],
+            "reference": "Recipe.java:184-189"
+          },
+          {
+            "id": "srp_core:diseased_sponge",
+            "count": 1,
+            "role": "reagent",
+            "reference": "Recipe.java:194"
+          }
+        ],
+        "results": [
+          {
+            "id": "srp_core:deadblood_fluid",
+            "count": 1,
+            "role": "output",
+            "reference": "Recipe.java:199"
+          }
+        ],
+        "shaped_pattern": null,
+        "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+      },
+      "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+    },
+    {
+      "id": "srparasites:recipe_11",
+      "status": "recovered_java_facts",
+      "source": "/potion/Recipe.java",
+      "raw_args": "(IBrewingRecipe)new BerryToThornshadeDecanterRecipe(thornshadeBerry, thornshadeDecanter, WATER, AWKWARD)",
+      "ingredients": null,
+      "result": null,
+      "kind": {
+        "value": null,
+        "status": "unrecovered"
+      },
+      "recovered_facts": [
+        "Recipe.java:62,139-172 potion(input) + thornshade_berry -> thornshade_decanter, water/awkward gate"
+      ],
+      "loader_json": null,
+      "loader_kind": "srp_core:recovered_recipe",
+      "gameplay_supported": false,
+      "reference_definition": {
+        "reference_kind": "forge_IBrewingRecipe/BerryToThornshadeDecanterRecipe",
+        "registered_count": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "role": "input",
+            "potion_types": [
+              "minecraft:water",
+              "minecraft:awkward"
+            ],
+            "reference": "Recipe.java:149-154"
+          },
+          {
+            "id": "srp_core:thornshade_berry",
+            "count": 1,
+            "role": "reagent",
+            "reference": "Recipe.java:158"
+          }
+        ],
+        "results": [
+          {
+            "id": "srp_core:thornshade_decanter",
+            "count": 1,
+            "role": "output",
+            "reference": "Recipe.java:163"
+          }
+        ],
+        "shaped_pattern": null,
+        "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+      },
+      "unsupported_reason": "Same as recipe_7: brewing registry has no loadable engine recipe kind."
+    }
+  ],
+  "count": 11,
+  "jar_recipe_count": 283
+}

@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "kill_dispatcher_siii": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:dispatcher_siii"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_dispatcher_s3.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "data": 1,
+      "id": "srp_core:parasitebush_bine"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_dispatcher_s3.title"
+    }
+  },
+  "parent": "srp_core:kill_dispatcher_s2"
+}

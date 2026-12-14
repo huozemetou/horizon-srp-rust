@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "srp_core:infested_cobblestone"
+  },
+  "pattern": [
+    "###",
+    "# #",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:infested_furnace"
+  },
+  "type": "minecraft:crafting_shaped"
+}

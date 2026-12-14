@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 16.0,
+    "minecraft:movement_speed": 0.230000004172325,
+    "minecraft:attack_damage": 10.0
+  },
+  "model": "srp_core:monster/villager",
+  "texture": "srp_core:entity/monster/villager",
+  "sounds": {
+    "ambient": "srp_core:infectedhuman.growl",
+    "hurt": "srp_core:infectedhuman.hurt",
+    "death": "srp_core:infectedhuman.death"
+  }
+}

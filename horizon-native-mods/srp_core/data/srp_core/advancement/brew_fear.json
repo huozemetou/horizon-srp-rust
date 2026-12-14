@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "brewed_fear": {
+      "conditions": {
+        "potion": "srp_core:fear"
+      },
+      "trigger": "minecraft:brewed_potion"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.brew_fear.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:ecstasy_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.brew_fear.title"
+    }
+  },
+  "parent": "srp_core:secret_root"
+}

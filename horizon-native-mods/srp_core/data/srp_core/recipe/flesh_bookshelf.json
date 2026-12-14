@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "srp_core:flesh_planks",
+    "B": "minecraft:book"
+  },
+  "pattern": [
+    "###",
+    "BBB",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:flesh_bookshelf"
+  },
+  "type": "minecraft:crafting_shaped"
+}

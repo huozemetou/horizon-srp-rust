@@ -1,0 +1,14 @@
+{
+  "key": {
+    "#": "srp_core:sepia_glass"
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 16,
+    "id": "srp_core:sepia_glass_pane"
+  },
+  "type": "minecraft:crafting_shaped"
+}

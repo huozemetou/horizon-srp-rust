@@ -1,0 +1,10 @@
+{
+  "properties": {
+    "hardness": 3.0,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": true,
+    "sounds": "minecraft:iron_block"
+  },
+  "template": "minecraft:oak_door"
+}

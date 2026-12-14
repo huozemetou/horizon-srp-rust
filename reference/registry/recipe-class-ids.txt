@@ -1,0 +1,14 @@
+InfuserFurnaceJEIRecipe
+SRPBrewingJEIRecipe
+Recipe$1
+Recipe$BaseToFearRecipe
+Recipe$BerryToThornshadeDecanterRecipe
+Recipe$FearSplashToLingeringRecipe
+Recipe$FearToSplashRecipe
+Recipe$SpongeToDeadbloodRecipe
+Recipe
+InfuseRecipes$Key
+InfuseRecipes
+InfuserFurnaceRecipe
+InfuserFurnaceRecipes
+SRPInfuserFurnaceRecipeInit

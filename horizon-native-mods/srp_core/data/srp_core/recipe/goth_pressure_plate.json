@@ -1,0 +1,13 @@
+{
+  "key": {
+    "#": "srp_core:goth_planks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:goth_pressure_plate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

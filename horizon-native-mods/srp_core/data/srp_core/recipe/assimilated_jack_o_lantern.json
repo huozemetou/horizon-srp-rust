@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "srp_core:assimilated_pumpkin",
+    "minecraft:torch"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:assimilated_jack_o_lantern"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

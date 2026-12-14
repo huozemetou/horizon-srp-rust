@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "particle": "srp_core:block/parasitecanister_bag_down",
+    "down": "srp_core:block/parasitecanister_bag_down",
+    "up": "srp_core:block/parasitecanister_bag_up",
+    "east": "srp_core:block/parasitecanister_bag_side",
+    "west": "srp_core:block/parasitecanister_bag_side",
+    "north": "srp_core:block/parasitecanister_bag_side",
+    "south": "srp_core:block/parasitecanister_bag_side"
+  }
+}

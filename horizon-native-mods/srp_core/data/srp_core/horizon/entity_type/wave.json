@@ -1,0 +1,5 @@
+{
+  "damage": 2.0,
+  "item": "srp_core:spawn_wave",
+  "template": "minecraft:snowball"
+}

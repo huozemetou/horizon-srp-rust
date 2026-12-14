@@ -1,0 +1,10 @@
+{
+  "ingredients": [
+    "srp_core:bone"
+  ],
+  "result": {
+    "count": 8,
+    "id": "srp_core:infested_bonemeal"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

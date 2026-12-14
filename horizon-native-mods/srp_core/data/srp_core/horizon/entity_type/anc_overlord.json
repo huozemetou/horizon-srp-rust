@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 250.0,
+    "minecraft:movement_speed": 0.23,
+    "minecraft:attack_damage": 20.0
+  },
+  "model": "srp_core:monster/terla",
+  "texture": "srp_core:entity/monster/terla",
+  "sounds": {
+    "ambient": "srp_core:mob.silence",
+    "hurt": "srp_core:mob.silence",
+    "death": "srp_core:mob.silence"
+  }
+}

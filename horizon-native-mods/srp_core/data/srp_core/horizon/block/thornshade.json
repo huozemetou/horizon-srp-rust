@@ -1,0 +1,27 @@
+{
+  "properties": {
+    "hardness": 0.2,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": false,
+    "sounds": "minecraft:grass_block"
+  },
+  "state_properties": {
+    "stage": {
+      "type": "enum",
+      "values": [
+        "dead_ts",
+        "dead_ts_snow",
+        "stage0_ts",
+        "stage0_ts_snow",
+        "stage1_ts",
+        "stage1_ts_snow",
+        "stage2_ts",
+        "stage2_ts_noberry",
+        "stage2_ts_noberry_snow",
+        "stage2_ts_snow"
+      ]
+    }
+  },
+  "template": "minecraft:short_grass"
+}

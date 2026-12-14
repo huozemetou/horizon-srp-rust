@@ -1,0 +1,20 @@
+{
+  "key": {
+    "D": "srp_core:module_desmoid",
+    "E": "srp_core:module_eschar",
+    "I": "srp_core:module_ideal",
+    "R": "srp_core:module_resistance",
+    "X": "minecraft:iron_ingot",
+    "Y": "srp_core:module_base"
+  },
+  "pattern": [
+    "DXE",
+    "XYX",
+    "RXI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_origin"
+  },
+  "type": "minecraft:crafting_shaped"
+}

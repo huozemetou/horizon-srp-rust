@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:honeycomb_block",
+  "properties": {
+    "hardness": 1.5
+  }
+}

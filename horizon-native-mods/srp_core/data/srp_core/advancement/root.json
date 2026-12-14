@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "srp_core:textures/gui/advancement_wallpaper.png",
+    "description": {
+      "translate": "advancements.srparasites.root.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "srp_core:roots_icon"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.srparasites.root.title"
+    }
+  }
+}

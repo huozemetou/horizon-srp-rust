@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": "srp_core:ada_yelloweye_drop",
+    "C": "srp_core:assimilated_flesh"
+  },
+  "pattern": [
+    "CA ",
+    "CA ",
+    "CA "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:hardened_bone_handle"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": "srp_core:assimilated_flesh",
+    "C": "minecraft:clock"
+  },
+  "pattern": [
+    " A ",
+    "ACA",
+    " A "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:evclock"
+  },
+  "type": "minecraft:crafting_shaped"
+}

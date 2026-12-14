@@ -1,0 +1,551 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/infestedbush_infected"
+  },
+  "variants": {
+    "end=false,node=false,variant=infected": [
+      {
+        "model": "srp_core:block/infestedbush_infected"
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 270
+      }
+    ],
+    "end=true,node=false,variant=infected": [
+      {
+        "model": "srp_core:block/infestedbush_infected"
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 270
+      }
+    ],
+    "end=false,node=true,variant=infected": [
+      {
+        "model": "srp_core:block/infestedbush_infected"
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 270
+      }
+    ],
+    "end=true,node=true,variant=infected": [
+      {
+        "model": "srp_core:block/infestedbush_infected"
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 270
+      }
+    ],
+    "end=false,node=false,variant=grass1": [
+      {
+        "model": "srp_core:block/infestedbush_grass1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 270
+      }
+    ],
+    "end=true,node=false,variant=grass1": [
+      {
+        "model": "srp_core:block/infestedbush_grass1_node"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1_node",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1_node",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1_node",
+        "y": 270
+      }
+    ],
+    "end=false,node=true,variant=grass1": [
+      {
+        "model": "srp_core:block/infestedbush_grass1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 270
+      }
+    ],
+    "end=true,node=true,variant=grass1": [
+      {
+        "model": "srp_core:block/infestedbush_grass1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass1",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12"
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_grass12",
+        "y": 270
+      }
+    ],
+    "end=false,node=false,variant=flower1": [
+      {
+        "model": "srp_core:block/infestedbush_flower1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 270
+      }
+    ],
+    "end=true,node=false,variant=flower1": [
+      {
+        "model": "srp_core:block/infestedbush_flower1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 270
+      }
+    ],
+    "end=false,node=true,variant=flower1": [
+      {
+        "model": "srp_core:block/infestedbush_flower1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 270
+      }
+    ],
+    "end=true,node=true,variant=flower1": [
+      {
+        "model": "srp_core:block/infestedbush_flower1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 270
+      }
+    ],
+    "end=false,node=true,variant=spine": [
+      {
+        "model": "srp_core:block/infestedbush_spine_node"
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_node",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_node",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_node",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2_node"
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2_node",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2_node",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2_node",
+        "y": 270
+      }
+    ],
+    "end=false,node=false,variant=spine": [
+      {
+        "model": "srp_core:block/infestedbush_spine"
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2"
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2",
+        "y": 270
+      }
+    ],
+    "end=true,node=false,variant=spine": [
+      {
+        "model": "srp_core:block/infestedbush_spine_end"
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_end",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_end",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_end",
+        "y": 270
+      }
+    ],
+    "end=true,node=true,variant=spine": [
+      {
+        "model": "srp_core:block/infestedbush_spine_end_node"
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_end_node",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_end_node",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_end_node",
+        "y": 270
+      }
+    ],
+    "end=false,node=false,variant=vine": [
+      {
+        "model": "srp_core:block/infestedbush_vine"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 270
+      }
+    ],
+    "end=true,node=false,variant=vine": [
+      {
+        "model": "srp_core:block/infestedbush_vine"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 270
+      }
+    ],
+    "end=false,node=true,variant=vine": [
+      {
+        "model": "srp_core:block/infestedbush_vine"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 270
+      }
+    ],
+    "end=true,node=true,variant=vine": [
+      {
+        "model": "srp_core:block/infestedbush_vine"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 270
+      }
+    ],
+    "end=false,node=false,variant=arc": [
+      {
+        "model": "srp_core:block/infestedbush_arc"
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 270
+      }
+    ],
+    "end=true,node=false,variant=arc": [
+      {
+        "model": "srp_core:block/infestedbush_arc"
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 270
+      }
+    ],
+    "end=false,node=true,variant=arc": [
+      {
+        "model": "srp_core:block/infestedbush_arc"
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 270
+      }
+    ],
+    "end=true,node=true,variant=arc": [
+      {
+        "model": "srp_core:block/infestedbush_arc"
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_arc",
+        "y": 270
+      }
+    ]
+  }
+}

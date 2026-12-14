@@ -1,0 +1,27 @@
+{
+  "pools": [
+    {
+      "condition": {
+        "chance": 0.9,
+        "type": "minecraft:random_chance"
+      },
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": {
+                "max": 30,
+                "min": 1
+              },
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "srp_core:dispatcher_drop",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "type": "minecraft:entity"
+}

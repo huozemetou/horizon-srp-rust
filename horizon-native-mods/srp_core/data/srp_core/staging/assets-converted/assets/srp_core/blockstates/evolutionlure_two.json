@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "variant=two": {
+      "model": "srp_core:block/evolutionlure_two"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 310.0,
+    "minecraft:movement_speed": 0.1,
+    "minecraft:attack_damage": 2.0
+  },
+  "model": "srp_core:monster/lencia",
+  "texture": "srp_core:entity/monster/lencia",
+  "sounds": {
+    "ambient": "srp_core:lencia.growl",
+    "hurt": "srp_core:lencia.hurt",
+    "death": "srp_core:lencia.death"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "exploded": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.srparasites.thornshade_self_destruct.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:self_destruct_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.srparasites.thornshade_self_destruct.title"
+    }
+  },
+  "parent": "srp_core:guerilla"
+}

@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:vine",
+  "properties": {
+    "hardness": 0.1
+  }
+}

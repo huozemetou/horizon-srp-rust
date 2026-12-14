@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:crying_obsidian",
+  "properties": {
+    "hardness": 12.0,
+    "light": 6
+  }
+}

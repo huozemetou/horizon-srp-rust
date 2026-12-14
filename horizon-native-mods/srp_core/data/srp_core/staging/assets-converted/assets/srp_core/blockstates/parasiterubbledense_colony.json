@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=colony": [
+      {
+        "model": "srp_core:block/parasiterubbledense_colony"
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_colony",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_colony",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_colony",
+        "y": 270
+      }
+    ]
+  }
+}

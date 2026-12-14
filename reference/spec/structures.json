@@ -1,0 +1,5029 @@
+{
+  "schema": "version-neutral-structure/1",
+  "structures": [
+    {
+      "id": "ball",
+      "source_path": "assets/srparasites/structures/ball.nbt",
+      "bytes": 913,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          7,
+          10,
+          7
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "fungus"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "dirt"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "bone"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "tree",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasitethin",
+            "Properties": {
+              "east": "true",
+              "south": "true",
+              "north": "true",
+              "west": "true",
+              "up": "true",
+              "down": "true"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "dirt"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_wallstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_wallstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 112,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "ballbig",
+      "source_path": "assets/srparasites/structures/ballbig.nbt",
+      "bytes": 3508,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          13,
+          21,
+          13
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "wood"
+            }
+          },
+          {
+            "Name": "srparasites:infested_terracotta",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "flesh"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "feeler"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "tree",
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:cooked_flesh",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "tree",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "spore"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "fungus"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "tree",
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk_treestairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitebush",
+            "Properties": {
+              "node": "true",
+              "variant": "pop",
+              "end": "true"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "sflesh"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk_treestairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_flesh_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:infested_terracotta_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk_treestairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasitethin",
+            "Properties": {
+              "east": "true",
+              "south": "true",
+              "north": "true",
+              "west": "true",
+              "up": "true",
+              "down": "true"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk_treestairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk_treestairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "1"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:parasitemouth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitetrunk_treestairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk_treestairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "top",
+              "variant": "sflesh"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk_treestairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 804,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_2x2_1",
+      "source_path": "assets/srparasites/structures/beckon_2x2_1.nbt",
+      "bytes": 302,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          2,
+          2,
+          2
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 5,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_3x3_1",
+      "source_path": "assets/srparasites/structures/beckon_3x3_1.nbt",
+      "bytes": 414,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infested_dirt_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 17,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_3x3_2",
+      "source_path": "assets/srparasites/structures/beckon_3x3_2.nbt",
+      "bytes": 364,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          3,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infested_dirt_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 16,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_3x3_3",
+      "source_path": "assets/srparasites/structures/beckon_3x3_3.nbt",
+      "bytes": 427,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          3,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infested_dirt_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 17,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_3x3_4",
+      "source_path": "assets/srparasites/structures/beckon_3x3_4.nbt",
+      "bytes": 412,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 20,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_3x3_5",
+      "source_path": "assets/srparasites/structures/beckon_3x3_5.nbt",
+      "bytes": 422,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          6,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infested_dirt_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 22,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_3x4_1",
+      "source_path": "assets/srparasites/structures/beckon_3x4_1.nbt",
+      "bytes": 401,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          4,
+          6,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 19,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_4x4_1",
+      "source_path": "assets/srparasites/structures/beckon_4x4_1.nbt",
+      "bytes": 450,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          4,
+          3,
+          4
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infested_dirt_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 26,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_4x4_2",
+      "source_path": "assets/srparasites/structures/beckon_4x4_2.nbt",
+      "bytes": 374,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          4,
+          3,
+          4
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infested_dirt_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 17,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "beckon_5x5_1",
+      "source_path": "assets/srparasites/structures/beckon_5x5_1.nbt",
+      "bytes": 562,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          5,
+          5,
+          5
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:infestedrubble",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain",
+            "Properties": {
+              "stage": "0",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedrubble_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedstain_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 64,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "box",
+      "source_path": "assets/srparasites/structures/box.nbt",
+      "bytes": 296,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          3,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "minecraft:wool",
+            "Properties": {
+              "color": "yellow"
+            }
+          },
+          {
+            "Name": "minecraft:bookshelf",
+            "Properties": {}
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 27,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "deadhead_tree_large_1",
+      "source_path": "assets/srparasites/structures/deadhead_tree_large_1.nbt",
+      "bytes": 1253,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          10,
+          16,
+          11
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:deadhead_leaves",
+            "Properties": {
+              "check_decay": "false",
+              "decayable": "false",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_short",
+            "Properties": {
+              "texture": "0"
+            }
+          },
+          {
+            "Name": "minecraft:snow_layer",
+            "Properties": {
+              "layers": "1"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 329,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "deadhead_tree_large_2",
+      "source_path": "assets/srparasites/structures/deadhead_tree_large_2.nbt",
+      "bytes": 1327,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          11,
+          16,
+          11
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:deadhead_leaves",
+            "Properties": {
+              "check_decay": "false",
+              "decayable": "false",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "minecraft:snow_layer",
+            "Properties": {
+              "layers": "1"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_short",
+            "Properties": {
+              "texture": "0"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_tall",
+            "Properties": {
+              "part": "bottom"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_tall",
+            "Properties": {
+              "part": "top"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 352,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "deadhead_tree_large_3",
+      "source_path": "assets/srparasites/structures/deadhead_tree_large_3.nbt",
+      "bytes": 1328,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          11,
+          17,
+          11
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:deadhead_leaves",
+            "Properties": {
+              "check_decay": "false",
+              "decayable": "false",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "minecraft:snow_layer",
+            "Properties": {
+              "layers": "1"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_short",
+            "Properties": {
+              "texture": "0"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_tall",
+            "Properties": {
+              "part": "bottom"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_tall",
+            "Properties": {
+              "part": "top"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 349,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "deadhead_tree_large_4",
+      "source_path": "assets/srparasites/structures/deadhead_tree_large_4.nbt",
+      "bytes": 1743,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          13,
+          18,
+          13
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:deadhead_leaves",
+            "Properties": {
+              "check_decay": "false",
+              "decayable": "false",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "minecraft:snow_layer",
+            "Properties": {
+              "layers": "1"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_short",
+            "Properties": {
+              "texture": "0"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_tall",
+            "Properties": {
+              "part": "bottom"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_grass_tall",
+            "Properties": {
+              "part": "top"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 506,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "dh_village_blacksmith",
+      "source_path": "assets/srparasites/structures/dh_village_blacksmith.nbt",
+      "bytes": 1786,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          10,
+          6,
+          8
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathfs"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathb"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasiteplank",
+            "Properties": {
+              "variant": "deadhead"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathbc"
+            }
+          },
+          {
+            "Name": "srparasites:weathered_cobblestone_slab_double",
+            "Properties": {
+              "half": "top",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "minecraft:chest",
+            "Properties": {
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:infested_furnace",
+            "Properties": {
+              "lit": "false",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:shrouded_glass_pane",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "srparasites:weathered_cobblestone_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_fence",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_pressure_plate",
+            "Properties": {
+              "powered": "false"
+            }
+          },
+          {
+            "Name": "srparasites:frost_weathered_stone_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 423,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "dh_village_church",
+      "source_path": "assets/srparasites/structures/dh_village_church.nbt",
+      "bytes": 1481,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          5,
+          12,
+          10
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathb"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathfs"
+            }
+          },
+          {
+            "Name": "srparasites:shrouded_glass_pane",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "srparasites:frost_weathered_stone_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:frost_weathered_stone_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:frost_weathered_stone_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:wheathered_bricks_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble_weathb_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_ladder",
+            "Properties": {
+              "facing": "west"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 361,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "dh_village_farm",
+      "source_path": "assets/srparasites/structures/dh_village_farm.nbt",
+      "bytes": 448,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          9,
+          1,
+          7
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "minecraft:gravel",
+            "Properties": {}
+          },
+          {
+            "Name": "minecraft:clay",
+            "Properties": {}
+          },
+          {
+            "Name": "minecraft:concrete_powder",
+            "Properties": {
+              "color": "silver"
+            }
+          },
+          {
+            "Name": "minecraft:ice",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 63,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "dh_village_medium_house",
+      "source_path": "assets/srparasites/structures/dh_village_medium_house.nbt",
+      "bytes": 1749,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          8,
+          9,
+          9
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathb"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathfs"
+            }
+          },
+          {
+            "Name": "srparasites:parasiteplank",
+            "Properties": {
+              "variant": "deadhead"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_bookshelf",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:infested_workbench",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:shrouded_glass_pane",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:wheathered_bricks_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:deadhead_fence",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_pressure_plate",
+            "Properties": {
+              "powered": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "south"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 453,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "dh_village_medium_house1",
+      "source_path": "assets/srparasites/structures/dh_village_medium_house1.nbt",
+      "bytes": 1962,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          12,
+          7,
+          9
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathb"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathfs"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasiteplank",
+            "Properties": {
+              "variant": "deadhead"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:shrouded_glass_pane",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "minecraft:torch",
+            "Properties": {
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_plank_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 574,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "dh_village_small1",
+      "source_path": "assets/srparasites/structures/dh_village_small1.nbt",
+      "bytes": 697,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          6,
+          5,
+          4
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathb"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathfs"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:parasiteplank",
+            "Properties": {
+              "variant": "deadhead"
+            }
+          },
+          {
+            "Name": "srparasites:shrouded_glass_pane",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "srparasites:wheathered_bricks_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_fence",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:deadhead_pressure_plate",
+            "Properties": {
+              "powered": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 99,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "dh_village_small2",
+      "source_path": "assets/srparasites/structures/dh_village_small2.nbt",
+      "bytes": 837,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          5,
+          6,
+          6
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathfs"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathb"
+            }
+          },
+          {
+            "Name": "srparasites:parasiteplank",
+            "Properties": {
+              "variant": "deadhead"
+            }
+          },
+          {
+            "Name": "srparasites:parasitetrunk",
+            "Properties": {
+              "variant": "deadhead",
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:shrouded_glass_pane",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadhead_fence",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "west": "false"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:deadhead_ladder",
+            "Properties": {
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:wheathered_bricks_stairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 146,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "dh_village_well",
+      "source_path": "assets/srparasites/structures/dh_village_well.nbt",
+      "bytes": 906,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          6,
+          12,
+          6
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathb"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "weathfs"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble_weathfs_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasiterubble_weathb_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 212,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_bush_00",
+      "source_path": "assets/srparasites/structures/harlequin_bush_00.nbt",
+      "bytes": 287,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 10,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_bush_01",
+      "source_path": "assets/srparasites/structures/harlequin_bush_01.nbt",
+      "bytes": 297,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 14,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_bush_02",
+      "source_path": "assets/srparasites/structures/harlequin_bush_02.nbt",
+      "bytes": 245,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          2,
+          2,
+          2
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 4,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_rock_01",
+      "source_path": "assets/srparasites/structures/harlequin_rock_01.nbt",
+      "bytes": 308,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 11,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_rock_02",
+      "source_path": "assets/srparasites/structures/harlequin_rock_02.nbt",
+      "bytes": 316,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 12,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_rock_03",
+      "source_path": "assets/srparasites/structures/harlequin_rock_03.nbt",
+      "bytes": 290,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 13,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_rock_04",
+      "source_path": "assets/srparasites/structures/harlequin_rock_04.nbt",
+      "bytes": 298,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 13,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_rock_05",
+      "source_path": "assets/srparasites/structures/harlequin_rock_05.nbt",
+      "bytes": 323,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 19,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_rock_06",
+      "source_path": "assets/srparasites/structures/harlequin_rock_06.nbt",
+      "bytes": 321,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          6,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 21,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_rock_07",
+      "source_path": "assets/srparasites/structures/harlequin_rock_07.nbt",
+      "bytes": 352,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          6,
+          4,
+          5
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 30,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_ruin_01",
+      "source_path": "assets/srparasites/structures/harlequin_ruin_01.nbt",
+      "bytes": 417,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          5,
+          5,
+          4
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 36,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_ruin_02",
+      "source_path": "assets/srparasites/structures/harlequin_ruin_02.nbt",
+      "bytes": 310,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          1,
+          6,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 12,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_ruin_03",
+      "source_path": "assets/srparasites/structures/harlequin_ruin_03.nbt",
+      "bytes": 509,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          7,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:poland_skin_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:harleskinn_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:harlequinn_grass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 47,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_tree_01",
+      "source_path": "assets/srparasites/structures/harlequin_tree_01.nbt",
+      "bytes": 869,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          9,
+          15,
+          9
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli_growth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 157,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_tree_02",
+      "source_path": "assets/srparasites/structures/harlequin_tree_02.nbt",
+      "bytes": 858,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          8,
+          11,
+          9
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli_growth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 165,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_tree_03",
+      "source_path": "assets/srparasites/structures/harlequin_tree_03.nbt",
+      "bytes": 397,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          5,
+          5,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli_growth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 19,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_tree_04",
+      "source_path": "assets/srparasites/structures/harlequin_tree_04.nbt",
+      "bytes": 832,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          9,
+          23,
+          5
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli_growth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 133,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_tree_05",
+      "source_path": "assets/srparasites/structures/harlequin_tree_05.nbt",
+      "bytes": 615,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          7,
+          16,
+          4
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli_growth",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 74,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_tree_06",
+      "source_path": "assets/srparasites/structures/harlequin_tree_06.nbt",
+      "bytes": 684,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          8,
+          14,
+          5
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli_growth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 89,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "harlequin_tree_07",
+      "source_path": "assets/srparasites/structures/harlequin_tree_07.nbt",
+      "bytes": 657,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          7,
+          12,
+          7
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "srparasites:locs_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli_growth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "lower",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:tresses_hair",
+            "Properties": {
+              "half": "upper",
+              "variant": "sunflower",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hirsute_hair",
+            "Properties": {}
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 87,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor",
+      "source_path": "assets/srparasites/structures/meteor.nbt",
+      "bytes": 16679,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          43,
+          25,
+          43
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "flesh"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "spore"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "stone"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "fungus"
+            }
+          },
+          {
+            "Name": "srparasites:infested_terracotta",
+            "Properties": {
+              "stage": "0"
+            }
+          },
+          {
+            "Name": "srparasites:cooked_flesh",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "z"
+            }
+          },
+          {
+            "Name": "minecraft:diamond_block",
+            "Properties": {}
+          },
+          {
+            "Name": "minecraft:iron_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitestainslabdouble",
+            "Properties": {
+              "half": "top",
+              "variant": "sflesh"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "x"
+            }
+          },
+          {
+            "Name": "srparasites:hair_follicle_block",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          {
+            "Name": "minecraft:gold_block",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "dirt"
+            }
+          },
+          {
+            "Name": "srparasites:dermoid_cyst",
+            "Properties": {
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:dermoid_cyst",
+            "Properties": {
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "minecraft:air",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "spore"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbleslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "stone"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "top",
+              "variant": "sflesh"
+            }
+          },
+          {
+            "Name": "srparasites:parasitemouth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "sflesh"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble_metal_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli",
+            "Properties": {
+              "depleted": "false",
+              "active": "true"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_flesh_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:alveoli_growth",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "1"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:lipoma_mass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "minecraft:glass",
+            "Properties": {}
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "top",
+              "variant": "spore"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:infested_terracotta_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_fleshstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble_stonestairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble_stonestairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "north"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 5532,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_large1",
+      "source_path": "assets/srparasites/structures/meteor_fragment_large1.nbt",
+      "bytes": 881,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          9,
+          5,
+          7
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "bone"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasitic_compressed_colony_stone_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "top",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 130,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_large2",
+      "source_path": "assets/srparasites/structures/meteor_fragment_large2.nbt",
+      "bytes": 967,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          8,
+          6,
+          7
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "bone"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasitic_compressed_colony_stone_slab",
+            "Properties": {
+              "half": "top",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_wallstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "top",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "top",
+              "shape": "straight",
+              "facing": "north"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 154,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_large3",
+      "source_path": "assets/srparasites/structures/meteor_fragment_large3.nbt",
+      "bytes": 600,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          7,
+          4,
+          8
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "bone"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "top",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasitic_compressed_colony_stone_slab",
+            "Properties": {
+              "half": "top",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:parasitic_compressed_colony_stone_slab",
+            "Properties": {
+              "half": "bottom",
+              "variant": "default"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 58,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_small1",
+      "source_path": "assets/srparasites/structures/meteor_fragment_small1.nbt",
+      "bytes": 432,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          5,
+          3,
+          4
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "bone"
+            }
+          },
+          {
+            "Name": "srparasites:parasitic_compressed_colony_stone_slab",
+            "Properties": {
+              "half": "top",
+              "variant": "default"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 30,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_small2",
+      "source_path": "assets/srparasites/structures/meteor_fragment_small2.nbt",
+      "bytes": 400,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          4,
+          3,
+          4
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "bone"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "mud"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 24,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_small3",
+      "source_path": "assets/srparasites/structures/meteor_fragment_small3.nbt",
+      "bytes": 459,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          3,
+          4,
+          3
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "bone"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "top",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 27,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_small4",
+      "source_path": "assets/srparasites/structures/meteor_fragment_small4.nbt",
+      "bytes": 556,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          5,
+          4,
+          5
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubble",
+            "Properties": {
+              "variant": "bone"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "south"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "west"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestain_mudstairs",
+            "Properties": {
+              "half": "bottom",
+              "shape": "straight",
+              "facing": "east"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 41,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_small5",
+      "source_path": "assets/srparasites/structures/meteor_fragment_small5.nbt",
+      "bytes": 281,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          2,
+          2,
+          2
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 8,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    },
+    {
+      "id": "meteor_fragment_small6",
+      "source_path": "assets/srparasites/structures/meteor_fragment_small6.nbt",
+      "bytes": 445,
+      "format": "Minecraft 1.12.2 gzip NBT structure",
+      "size": {
+        "value": [
+          4,
+          3,
+          4
+        ],
+        "status": "recovered"
+      },
+      "entities": {
+        "value": [],
+        "status": "recovered"
+      },
+      "palette": {
+        "value": [
+          {
+            "Name": "srparasites:parasitestain",
+            "Properties": {
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense",
+            "Properties": {
+              "variant": "wall"
+            }
+          },
+          {
+            "Name": "srparasites:parasitestainslabhalf",
+            "Properties": {
+              "half": "bottom",
+              "variant": "mud"
+            }
+          },
+          {
+            "Name": "srparasites:parasiterubbledense_colony_wall",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "north": "false",
+              "variant": "cobblestone",
+              "west": "false",
+              "up": "false"
+            }
+          },
+          {
+            "Name": "srparasites:deadblood",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          {
+            "Name": "srparasites:infestedbush",
+            "Properties": {
+              "node": "false",
+              "variant": "grass1",
+              "end": "false"
+            }
+          }
+        ],
+        "status": "recovered"
+      },
+      "target_note": "convert to current structure NBT / Horizon structure data",
+      "blocks_count": 27,
+      "nbt_root_keys": [
+        "DataVersion",
+        "ForgeDataVersion",
+        "author",
+        "blocks",
+        "entities",
+        "palette",
+        "size"
+      ],
+      "status": "recovered_nbt"
+    }
+  ],
+  "count": 55
+}

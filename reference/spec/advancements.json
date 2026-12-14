@@ -1,0 +1,207 @@
+{
+  "schema": "version-neutral-advancement/1",
+  "advancements": [
+    {
+      "id": "srparasites:hunt_season",
+      "java_class": "HuntSeasonAdvancement",
+      "criterion": "fifty_in_day",
+      "trigger": {
+        "value": "minecraft:impossible",
+        "status": "recovered"
+      },
+      "title": {
+        "translate": "advancements.srparasites.hunt_season.title"
+      },
+      "description": {
+        "translate": "advancements.srparasites.hunt_season.description"
+      },
+      "status": "recovered_from_jar_json",
+      "source": "/advancements/HuntSeasonAdvancement.java",
+      "parent": "srparasites:enemy_enemy",
+      "display": {
+        "icon": {
+          "item": "srparasites:hunt_season_icon"
+        },
+        "title": {
+          "translate": "advancements.srparasites.hunt_season.title"
+        },
+        "description": {
+          "translate": "advancements.srparasites.hunt_season.description"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+      },
+      "criteria": {
+        "fifty_in_day": {
+          "trigger": "minecraft:impossible"
+        }
+      },
+      "requirements": null,
+      "data_path": "assets/srparasites/advancements/hunt_season.json"
+    },
+    {
+      "id": "srparasites:monument",
+      "java_class": "BeckonStage4DetectedAdvancement",
+      "criterion": "detected_beckon_siv",
+      "trigger": {
+        "value": "minecraft:impossible",
+        "status": "recovered"
+      },
+      "title": {
+        "translate": "advancements.srparasites.monument.title"
+      },
+      "description": {
+        "translate": "advancements.srparasites.monument.description"
+      },
+      "status": "recovered_from_jar_json",
+      "source": "/advancements/BeckonStage4DetectedAdvancement.java",
+      "parent": "srparasites:kill_beckon_s4",
+      "display": {
+        "icon": {
+          "item": "srparasites:beckon_drop"
+        },
+        "title": {
+          "translate": "advancements.srparasites.monument.title"
+        },
+        "description": {
+          "translate": "advancements.srparasites.monument.description"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+      },
+      "criteria": {
+        "detected_beckon_siv": {
+          "trigger": "minecraft:impossible"
+        }
+      },
+      "requirements": null,
+      "data_path": "assets/srparasites/advancements/monument.json"
+    },
+    {
+      "id": "srparasites:cut_roots",
+      "java_class": "RupterKillMilestoneAdvancement",
+      "criterion": "reached_1000_rupter_kills",
+      "trigger": {
+        "value": "minecraft:impossible",
+        "status": "recovered"
+      },
+      "title": {
+        "translate": "advancements.srparasites.cut_roots.title"
+      },
+      "description": {
+        "translate": "advancements.srparasites.cut_roots.description"
+      },
+      "status": "recovered_from_jar_json",
+      "source": "/advancements/RupterKillMilestoneAdvancement.java",
+      "parent": "srparasites:sepeku",
+      "display": {
+        "icon": {
+          "item": "minecraft:shears"
+        },
+        "title": {
+          "translate": "advancements.srparasites.cut_roots.title"
+        },
+        "description": {
+          "translate": "advancements.srparasites.cut_roots.description"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+      },
+      "criteria": {
+        "reached_1000_rupter_kills": {
+          "trigger": "minecraft:impossible"
+        }
+      },
+      "requirements": null,
+      "data_path": "assets/srparasites/advancements/cut_roots.json"
+    },
+    {
+      "id": "srparasites:enemy_enemy",
+      "java_class": "EnemyOfMyEnemyAdvancement",
+      "criterion": "creeper_killed_parasite",
+      "trigger": {
+        "value": "minecraft:impossible",
+        "status": "recovered"
+      },
+      "title": {
+        "translate": "advancements.srparasites.enemy_enemy.title"
+      },
+      "description": {
+        "translate": "advancements.srparasites.enemy_enemy.description"
+      },
+      "status": "recovered_from_jar_json",
+      "source": "/advancements/EnemyOfMyEnemyAdvancement.java",
+      "parent": "srparasites:thornshade_self_destruct",
+      "display": {
+        "icon": {
+          "item": "srparasites:enemy_of_enemy_icon"
+        },
+        "title": {
+          "translate": "advancements.srparasites.enemy_enemy.title"
+        },
+        "description": {
+          "translate": "advancements.srparasites.enemy_enemy.description"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+      },
+      "criteria": {
+        "creeper_killed_parasite": {
+          "trigger": "minecraft:impossible"
+        }
+      },
+      "requirements": null,
+      "data_path": "assets/srparasites/advancements/enemy_enemy.json"
+    },
+    {
+      "id": "srparasites:qliphoth_overload",
+      "java_class": "DispatcherStage4DetectedAdvancement",
+      "criterion": "detected_dispatcher_siv",
+      "trigger": {
+        "value": "minecraft:impossible",
+        "status": "recovered"
+      },
+      "title": {
+        "translate": "advancements.srparasites.qliphoth_overload.title"
+      },
+      "description": {
+        "translate": "advancements.srparasites.qliphoth_overload.description"
+      },
+      "status": "recovered_from_jar_json",
+      "source": "/advancements/DispatcherStage4DetectedAdvancement.java",
+      "parent": "srparasites:kill_dispatcher_s4",
+      "display": {
+        "icon": {
+          "item": "srparasites:parasiterubbledense",
+          "data": 1
+        },
+        "title": {
+          "translate": "advancements.srparasites.qliphoth_overload.title"
+        },
+        "description": {
+          "translate": "advancements.srparasites.qliphoth_overload.description"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+      },
+      "criteria": {
+        "detected_dispatcher_siv": {
+          "trigger": "minecraft:impossible"
+        }
+      },
+      "requirements": null,
+      "data_path": "assets/srparasites/advancements/qliphoth_overload.json"
+    }
+  ],
+  "count": 5
+}

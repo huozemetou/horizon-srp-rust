@@ -1,0 +1,7 @@
+{
+  "damage": 0.0,
+  "item": "srp_core:spawn_biomass",
+  "template": "minecraft:snowball",
+  "model": "srp_core:monster/biomassvenkrol",
+  "texture": "srp_core:entity/monster/biomassvenkrol"
+}

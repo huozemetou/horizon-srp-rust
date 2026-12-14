@@ -1,0 +1,6 @@
+{
+  "parent": "srp_core:block/parasitethin_nesw",
+  "textures": {
+    "texture": "srp_core:block/parasitethin_treenesw"
+  }
+}

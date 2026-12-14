@@ -1,0 +1,14 @@
+{
+  "key": {
+    "#": "srp_core:inf_ss_cut"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:inf_ss_chiseled"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "R": "srp_core:hardened_bone_handle",
+    "X": "srp_core:living_core",
+    "Y": "srp_core:infectious_blade_fragment",
+    "Z": "srp_core:vile_shell"
+  },
+  "pattern": [
+    " XY",
+    "ZR ",
+    "Y  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:weapon_lance"
+  },
+  "type": "minecraft:crafting_shaped"
+}

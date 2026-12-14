@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "stage=0,variant=flowertall": {
+      "model": "srp_core:block/parasitesapling_flowertall"
+    }
+  }
+}

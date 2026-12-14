@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=stonedebris": [
+      {
+        "model": "srp_core:block/parasiterubble_stonedebris"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stonedebris",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stonedebris",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stonedebris",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 45.0,
+    "minecraft:movement_speed": 0.32,
+    "minecraft:attack_damage": 15.0
+  },
+  "model": "srp_core:monster/zaaa",
+  "texture": "srp_core:entity/monster/zaaa",
+  "sounds": {
+    "ambient": "srp_core:azaa.growl",
+    "hurt": "srp_core:azaa.hurt",
+    "death": "srp_core:azaa.death"
+  }
+}

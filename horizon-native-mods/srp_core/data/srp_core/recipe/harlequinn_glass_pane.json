@@ -1,0 +1,15 @@
+{
+  "group": "srparasites:glass_panes",
+  "key": {
+    "X": "srp_core:harlequinn_glass"
+  },
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "count": 16,
+    "id": "srp_core:harlequinn_glass_pane"
+  },
+  "type": "minecraft:crafting_shaped"
+}

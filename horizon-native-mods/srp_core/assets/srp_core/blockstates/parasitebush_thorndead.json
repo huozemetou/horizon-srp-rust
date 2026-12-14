@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=thorndead": [
+      {
+        "model": "srp_core:block/parasitebush_thorndead"
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorndead",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorndead",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorndead",
+        "y": 270
+      }
+    ]
+  }
+}

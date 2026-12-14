@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": "srp_core:infested_planks"
+  },
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:infested_workbench"
+  },
+  "type": "minecraft:crafting_shaped"
+}

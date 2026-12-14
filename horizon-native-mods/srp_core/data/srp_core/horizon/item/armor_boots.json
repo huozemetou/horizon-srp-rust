@@ -1,0 +1,27 @@
+{
+  "components": {
+    "minecraft:attribute_modifiers": [
+      {
+        "amount": 4.0,
+        "id": "minecraft:base_armor",
+        "operation": "add_value",
+        "slot": "feet",
+        "type": "minecraft:armor"
+      },
+      {
+        "amount": 3.0,
+        "id": "minecraft:base_armor_toughness",
+        "operation": "add_value",
+        "slot": "feet",
+        "type": "minecraft:armor_toughness"
+      }
+    ],
+    "minecraft:equippable": {
+      "asset_id": "minecraft:iron",
+      "slot": "feet"
+    },
+    "minecraft:max_damage": 1000
+  },
+  "max_stack_size": 1,
+  "template": "minecraft:iron_boots"
+}

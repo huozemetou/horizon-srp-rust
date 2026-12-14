@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=lump": [
+      {
+        "model": "srp_core:block/parasitecanister_lump"
+      },
+      {
+        "model": "srp_core:block/parasitecanister_lump",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitecanister_lump",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitecanister_lump",
+        "y": 270
+      }
+    ]
+  }
+}

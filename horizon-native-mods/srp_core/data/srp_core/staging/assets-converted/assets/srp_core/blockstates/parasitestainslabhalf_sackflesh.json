@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "half=top,variant=sackflesh": {
+      "model": "srp_core:block/slabsackflesh_top"
+    }
+  }
+}

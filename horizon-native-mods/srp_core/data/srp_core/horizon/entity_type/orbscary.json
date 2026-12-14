@@ -1,0 +1,6 @@
+{
+  "item": "srp_core:spawn_orbscary",
+  "template": "minecraft:snowball",
+  "model": "srp_core:monster/orbscary",
+  "texture": "srp_core:entity/monster/orbscary"
+}

@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 21.0,
+    "minecraft:movement_speed": 0.2600000041723251,
+    "minecraft:attack_damage": 12.0
+  },
+  "model": "srp_core:monster/fersheep",
+  "texture": "srp_core:entity/monster/fersheep",
+  "sounds": {
+    "ambient": "srp_core:infectedsheep.growl",
+    "hurt": "srp_core:infectedsheep.hurt",
+    "death": "srp_core:infectedsheep.death"
+  }
+}

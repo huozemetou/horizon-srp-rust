@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:grass_block",
+  "properties": {
+    "hardness": 0.6
+  }
+}

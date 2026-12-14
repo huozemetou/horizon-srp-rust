@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=sackflesh": [
+      {
+        "model": "srp_core:block/parasitestain_sackflesh"
+      },
+      {
+        "model": "srp_core:block/parasitestain_sackflesh",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_sackflesh",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_sackflesh",
+        "y": 270
+      }
+    ]
+  }
+}

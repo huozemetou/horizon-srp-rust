@@ -1,0 +1,19 @@
+{
+  "properties": {},
+  "state_properties": {
+    "half": {
+      "type": "enum",
+      "values": [
+        "bottom",
+        "top"
+      ]
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "default"
+      ]
+    }
+  },
+  "template": "minecraft:stone_slab"
+}

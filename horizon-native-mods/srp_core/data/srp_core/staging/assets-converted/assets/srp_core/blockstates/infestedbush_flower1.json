@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=flower1": [
+      {
+        "model": "srp_core:block/infestedbush_flower1"
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_flower1",
+        "y": 270
+      }
+    ]
+  }
+}

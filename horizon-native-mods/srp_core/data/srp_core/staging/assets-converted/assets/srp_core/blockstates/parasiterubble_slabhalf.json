@@ -1,0 +1,62 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/slabbone_bottom"
+  },
+  "variants": {
+    "half=top,variant=flesh": {
+      "model": "srp_core:block/slabflesh_top"
+    },
+    "half=bottom,variant=flesh": {
+      "model": "srp_core:block/slabflesh_bottom"
+    },
+    "half=top,variant=bone": {
+      "model": "srp_core:block/slabbone_top"
+    },
+    "half=bottom,variant=bone": {
+      "model": "srp_core:block/slabbone_bottom"
+    },
+    "half=top,variant=stone": {
+      "model": "srp_core:block/slabstone_top"
+    },
+    "half=bottom,variant=stone": {
+      "model": "srp_core:block/slabstone_bottom"
+    },
+    "half=top,variant=stonedebris": {
+      "model": "srp_core:block/slabstonedebris_top"
+    },
+    "half=bottom,variant=stonedebris": {
+      "model": "srp_core:block/slabstonedebris_bottom"
+    },
+    "half=top,variant=wood": {
+      "model": "srp_core:block/slabwood_top"
+    },
+    "half=bottom,variant=wood": {
+      "model": "srp_core:block/slabwood_bottom"
+    },
+    "half=top,variant=bricks": {
+      "model": "srp_core:block/slabbricks_top"
+    },
+    "half=bottom,variant=bricks": {
+      "model": "srp_core:block/slabbricks_bottom"
+    },
+    "half=top,variant=metal": {
+      "model": "srp_core:block/slabmetal_top"
+    },
+    "half=bottom,variant=metal": {
+      "model": "srp_core:block/slabmetal_bottom"
+    },
+    "half=top,variant=obsidian": {
+      "model": "srp_core:block/slabobsidian_top"
+    },
+    "half=bottom,variant=obsidian": {
+      "model": "srp_core:block/slabobsidian_bottom"
+    },
+    "half=top,variant=fungus": {
+      "model": "srp_core:block/slabfungus_top"
+    },
+    "half=bottom,variant=fungus": {
+      "model": "srp_core:block/slabfungus_bottom"
+    }
+  }
+}

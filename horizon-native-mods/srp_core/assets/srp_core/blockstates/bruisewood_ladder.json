@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "srp_core:block/bruisewood_ladder"
+    },
+    "facing=east": {
+      "model": "srp_core:block/bruisewood_ladder",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "srp_core:block/bruisewood_ladder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "srp_core:block/bruisewood_ladder",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "srp_core:block/infested_pressure_plate_up"
+    },
+    "powered=true": {
+      "model": "srp_core:block/infested_pressure_plate_down"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "components": {
+    "minecraft:food": {
+      "can_always_eat": true,
+      "nutrition": 4,
+      "saturation": 0.4
+    }
+  },
+  "max_stack_size": 64,
+  "template": "minecraft:iron_nugget"
+}

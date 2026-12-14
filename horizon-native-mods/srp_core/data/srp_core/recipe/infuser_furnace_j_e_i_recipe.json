@@ -1,0 +1,43 @@
+{
+  "facts": [
+    "InfuserFurnaceJEIRecipe.java:28-31 wraps InfuserFurnaceRecipe.smeltIn/infuseIn -> ingredients, infusedOut/bottleOut -> outputs"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:infuserfurnacejeirecipe",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "<smeltIn.getMatchingStacks()>",
+      "reference": "InfuserFurnaceJEIRecipe.java:28",
+      "role": "input_list"
+    },
+    {
+      "count": 1,
+      "id": "<infuseIn.getMatchingStacks()>",
+      "reference": "InfuserFurnaceJEIRecipe.java:29",
+      "role": "input_list"
+    }
+  ],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "JEI IRecipeWrapper over InfuserFurnaceRecipe",
+  "registered_count": 1,
+  "result": [
+    {
+      "count": 1,
+      "id": "<infusedOut>",
+      "reference": "InfuserFurnaceJEIRecipe.java:30",
+      "role": "output"
+    },
+    {
+      "count": 1,
+      "id": "<bottleOut>",
+      "reference": "InfuserFurnaceJEIRecipe.java:30",
+      "role": "output"
+    }
+  ],
+  "source": "/compatibility/jei/InfuserFurnaceJEIRecipe.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "JEI wrapper is display-only, not a crafting recipe kind."
+}

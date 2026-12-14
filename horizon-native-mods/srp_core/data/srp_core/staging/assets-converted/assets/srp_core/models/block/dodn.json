@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "particle": "srp_core:block/dodn_down",
+    "down": "srp_core:block/dodn_down",
+    "up": "srp_core:block/dodn_up",
+    "east": "srp_core:block/dodn_side",
+    "west": "srp_core:block/dodn_side",
+    "north": "srp_core:block/dodn_side",
+    "south": "srp_core:block/dodn_side"
+  }
+}

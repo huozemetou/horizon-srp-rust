@@ -1,0 +1,23 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/infestedtrunk"
+  },
+  "variants": {
+    "axis=x": {
+      "model": "srp_core:block/infestedtrunk",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "srp_core:block/infestedtrunk"
+    },
+    "axis=z": {
+      "model": "srp_core:block/infestedtrunk",
+      "x": 90
+    },
+    "axis=none": {
+      "model": "srp_core:block/infestedtrunk"
+    }
+  }
+}

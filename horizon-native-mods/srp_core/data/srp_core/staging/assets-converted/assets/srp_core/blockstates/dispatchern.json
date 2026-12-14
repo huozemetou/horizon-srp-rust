@@ -1,0 +1,11 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/dodn"
+  },
+  "variants": {
+    "": {
+      "model": "srp_core:block/dodn"
+    }
+  }
+}

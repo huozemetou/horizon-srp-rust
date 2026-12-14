@@ -1,0 +1,11 @@
+{
+  "properties": {
+    "explosion_resistance": 7.5,
+    "hardness": 1.5,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:oak_planks"
+  },
+  "template": "minecraft:red_terracotta"
+}

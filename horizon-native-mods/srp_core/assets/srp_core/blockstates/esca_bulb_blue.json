@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "srp_core:block/esca_bulb_blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ingredients": [
+    "srp_core:cooked_flesh"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:cooked_flesh_planks"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

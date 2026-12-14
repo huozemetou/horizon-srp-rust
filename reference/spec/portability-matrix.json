@@ -1,0 +1,43 @@
+{
+  "schema": "srp-horizon-portability/1",
+  "engine": "Horizon (Minecraft Java 26.3, Rust rewrite), horizon-dd67b76 docs/modding + crates/horizon-mod-vocab",
+  "statuses": {
+    "supported": "A documented API or data file accepts this field directly.",
+    "partial": "A related API exists but needs conversion, approximation, or the native route.",
+    "engine-blocked": "No mod-facing surface found; would require engine changes or is impossible."
+  },
+  "fields": [
+    {"field":"entity.id","status":"supported","consumer":"data/<ns>/horizon/entity_type/<name>.json; Registrar::declare_general_entity","note":"1.12.2 namespace srparasites can be owned via manifest namespaces=[srparasites]."},
+    {"field":"entity.category/tier","status":"partial","consumer":"entity tags + GeneralTypesRegistrar category","note":"No 1:1 SRP tier taxonomy; map package-derived category to tags, tier unrecovered."},
+    {"field":"registry_attributes.health","status":"supported","consumer":"entity_type JSON attributes map: minecraft:max_health","note":"Docs show {template, attributes:{minecraft:max_health:40.0}}."},
+    {"field":"registry_attributes.movement_speed","status":"supported","consumer":"entity_type JSON attributes map: minecraft:movement_speed"},
+    {"field":"registry_attributes.attack_damage","status":"supported","consumer":"entity_type JSON minecraft:attribute_modifiers with type minecraft:attack_damage"},
+    {"field":"registry_attributes.armor","status":"partial","consumer":"entity_type JSON attributes / attribute_modifiers","note":"Vanilla attribute name exists; no SRP-specific modifier semantics documented."},
+    {"field":"registry_attributes.follow_range","status":"partial","consumer":"entity_type JSON attributes","note":"No doc example; verify against 26.3 attribute registry."},
+    {"field":"registry_attributes.knockback_resistance","status":"partial","consumer":"entity_type JSON attributes","note":"No doc example; verify against 26.3 attribute registry."},
+    {"field":"registry_attributes.size","status":"supported","consumer":"Registrar::declare_general_entity(path, category, width, height, ...) or entity size fields","note":"SRP setSize(w,h) maps directly."},
+    {"field":"spawn_rules.dimension","status":"partial","consumer":"spawn placement rule + world/dimension data","note":"SRP integer dimension 0 = overworld; map to dimension-scoped spawn config."},
+    {"field":"spawn_rules.biome","status":"partial","consumer":"Registrar::declare_spawn_placement + block tag spawnable_on / biome tags"},
+    {"field":"spawn_rules.weight/group","status":"partial","consumer":"mob_spawn_* hooks and engine spawner","note":"Hook API accepts/denies spawns; SRP config weights need translation."},
+    {"field":"spawn_rules.light","status":"supported","consumer":"mod_api::SpawnPlacementRule.light (Any/Dark/Bright)","note":"SRP light value unrecovered; placement API exists."},
+    {"field":"ai_goals (list of Java goal classes)","status":"partial","consumer":"GoalRegistrar via #[mod_api::horizon_part] EntityPart::register_goals","note":"Native-only; r.entity_part absent from wasm. Java goal classes must be reimplemented; docs show priorities/flags."},
+    {"field":"attacks.melee_damage","status":"supported","consumer":"entity_type attack_damage attribute + damage hooks"},
+    {"field":"attacks.projectile_classes","status":"partial","consumer":"data/<ns>/horizon/entity_type/<name>.json template minecraft:snowball + host.spawn_projectile_from_rotation","note":"Only vanilla-template thrown item projectiles with item/damage; custom flight/hit logic unavailable."},
+    {"field":"blocks.id/template_material","status":"supported","consumer":"data/<ns>/horizon/block/*.json or BlocksEvent + Block::new(id, template)"},
+    {"field":"blocks.hardness/resistance/light","status":"supported","consumer":"block JSON / Block record overrides","note":"1.12.2 float hardness/resistance and light level convert directly."},
+    {"field":"blocks.sound","status":"partial","consumer":"block sound fields / block-hit-sounds hooks","note":"SRP SoundType constants and custom SRPSoundTypes need remap to 26.3 sound events."},
+    {"field":"blocks.harvest_level/tool","status":"partial","consumer":"block tags + tool data; native hooks for behavior","note":"0 recovered harvest levels; re-derive from Java class interfaces."},
+    {"field":"items.id/stack_size","status":"supported","consumer":"data/<ns>/horizon/item/*.json or ItemsEvent + Item::new(id, template)"},
+    {"field":"items.tool/harvest_level","status":"partial","consumer":"item tool data / builtin item ingredient predicates"},
+    {"field":"recipes","status":"partial","consumer":"data/<ns>/horizon/recipe/*.json; recipe hooks (crafting-recipe-kinds, recipe-filters)"},
+    {"field":"loot","status":"partial","consumer":"data/<ns>/horizon/loot tables; death-loot-context/loot-functions hooks","note":"SRP config semicolon strings (item;weight;count;flag) must be normalized."},
+    {"field":"advancements","status":"partial","consumer":"data/<ns>/advancement/*.json; advancement-progress hooks","note":"Triggers are Java event listeners; IDs/criteria recovered, triggers not."},
+    {"field":"structures","status":"partial","consumer":"Horizon structure data / structure NBT loader","note":"1.12.2 NBT must be converted; block IDs remapped."},
+    {"field":"textures/models/blockstates","status":"supported","consumer":"assets/<ns>/textures, models, blockstates; cargo horizon-mod use-jar for assets only","note":"Java jar reference provides assets/data, never Java behavior."},
+    {"field":"animations (code-driven 1.12.2)","status":"partial","consumer":"assets/<ns>/neoforge/animations/entity/*.json + RenderAssets::animation + KeyframeAnimation","note":"NeoForge-format keyframe JSON only; re-author SRP rotations."},
+    {"field":"sounds (930 ogg, 432 events)","status":"partial","consumer":"assets/<ns>/sounds + sounds.json","note":"OGG files reusable subject to license; event schema conversion required."},
+    {"field":"boss bars (per-entity)","status":"partial","consumer":"ServerHost::create_boss_bar / BossBarRef","note":"Custom boss events only; mob/raid bars are not custom events."},
+    {"field":"GUIs (bestiary, config screens)","status":"engine-blocked","consumer":"data/<ns>/horizon/menu/*.json + MenuPart slot rules; native mixin/bridge for drawing","note":"No mod-facing custom screen/widget API; only container slots and vanilla screen open/close."},
+    {"field":"config .cfg runtime values","status":"partial","consumer":"SRPConfig* fields -> Horizon config data/attachments","note":"Runtime config values not in jar; only Java defaults recovered."}
+  ]
+}

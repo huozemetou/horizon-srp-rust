@@ -1,0 +1,11 @@
+BlockParasiteLoot$EnumType
+BlockParasiteLoot
+ContainerParasiteLoot$1
+ContainerParasiteLoot
+GuiParasiteLoot$1
+GuiParasiteLoot$Bubble
+GuiParasiteLoot
+LootHooks$DropSpec
+LootHooks$Mode
+LootHooks
+TileEntityParasiteLoot

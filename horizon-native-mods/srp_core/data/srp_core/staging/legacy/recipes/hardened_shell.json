@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["SS", "SS"], "key": {"S": "srp_core:hardened_shell_fragment"}, "result": {"id": "srp_core:hardened_parasite_shell", "count": 1}}

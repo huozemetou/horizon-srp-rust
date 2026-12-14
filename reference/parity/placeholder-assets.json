@@ -1,0 +1,138 @@
+{
+  "kind": "placeholder-assets",
+  "note": "Reference source missing (not in SRP jar). Files are valid declared placeholders, NOT original SRP assets.",
+  "sound_placeholders": {
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/ada_burrower_death.ogg": {
+      "ogg_path": "assets/srp_core/sounds/ada_burrower_death.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/ada_burrower_hurt_1.ogg": {
+      "ogg_path": "assets/srp_core/sounds/ada_burrower_hurt_1.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/ada_burrower_hurt_2.ogg": {
+      "ogg_path": "assets/srp_core/sounds/ada_burrower_hurt_2.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/ada_burrower_hurt_3.ogg": {
+      "ogg_path": "assets/srp_core/sounds/ada_burrower_hurt_3.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/ada_burrower_living_1.ogg": {
+      "ogg_path": "assets/srp_core/sounds/ada_burrower_living_1.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/ada_burrower_living_2.ogg": {
+      "ogg_path": "assets/srp_core/sounds/ada_burrower_living_2.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/ada_burrower_living_3.ogg": {
+      "ogg_path": "assets/srp_core/sounds/ada_burrower_living_3.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/ada_burrower_living_4.ogg": {
+      "ogg_path": "assets/srp_core/sounds/ada_burrower_living_4.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/misc/vector_removed.ogg": {
+      "ogg_path": "assets/srp_core/sounds/misc/vector_removed.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/mob/derived/draconite/death.ogg": {
+      "ogg_path": "assets/srp_core/sounds/mob/derived/draconite/death.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/music/well_meet_again.ogg": {
+      "ogg_path": "assets/srp_core/sounds/music/well_meet_again.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/prim_burrower_death.ogg": {
+      "ogg_path": "assets/srp_core/sounds/prim_burrower_death.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/prim_burrower_hurt_1.ogg": {
+      "ogg_path": "assets/srp_core/sounds/prim_burrower_hurt_1.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/prim_burrower_hurt_2.ogg": {
+      "ogg_path": "assets/srp_core/sounds/prim_burrower_hurt_2.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/prim_burrower_hurt_3.ogg": {
+      "ogg_path": "assets/srp_core/sounds/prim_burrower_hurt_3.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/prim_burrower_living_1.ogg": {
+      "ogg_path": "assets/srp_core/sounds/prim_burrower_living_1.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/prim_burrower_living_2.ogg": {
+      "ogg_path": "assets/srp_core/sounds/prim_burrower_living_2.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/prim_burrower_living_3.ogg": {
+      "ogg_path": "assets/srp_core/sounds/prim_burrower_living_3.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/prim_tozoon_death.ogg": {
+      "ogg_path": "assets/srp_core/sounds/prim_tozoon_death.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/worm_carrier_death.ogg": {
+      "ogg_path": "assets/srp_core/sounds/worm_carrier_death.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/worm_carrier_hurt_1.ogg": {
+      "ogg_path": "assets/srp_core/sounds/worm_carrier_hurt_1.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/worm_carrier_hurt_2.ogg": {
+      "ogg_path": "assets/srp_core/sounds/worm_carrier_hurt_2.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/worm_carrier_hurt_3.ogg": {
+      "ogg_path": "assets/srp_core/sounds/worm_carrier_hurt_3.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/worm_carrier_living_1.ogg": {
+      "ogg_path": "assets/srp_core/sounds/worm_carrier_living_1.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/worm_carrier_living_2.ogg": {
+      "ogg_path": "assets/srp_core/sounds/worm_carrier_living_2.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    },
+    "horizon-native-mods/srp_core/assets/srp_core/sounds/worm_carrier_living_3.ogg": {
+      "ogg_path": "assets/srp_core/sounds/worm_carrier_living_3.ogg",
+      "reason": "missing_in_jar",
+      "placeholder": "copy of misc/mob_silence.ogg (valid silent OGG)"
+    }
+  },
+  "model_placeholders": {},
+  "texture_placeholders": {}
+}

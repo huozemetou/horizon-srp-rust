@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/half_slab",
+  "textures": {
+    "particle": "srp_core:block/hivestone_debris_side",
+    "bottom": "srp_core:block/hivestone_debris",
+    "top": "srp_core:block/hivestone_debris",
+    "side": "srp_core:block/hivestone_debris_side"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=two": [
+      {
+        "model": "srp_core:block/web_two"
+      },
+      {
+        "model": "srp_core:block/web_two",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/web_two",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/web_two",
+        "y": 270
+      }
+    ]
+  }
+}

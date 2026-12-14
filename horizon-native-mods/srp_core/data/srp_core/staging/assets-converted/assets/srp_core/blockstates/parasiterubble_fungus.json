@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=fungus": [
+      {
+        "model": "srp_core:block/parasiterubble_fungus"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_fungus",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_fungus",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_fungus",
+        "y": 270
+      }
+    ]
+  }
+}

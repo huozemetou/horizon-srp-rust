@@ -1,0 +1,144 @@
+entity.srparasites.abo_bodies.name	Many Bodies
+entity.srparasites.abo_head.name	Giant Head
+entity.srparasites.ada_arachnida.name	Adapted Arachnida
+entity.srparasites.ada_bolster.name	Adapted Bolster
+entity.srparasites.ada_burrower.name	Adapted Burrower
+entity.srparasites.ada_devourer.name	Adapted Devourer
+entity.srparasites.ada_longarms.name	Adapted Longarms
+entity.srparasites.ada_manducater.name	Adapted Manducater
+entity.srparasites.ada_reeker.name	Adapted Reeker
+entity.srparasites.ada_summoner.name	Adapted Summoner
+entity.srparasites.ada_tozoon.name	Adapted Tozoon
+entity.srparasites.ada_vermin.name	Adapted Vermin
+entity.srparasites.ada_viscera.name	Adapted Viscera
+entity.srparasites.ada_yelloweye.name	Adapted Yelloweye
+entity.srparasites.airscrew.name	Airscrew
+entity.srparasites.anc_dreadnaut.name	Ancient Dreadnaut
+entity.srparasites.anc_dreadnaut_ten.name	Ancient Dreadnaut Tendril
+entity.srparasites.anc_overlord.name	Ancient Overlord
+entity.srparasites.anc_pod.name	Pod
+entity.srparasites.architect.name	Architect
+entity.srparasites.beckon_si.name	Beckon Stage I
+entity.srparasites.beckon_sii.name	Beckon Stage II
+entity.srparasites.beckon_siii.name	Beckon Stage III
+entity.srparasites.beckon_siv.name	Beckon Stage IV
+entity.srparasites.beckon_sv.name	Beckon Stage V
+entity.srparasites.biomass.name	Biomass
+entity.srparasites.bogle.name	Bogle
+entity.srparasites.bomb.name	Parasitic Bomb
+entity.srparasites.bomber_heavy.name	Heavy Bomber
+entity.srparasites.bomber_light.name	Light Bomber
+entity.srparasites.buglin.name	Buglin
+entity.srparasites.carrier_colony.name	Colony Carrier
+entity.srparasites.carrier_flying.name	Flying Carrier
+entity.srparasites.carrier_heavy.name	Heavy Carrier
+entity.srparasites.carrier_light.name	Light Carrier
+entity.srparasites.carrier_worm.name	Worm Carrier
+entity.srparasites.cloudtoxic.name	Toxic gas
+entity.srparasites.crux.name	Crux
+entity.srparasites.crux_incomplete.name	Incomplete Crux
+entity.srparasites.dispatcher_si.name	Dispatcher Stage I
+entity.srparasites.dispatcher_sii.name	Dispatcher Stage II
+entity.srparasites.dispatcher_siii.name	Dispatcher Stage III
+entity.srparasites.dispatcher_siv.name	Dispatcher Stage IV
+entity.srparasites.dispatcherten.name	Dispatcher Tentacle
+entity.srparasites.done.name	Dredge
+entity.srparasites.draconite.name	§9Draconite
+entity.srparasites.dredge.name	Dredge
+entity.srparasites.fer_bear.name	Feral Bear
+entity.srparasites.fer_cow.name	Feral Cow
+entity.srparasites.fer_enderman.name	Feral Enderman
+entity.srparasites.fer_horse.name	Feral Horse
+entity.srparasites.fer_human.name	Feral Human
+entity.srparasites.fer_pig.name	Feral Pig
+entity.srparasites.fer_sheep.name	Feral Sheep
+entity.srparasites.fer_villager.name	Feral Villager
+entity.srparasites.fer_wolf.name	Feral Wolf
+entity.srparasites.gnat.name	Gnat
+entity.srparasites.gore.name	Gore
+entity.srparasites.grunt.name	Grunt
+entity.srparasites.haunter.name	Haunter
+entity.srparasites.heed.name	Heed
+entity.srparasites.hi_blaze.name	Hijacked Blaze
+entity.srparasites.hi_golem.name	Hijacked Golem
+entity.srparasites.hi_skeleton.name	Hijacked Skeleton
+entity.srparasites.host.name	Host
+entity.srparasites.hostii.name	Herd
+entity.srparasites.incompleteform_medium.name	Incomplete Form
+entity.srparasites.incompleteform_small.name	Incomplete Form
+entity.srparasites.kirin.name	§9Kirin
+entity.srparasites.kyphosis.name	Kyphosis
+entity.srparasites.lice.name	Lice
+entity.srparasites.mangler.name	Mangler
+entity.srparasites.mar_bear.name	Assimara Bear
+entity.srparasites.mar_cow.name	Assimara Cow
+entity.srparasites.mar_enderman.name	Assimara Enderman
+entity.srparasites.mar_human.name	Assimara Human
+entity.srparasites.mar_sheep.name	Assimara Sheep
+entity.srparasites.mar_villager.name	Assimara Villager
+entity.srparasites.marauder.name	Marauder
+entity.srparasites.meteor.name	Hive Satellite
+entity.srparasites.monarch.name	Monarch
+entity.srparasites.movingflesh.name	Moving Flesh
+entity.srparasites.nametag.ricardo	ricardo
+entity.srparasites.orbboom.name	Shockwave
+entity.srparasites.orbscary.name	Scorb
+entity.srparasites.orbvoid.name	Void orb
+entity.srparasites.overseer.name	Overseer
+entity.srparasites.pri_arachnida.name	Primitive Arachnida
+entity.srparasites.pri_bolster.name	Primitive Bolster
+entity.srparasites.pri_burrower.name	Primitive Burrower
+entity.srparasites.pri_devourer.name	Primitive Devourer
+entity.srparasites.pri_longarms.name	Primitive Longarms
+entity.srparasites.pri_manducater.name	Primitive Manducater
+entity.srparasites.pri_reeker.name	Primitive Reeker
+entity.srparasites.pri_summoner.name	Primitive Summoner
+entity.srparasites.pri_tozoon.name	Primitive Tozoon
+entity.srparasites.pri_vermin.name	Primitive Vermin
+entity.srparasites.pri_viscera.name	Primitive Viscera
+entity.srparasites.pri_yelloweye.name	Primitive Yelloweye
+entity.srparasites.remain.name	Remain
+entity.srparasites.rooter_si.name	Rooter Stage I
+entity.srparasites.rooter_sii.name	Rooter Stage II
+entity.srparasites.rooter_siii.name	Rooter Stage III
+entity.srparasites.rooter_siv.name	Rooter Stage IV
+entity.srparasites.rooterball.name	Rootmass Cyst
+entity.srparasites.rupter.name	Rupter
+entity.srparasites.scent.name	Scent
+entity.srparasites.seeker.name	Seeker
+entity.srparasites.seizer.name	Seizer
+entity.srparasites.sentry.name	Sentry
+entity.srparasites.sim_adventurer.name	Assimilated Adventurer
+entity.srparasites.sim_adventurerhead.name	Walking Head
+entity.srparasites.sim_bear.name	Assimilated Bear
+entity.srparasites.sim_bigspider.name	Assimilated Big Spider
+entity.srparasites.sim_cow.name	Assimilated Cow
+entity.srparasites.sim_cowhead.name	Walking Head
+entity.srparasites.sim_dragone.name	Assimilated Ender Dragon
+entity.srparasites.sim_dragonehead.name	Walking Head
+entity.srparasites.sim_dragonhead.name	Walking Dragon Head
+entity.srparasites.sim_enderman.name	Assimilated Enderman
+entity.srparasites.sim_endermanhead.name	Walking Head
+entity.srparasites.sim_horse.name	Assimilated Horse
+entity.srparasites.sim_horsehead.name	Walking Head
+entity.srparasites.sim_human.name	Assimilated Human
+entity.srparasites.sim_humanhead.name	Walking Head
+entity.srparasites.sim_pig.name	Assimilated Pig
+entity.srparasites.sim_pighead.name	Walking Head
+entity.srparasites.sim_sheep.name	Assimilated Sheep
+entity.srparasites.sim_sheephead.name	Walking Head
+entity.srparasites.sim_squid.name	Assimilated Squid
+entity.srparasites.sim_villager.name	Assimilated Villager
+entity.srparasites.sim_villagerhead.name	Walking Head
+entity.srparasites.sim_wolf.name	Assimilated Wolf
+entity.srparasites.sim_wolfhead.name	Walking Head
+entity.srparasites.succor.name	Succor
+entity.srparasites.tendril.name	Tendril
+entity.srparasites.thrall.name	Thrall
+entity.srparasites.vigilante.name	Vigilante
+entity.srparasites.warden.name	Warden
+entity.srparasites.wave.name	Wave
+entity.srparasites.waveshock.name	Wave
+entity.srparasites.worker.name	Worker
+entity.srparasites.worm.name	Worm
+entity.srparasites.wraith.name	Wraith

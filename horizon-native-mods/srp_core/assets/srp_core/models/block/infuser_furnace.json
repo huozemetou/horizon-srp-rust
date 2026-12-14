@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "srp_core:block/infuser_furnace_side",
+    "up": "srp_core:block/infuser_furnace_top",
+    "down": "srp_core:block/infuser_furnace_bottom",
+    "north": "srp_core:block/infuser_furnace_front",
+    "south": "srp_core:block/infuser_furnace_side",
+    "west": "srp_core:block/infuser_furnace_side",
+    "east": "srp_core:block/infuser_furnace_side"
+  }
+}

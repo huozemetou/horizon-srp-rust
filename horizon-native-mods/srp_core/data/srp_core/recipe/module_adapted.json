@@ -1,0 +1,19 @@
+{
+  "key": {
+    "A": "srp_core:ada_bolster_drop",
+    "B": "srp_core:ada_devourer_drop",
+    "C": "srp_core:ada_arachnida_drop",
+    "D": "srp_core:ada_longarms_drop",
+    "M": "srp_core:module_base"
+  },
+  "pattern": [
+    " A ",
+    "BMC",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_adapted"
+  },
+  "type": "minecraft:crafting_shaped"
+}

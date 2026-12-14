@@ -1,0 +1,68 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "minecraft:block/cross"
+  },
+  "variants": {
+    "stage=stage0_ts": {
+      "textures": {
+        "cross": "srp_core:block/stage0_ts"
+      },
+      "model": "srp_core:block/thornshade_stage0_ts"
+    },
+    "stage=stage0_ts_snow": {
+      "textures": {
+        "cross": "srp_core:block/stage0_ts_snow"
+      },
+      "model": "srp_core:block/thornshade_stage0_ts_snow"
+    },
+    "stage=stage1_ts": {
+      "textures": {
+        "cross": "srp_core:block/stage1_ts"
+      },
+      "model": "srp_core:block/thornshade_stage1_ts"
+    },
+    "stage=stage1_ts_snow": {
+      "textures": {
+        "cross": "srp_core:block/stage1_ts_snow"
+      },
+      "model": "srp_core:block/thornshade_stage1_ts_snow"
+    },
+    "stage=stage2_ts": {
+      "textures": {
+        "cross": "srp_core:block/stage2_ts"
+      },
+      "model": "srp_core:block/thornshade_stage2_ts"
+    },
+    "stage=stage2_ts_snow": {
+      "textures": {
+        "cross": "srp_core:block/stage2_ts_snow"
+      },
+      "model": "srp_core:block/thornshade_stage2_ts_snow"
+    },
+    "stage=stage2_ts_noberry": {
+      "textures": {
+        "cross": "srp_core:block/stage2_ts_noberry"
+      },
+      "model": "srp_core:block/thornshade_stage2_ts_noberry"
+    },
+    "stage=stage2_ts_noberry_snow": {
+      "textures": {
+        "cross": "srp_core:block/stage2_ts_noberry_snow"
+      },
+      "model": "srp_core:block/thornshade_stage2_ts_noberry_snow"
+    },
+    "stage=dead_ts": {
+      "textures": {
+        "cross": "srp_core:block/dead_ts"
+      },
+      "model": "srp_core:block/thornshade_dead_ts"
+    },
+    "stage=dead_ts_snow": {
+      "textures": {
+        "cross": "srp_core:block/dead_ts_snow"
+      },
+      "model": "srp_core:block/thornshade_dead_ts_snow"
+    }
+  }
+}

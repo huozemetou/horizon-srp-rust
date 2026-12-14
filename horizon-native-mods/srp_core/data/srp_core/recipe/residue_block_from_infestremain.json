@@ -1,0 +1,14 @@
+{
+  "key": {
+    "#": "srp_core:infestremain"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:residue_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

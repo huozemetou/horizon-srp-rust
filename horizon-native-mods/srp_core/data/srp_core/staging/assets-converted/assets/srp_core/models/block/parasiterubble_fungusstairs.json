@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "srp_core:block/assimilated_fungus",
+    "top": "srp_core:block/assimilated_fungus",
+    "side": "srp_core:block/assimilated_fungus"
+  }
+}

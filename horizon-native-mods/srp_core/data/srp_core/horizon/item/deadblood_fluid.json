@@ -1,0 +1,10 @@
+{
+  "components": {
+    "minecraft:consumable": {
+      "animation": "drink",
+      "consume_seconds": 1.6
+    }
+  },
+  "max_stack_size": 64,
+  "template": "minecraft:potion"
+}

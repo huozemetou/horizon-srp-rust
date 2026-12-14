@@ -1,0 +1,108 @@
+{
+  "generator": "tools/recover_advancements.py",
+  "icon_variant_stand_ins": [
+    {
+      "advancement": "kill_beckon_s1",
+      "used": "srp_core:parasitebush_bine",
+      "wanted": "srp_core:parasitebush"
+    },
+    {
+      "advancement": "kill_beckon_s2",
+      "used": "srp_core:infestedbush_arc",
+      "wanted": "srp_core:infestedbush"
+    },
+    {
+      "advancement": "kill_beckon_s3",
+      "used": "srp_core:infestedbush_arc",
+      "wanted": "srp_core:infestedbush"
+    },
+    {
+      "advancement": "kill_beckon_s4",
+      "used": "srp_core:infestedbush_arc",
+      "wanted": "srp_core:infestedbush"
+    },
+    {
+      "advancement": "kill_dispatcher_s1",
+      "used": "srp_core:parasitebush_bine",
+      "wanted": "srp_core:parasitebush"
+    },
+    {
+      "advancement": "kill_dispatcher_s2",
+      "used": "srp_core:parasitesapling_consumed",
+      "wanted": "srp_core:parasitesapling"
+    },
+    {
+      "advancement": "kill_dispatcher_s3",
+      "used": "srp_core:parasitebush_bine",
+      "wanted": "srp_core:parasitebush"
+    }
+  ],
+  "landed": [
+    "assimilated_jack_o_lantern",
+    "brew_fear",
+    "columbus",
+    "controversial",
+    "cosmic_structural_failure",
+    "dark_days",
+    "fermented_arrogance",
+    "firmamentum_root",
+    "fog_nullifier",
+    "gothshroom_to_purple_dye",
+    "guerilla",
+    "hellfire_chemical_warfare",
+    "kill_adapted",
+    "kill_assimilated",
+    "kill_assimilated_head",
+    "kill_beckon_s1",
+    "kill_beckon_s2",
+    "kill_beckon_s3",
+    "kill_beckon_s4",
+    "kill_crude",
+    "kill_deterrent",
+    "kill_dispatcher_s1",
+    "kill_dispatcher_s2",
+    "kill_dispatcher_s3",
+    "kill_dispatcher_s4",
+    "kill_inborn",
+    "kill_primitive",
+    "kill_pure",
+    "kill_root",
+    "monument_root",
+    "peacekeeper",
+    "root",
+    "secret_root",
+    "sepeku",
+    "srp_field_guide",
+    "stolas",
+    "thornshade_self_destruct",
+    "tricked_me_did_you"
+  ],
+  "landed_count": 38,
+  "reference": "SRParasites 1.10.9 assets/srparasites/advancements",
+  "reference_count": 43,
+  "reward_recipes_dropped": [],
+  "schema": 1,
+  "skipped": [
+    {
+      "advancement": "cut_roots",
+      "reason": "spec-backed; gen_content.py owns it"
+    },
+    {
+      "advancement": "enemy_enemy",
+      "reason": "spec-backed; gen_content.py owns it"
+    },
+    {
+      "advancement": "hunt_season",
+      "reason": "spec-backed; gen_content.py owns it"
+    },
+    {
+      "advancement": "monument",
+      "reason": "spec-backed; gen_content.py owns it"
+    },
+    {
+      "advancement": "qliphoth_overload",
+      "reason": "spec-backed; gen_content.py owns it"
+    }
+  ],
+  "skipped_count": 5
+}

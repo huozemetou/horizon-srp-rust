@@ -1,0 +1,18 @@
+{
+  "key": {
+    "A": "srp_core:module_ancient",
+    "B": "srp_core:trophy_boom_orb",
+    "M": "srp_core:false_apple",
+    "N": "srp_core:trophy_void_orb"
+  },
+  "pattern": [
+    " N ",
+    "AMA",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_derived"
+  },
+  "type": "minecraft:crafting_shaped"
+}

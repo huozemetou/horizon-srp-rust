@@ -1,0 +1,22 @@
+{
+  "properties": {
+    "hardness": 0.0,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:slime_block"
+  },
+  "shapes": {
+    "default": [
+      [
+        0.1,
+        0.0,
+        0.1,
+        0.9,
+        0.9,
+        0.9
+      ]
+    ]
+  },
+  "template": "minecraft:stone"
+}

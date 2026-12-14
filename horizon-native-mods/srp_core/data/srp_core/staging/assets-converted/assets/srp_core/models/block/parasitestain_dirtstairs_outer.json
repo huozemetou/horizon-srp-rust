@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "srp_core:block/parasitestain_dirt",
+    "top": "srp_core:block/parasitestain_dirt",
+    "side": "srp_core:block/parasitestain_dirt"
+  }
+}

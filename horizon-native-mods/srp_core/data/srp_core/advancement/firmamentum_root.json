@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.srparasites.firmamentum_root.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:greek_fire"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.srparasites.firmamentum_root.title"
+    }
+  },
+  "parent": "srp_core:root"
+}

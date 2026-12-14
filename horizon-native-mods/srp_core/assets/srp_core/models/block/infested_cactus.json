@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cactus",
+  "textures": {
+    "particle": "srp_core:block/infested_cactus",
+    "side": "srp_core:block/infested_cactus",
+    "top": "srp_core:block/infested_cactus_top",
+    "bottom": "srp_core:block/infested_cactus_bottom"
+  }
+}

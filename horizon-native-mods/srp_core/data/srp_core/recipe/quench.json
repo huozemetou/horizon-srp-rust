@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": "minecraft:magma_cream",
+    "C": "minecraft:blaze_rod"
+  },
+  "pattern": [
+    " C ",
+    "CAC",
+    " C "
+  ],
+  "result": {
+    "count": 3,
+    "id": "srp_core:itemthrow"
+  },
+  "type": "minecraft:crafting_shaped"
+}

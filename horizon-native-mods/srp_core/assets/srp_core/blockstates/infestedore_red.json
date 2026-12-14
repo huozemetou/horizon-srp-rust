@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "variant=red": [
+      {
+        "model": "srp_core:block/infestedore_red"
+      },
+      {
+        "model": "srp_core:block/infestedore_red"
+      },
+      {
+        "model": "srp_core:block/infestedore_red"
+      },
+      {
+        "model": "srp_core:block/infestedore_red"
+      }
+    ]
+  }
+}

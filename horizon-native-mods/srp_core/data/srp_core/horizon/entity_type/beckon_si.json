@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 25.0,
+    "minecraft:movement_speed": 0.0,
+    "minecraft:attack_damage": 2.5
+  },
+  "model": "srp_core:monster/venkrol",
+  "texture": "srp_core:entity/monster/venkrol",
+  "sounds": {
+    "ambient": "srp_core:venkrolsi.growl",
+    "hurt": "srp_core:venkrolsi.hurt",
+    "death": "srp_core:venkrolsi.death"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "srp_core:block/flesh_planks",
+    "side": "srp_core:block/flesh_bookshelf"
+  }
+}

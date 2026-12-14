@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "srp_core:block/parasite_fog",
+    "down": "srp_core:block/parasite_fog",
+    "up": "srp_core:block/parasite_fog",
+    "east": "srp_core:block/parasite_fog",
+    "west": "srp_core:block/parasite_fog",
+    "north": "srp_core:block/parasite_fog",
+    "south": "srp_core:block/parasite_fog"
+  }
+}

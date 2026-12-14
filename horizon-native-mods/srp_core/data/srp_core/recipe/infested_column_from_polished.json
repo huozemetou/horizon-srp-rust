@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": "srp_core:infested_stone_polished"
+  },
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "result": {
+    "count": 2,
+    "id": "srp_core:infested_column"
+  },
+  "type": "minecraft:crafting_shaped"
+}

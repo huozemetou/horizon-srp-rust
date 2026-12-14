@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "build": {
+    "commit": "dd67b76ff23e28c6d8e21859df600d31572f81a0"
+  },
+  "loops": [
+    {
+      "name": "block_entities.tick",
+      "entry": "horizon_client::game::block_entity_ticks::Game<'_>::tick_block_entities",
+      "generic": "tick_block_entities_with",
+      "slot": "BlockEntityTickSlot",
+      "side": "server"
+    }
+  ]
+}

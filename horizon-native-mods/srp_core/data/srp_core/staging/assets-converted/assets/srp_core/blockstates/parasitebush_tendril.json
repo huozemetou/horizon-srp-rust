@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=tendril": [
+      {
+        "model": "srp_core:block/parasitebush_tendril"
+      },
+      {
+        "model": "srp_core:block/parasitebush_tendril",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitebush_tendril",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitebush_tendril",
+        "y": 270
+      }
+    ]
+  }
+}

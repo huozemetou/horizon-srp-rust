@@ -1,0 +1,17 @@
+{
+  "key": {
+    "M": "srp_core:module_base",
+    "X": "srp_core:living_core",
+    "Y": "srp_core:lurecomponent6"
+  },
+  "pattern": [
+    " X ",
+    "YMY",
+    " Y "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_preeminent"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "M": "srp_core:module_base",
+    "X": "srp_core:hijacked_drop",
+    "Y": "srp_core:bloody_iron_ingot"
+  },
+  "pattern": [
+    " X ",
+    "YMY",
+    " X "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_hijacked"
+  },
+  "type": "minecraft:crafting_shaped"
+}

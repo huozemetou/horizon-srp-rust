@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 150.0,
+    "minecraft:movement_speed": 0.2725,
+    "minecraft:attack_damage": 40.0
+  },
+  "model": "srp_core:monster/higolem",
+  "texture": "srp_core:entity/monster/higolem",
+  "sounds": {
+    "ambient": "srp_core:higolem.growl",
+    "hurt": "srp_core:higolem.hurt",
+    "death": "srp_core:higolem.death"
+  }
+}

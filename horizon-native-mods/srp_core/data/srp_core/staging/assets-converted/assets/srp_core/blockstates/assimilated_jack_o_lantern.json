@@ -1,0 +1,20 @@
+{
+  "forge_marker": 1,
+  "variants": {
+    "facing=north": {
+      "model": "srp_core:block/assimilated_jack_o_lantern"
+    },
+    "facing=east": {
+      "model": "srp_core:block/assimilated_jack_o_lantern",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "srp_core:block/assimilated_jack_o_lantern",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "srp_core:block/assimilated_jack_o_lantern",
+      "y": 270
+    }
+  }
+}

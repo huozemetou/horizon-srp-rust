@@ -1,0 +1,368 @@
+{
+  "blocks_count": 5532,
+  "bytes": 16679,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:meteor",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "flesh"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "spore"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "mud"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "stone"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "fungus"
+      }
+    },
+    {
+      "Name": "srparasites:infested_terracotta",
+      "Properties": {
+        "stage": "0"
+      }
+    },
+    {
+      "Name": "srparasites:cooked_flesh",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:hair_follicle_block",
+      "Properties": {
+        "axis": "z"
+      }
+    },
+    {
+      "Name": "minecraft:diamond_block",
+      "Properties": {}
+    },
+    {
+      "Name": "minecraft:iron_block",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitestainslabdouble",
+      "Properties": {
+        "half": "top",
+        "variant": "sflesh"
+      }
+    },
+    {
+      "Name": "srparasites:hair_follicle_block",
+      "Properties": {
+        "axis": "x"
+      }
+    },
+    {
+      "Name": "srparasites:hair_follicle_block",
+      "Properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "Name": "minecraft:gold_block",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "dirt"
+      }
+    },
+    {
+      "Name": "srparasites:dermoid_cyst",
+      "Properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "Name": "srparasites:dermoid_cyst",
+      "Properties": {
+        "facing": "west"
+      }
+    },
+    {
+      "Name": "minecraft:air",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "south",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestainslabhalf",
+      "Properties": {
+        "half": "bottom",
+        "variant": "spore"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubbleslabhalf",
+      "Properties": {
+        "half": "bottom",
+        "variant": "stone"
+      }
+    },
+    {
+      "Name": "srparasites:deadblood",
+      "Properties": {
+        "level": "0"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestainslabhalf",
+      "Properties": {
+        "half": "top",
+        "variant": "sflesh"
+      }
+    },
+    {
+      "Name": "srparasites:parasitemouth",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitestainslabhalf",
+      "Properties": {
+        "half": "bottom",
+        "variant": "sflesh"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "south",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble_metal_wall",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "variant": "cobblestone",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:alveoli",
+      "Properties": {
+        "active": "true",
+        "depleted": "false"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_flesh_wall",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "variant": "cobblestone",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "west",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:alveoli_growth",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "east",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "west",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:deadblood",
+      "Properties": {
+        "level": "1"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:lipoma_mass",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "north",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "minecraft:glass",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitestainslabhalf",
+      "Properties": {
+        "half": "top",
+        "variant": "spore"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:infested_terracotta_slab",
+      "Properties": {
+        "half": "bottom",
+        "variant": "default"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "east",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble_stonestairs",
+      "Properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "north",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble_stonestairs",
+      "Properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    }
+  ],
+  "size": [
+    43,
+    25,
+    43
+  ],
+  "source_path": "assets/srparasites/structures/meteor.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

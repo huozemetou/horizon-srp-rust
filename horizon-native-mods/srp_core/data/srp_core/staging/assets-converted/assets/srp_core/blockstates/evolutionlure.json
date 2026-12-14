@@ -1,0 +1,38 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/evolutionlure_one"
+  },
+  "variants": {
+    "variant=one": {
+      "model": "srp_core:block/evolutionlure_one"
+    },
+    "variant=two": {
+      "model": "srp_core:block/evolutionlure_two"
+    },
+    "variant=three": {
+      "model": "srp_core:block/evolutionlure_three"
+    },
+    "variant=four": {
+      "model": "srp_core:block/evolutionlure_four"
+    },
+    "variant=five": {
+      "model": "srp_core:block/evolutionlure_five"
+    },
+    "variant=six": {
+      "model": "srp_core:block/evolutionlure_six"
+    },
+    "variant=seven": {
+      "model": "srp_core:block/evolutionlure_seven"
+    },
+    "variant=eight": {
+      "model": "srp_core:block/evolutionlure_eight"
+    },
+    "variant=nine": {
+      "model": "srp_core:block/evolutionlure_nine"
+    },
+    "variant=ten": {
+      "model": "srp_core:block/evolutionlure_ten"
+    }
+  }
+}

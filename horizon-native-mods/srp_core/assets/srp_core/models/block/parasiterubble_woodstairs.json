@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "srp_core:block/consumed_wood",
+    "top": "srp_core:block/consumed_wood",
+    "side": "srp_core:block/consumed_wood_side"
+  }
+}

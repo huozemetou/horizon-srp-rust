@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 40.0,
+    "minecraft:movement_speed": 0.31234,
+    "minecraft:attack_damage": 12.0
+  },
+  "model": "srp_core:monster/noglaa",
+  "texture": "srp_core:entity/monster/noglaa",
+  "sounds": {
+    "ambient": "srp_core:anogla.growl",
+    "hurt": "srp_core:anogla.hurt",
+    "death": "srp_core:anogla.death"
+  }
+}

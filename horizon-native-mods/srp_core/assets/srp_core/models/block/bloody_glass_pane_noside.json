@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/glass_pane_noside",
+  "textures": {
+    "pane": "srp_core:block/bloody_glass",
+    "edge": "srp_core:block/bloody_glass_pane",
+    "particle": "srp_core:block/bloody_glass"
+  }
+}

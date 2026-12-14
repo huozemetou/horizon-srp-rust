@@ -1,0 +1,13 @@
+{
+  "key": {
+    "X": "srp_core:poland_skin_block"
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "count": 6,
+    "id": "srp_core:poland_skin_slab"
+  },
+  "type": "minecraft:crafting_shaped"
+}

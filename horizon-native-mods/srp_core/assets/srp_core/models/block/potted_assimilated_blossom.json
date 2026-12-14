@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "flowerpot": "srp_core:block/assimilated_flower_pot",
+    "dirt": "srp_core:block/infestedsand",
+    "plant": "srp_core:block/flowers/assimilated_blossom"
+  }
+}

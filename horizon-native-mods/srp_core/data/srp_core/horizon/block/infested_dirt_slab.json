@@ -1,0 +1,26 @@
+{
+  "properties": {
+    "explosion_resistance": 0.5,
+    "hardness": 0.5,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": true,
+    "sounds": "minecraft:slime_block"
+  },
+  "state_properties": {
+    "half": {
+      "type": "enum",
+      "values": [
+        "bottom",
+        "top"
+      ]
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "default"
+      ]
+    }
+  },
+  "template": "minecraft:dirt"
+}

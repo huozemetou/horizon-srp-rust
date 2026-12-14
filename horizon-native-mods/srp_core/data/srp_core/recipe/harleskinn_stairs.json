@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "srp_core:harleskinn_block"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:harleskinn_stairs"
+  },
+  "type": "minecraft:crafting_shaped"
+}

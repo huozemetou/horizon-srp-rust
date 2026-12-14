@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=small": [
+      {
+        "model": "srp_core:block/gore_ada_small"
+      },
+      {
+        "model": "srp_core:block/gore_ada_small",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/gore_ada_small",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/gore_ada_small",
+        "y": 270
+      }
+    ]
+  }
+}

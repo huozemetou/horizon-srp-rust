@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "variant=gol": [
+      {
+        "model": "srp_core:block/infestedore_gol"
+      },
+      {
+        "model": "srp_core:block/infestedore_gol"
+      },
+      {
+        "model": "srp_core:block/infestedore_gol"
+      },
+      {
+        "model": "srp_core:block/infestedore_gol"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "srp_core:block/stage2_ts_noberry_snow"
+  }
+}

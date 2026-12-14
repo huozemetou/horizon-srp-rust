@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 80.0,
+    "minecraft:movement_speed": 0.1,
+    "minecraft:attack_damage": 22.0
+  },
+  "model": "srp_core:monster/test",
+  "texture": "srp_core:entity/monster/test",
+  "sounds": {
+    "ambient": "srp_core:alafha.growl",
+    "hurt": "srp_core:alafha.hurt",
+    "death": "srp_core:alafha.death"
+  }
+}

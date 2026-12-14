@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.srparasites.sepeku.desc"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:bough"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.srparasites.sepeku.title"
+    }
+  },
+  "parent": "srp_core:fermented_arrogance"
+}

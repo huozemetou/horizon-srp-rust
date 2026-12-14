@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "kill_beckon_si": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:beckon_si"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_beckon_s1.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "data": 4,
+      "id": "srp_core:parasitebush_bine"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_beckon_s1.title"
+    }
+  },
+  "parent": "srp_core:monument_root"
+}

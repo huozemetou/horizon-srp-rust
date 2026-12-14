@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.dark_days.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:dark_days_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.dark_days.title"
+    }
+  },
+  "parent": "srp_core:stolas"
+}

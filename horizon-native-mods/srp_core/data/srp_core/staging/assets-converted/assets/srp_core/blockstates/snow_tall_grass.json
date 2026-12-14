@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "srp_core:block/snow_tall_grass"
+      },
+      {
+        "model": "srp_core:block/snow_tall_grass_1"
+      },
+      {
+        "model": "srp_core:block/snow_tall_grass_2"
+      },
+      {
+        "model": "srp_core:block/snow_tall_grass_3"
+      },
+      {
+        "model": "srp_core:block/snow_tall_grass_4"
+      }
+    ]
+  }
+}

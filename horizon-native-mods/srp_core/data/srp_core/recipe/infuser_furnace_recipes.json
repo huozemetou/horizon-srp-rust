@@ -1,0 +1,17 @@
+{
+  "facts": [
+    "InfuserFurnaceRecipes.java:18-20 add(recipe); :22-31 find(smelt, infuse)"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:infuserfurnacerecipes",
+  "ingredients": [],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "InfuserFurnaceRecipes static registry",
+  "registered_count": 9,
+  "result": [],
+  "source": "/recipes/InfuserFurnaceRecipes.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "Container of 9 InfuserFurnaceRecipe entries (see srpinfuserfurnacerecipeinit); no recipe of its own and no loadable infuser serializer."
+}

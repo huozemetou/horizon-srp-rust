@@ -1,0 +1,16 @@
+{
+  "group": "srp_pots",
+  "key": {
+    "S": "srp_core:infestedsand",
+    "W": "srp_core:infested_planks"
+  },
+  "pattern": [
+    "WSW",
+    " W "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:infested_pot"
+  },
+  "type": "minecraft:crafting_shaped"
+}

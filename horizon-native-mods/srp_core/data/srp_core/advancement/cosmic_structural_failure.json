@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "kill_kirin": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:kirin"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.srparasites.cosmic_structural_failure.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:cosmic_structural_failure_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.srparasites.cosmic_structural_failure.title"
+    }
+  },
+  "parent": "srp_core:kill_deterrent"
+}

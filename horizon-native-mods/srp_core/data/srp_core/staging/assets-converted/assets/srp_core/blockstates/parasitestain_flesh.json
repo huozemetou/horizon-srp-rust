@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=flesh": [
+      {
+        "model": "srp_core:block/parasitestain_flesh"
+      },
+      {
+        "model": "srp_core:block/parasitestain_flesh",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_flesh",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_flesh",
+        "y": 270
+      }
+    ]
+  }
+}

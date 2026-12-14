@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.stolas.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:potion_stolas_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.stolas.title"
+    }
+  },
+  "parent": "srp_core:columbus"
+}

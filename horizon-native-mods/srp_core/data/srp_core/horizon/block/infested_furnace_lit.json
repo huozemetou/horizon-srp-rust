@@ -1,0 +1,33 @@
+{
+  "properties": {
+    "hardness": 3.5,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": true,
+    "sounds": "minecraft:stone"
+  },
+  "state_light": {
+    "default": 0,
+    "properties": [
+      "lit"
+    ],
+    "values": {
+      "true": 14
+    }
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "east",
+        "north",
+        "south",
+        "west"
+      ]
+    },
+    "lit": {
+      "type": "boolean"
+    }
+  },
+  "template": "minecraft:stone"
+}

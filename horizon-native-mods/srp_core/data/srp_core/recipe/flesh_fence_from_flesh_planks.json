@@ -1,0 +1,15 @@
+{
+  "key": {
+    "S": "minecraft:stick",
+    "X": "srp_core:flesh_planks"
+  },
+  "pattern": [
+    "XSX",
+    "XSX"
+  ],
+  "result": {
+    "count": 3,
+    "id": "srp_core:flesh_fence"
+  },
+  "type": "minecraft:crafting_shaped"
+}

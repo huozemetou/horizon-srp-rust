@@ -1,0 +1,8 @@
+{
+  "properties": {
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": true
+  },
+  "template": "minecraft:stone_stairs"
+}

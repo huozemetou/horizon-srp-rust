@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=top,variant=sflesh": {
+      "model": "srp_core:block/slabsflesh_top"
+    },
+    "half=bottom,variant=sflesh": {
+      "model": "srp_core:block/slabsflesh_bottom"
+    }
+  }
+}

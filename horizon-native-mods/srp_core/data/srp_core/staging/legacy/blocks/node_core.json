@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:beacon",
+  "properties": {
+    "hardness": 5.0,
+    "light": 10
+  }
+}

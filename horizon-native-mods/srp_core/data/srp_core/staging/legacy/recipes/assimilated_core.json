@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "srp_core:adaptation_core",
+    "srp_core:parasitic_essence",
+    "srp_core:infected_flesh"
+  ],
+  "result": {
+    "id": "srp_core:assimilated_core",
+    "count": 1
+  }
+}

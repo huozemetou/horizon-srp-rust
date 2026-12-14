@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=obsidian": [
+      {
+        "model": "srp_core:block/parasiterubble_obsidian"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_obsidian",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_obsidian",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_obsidian",
+        "y": 270
+      }
+    ]
+  }
+}

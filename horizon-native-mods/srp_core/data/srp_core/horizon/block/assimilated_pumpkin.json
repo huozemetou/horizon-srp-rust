@@ -1,0 +1,22 @@
+{
+  "properties": {
+    "explosion_resistance": 10.0,
+    "hardness": 1.0,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:oak_planks"
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "east",
+        "north",
+        "south",
+        "west"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

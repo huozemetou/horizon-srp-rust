@@ -1,0 +1,23 @@
+{
+  "properties": {
+    "explosion_resistance": 10.0,
+    "hardness": 0.0,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:stone"
+  },
+  "shapes": {
+    "default": [
+      [
+        0.3125,
+        0.0,
+        0.3125,
+        0.6875,
+        0.375,
+        0.6875
+      ]
+    ]
+  },
+  "template": "minecraft:stone"
+}

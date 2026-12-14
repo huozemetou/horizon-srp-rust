@@ -1,0 +1,19 @@
+{
+  "key": {
+    "A": "srp_core:module_inborn",
+    "B": "srp_core:module_assimara",
+    "C": "srp_core:module_hijacked",
+    "X": "minecraft:iron_ingot",
+    "Y": "srp_core:organ_synth"
+  },
+  "pattern": [
+    "XYX",
+    "ABC",
+    "XYX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_desmoid"
+  },
+  "type": "minecraft:crafting_shaped"
+}

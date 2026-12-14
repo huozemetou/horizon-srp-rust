@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=bricks": [
+      {
+        "model": "srp_core:block/parasiterubble_bricks"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bricks",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bricks",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bricks",
+        "y": 270
+      }
+    ]
+  }
+}

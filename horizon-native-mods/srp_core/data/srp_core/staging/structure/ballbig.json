@@ -1,0 +1,288 @@
+{
+  "blocks_count": 804,
+  "bytes": 3508,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:ballbig",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "wood"
+      }
+    },
+    {
+      "Name": "srparasites:infested_terracotta",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "flesh"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "feeler"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "z",
+        "variant": "tree"
+      }
+    },
+    {
+      "Name": "srparasites:cooked_flesh",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "y",
+        "variant": "tree"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "spore"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "fungus"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "x",
+        "variant": "tree"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk_treestairs",
+      "Properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:lipoma_mass",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitebush",
+      "Properties": {
+        "end": "true",
+        "node": "true",
+        "variant": "pop"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestainslabhalf",
+      "Properties": {
+        "half": "bottom",
+        "variant": "sflesh"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk_treestairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_flesh_wall",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "variant": "cobblestone",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:deadblood",
+      "Properties": {
+        "level": "0"
+      }
+    },
+    {
+      "Name": "srparasites:hirsute_hair",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:infested_terracotta_slab",
+      "Properties": {
+        "half": "bottom",
+        "variant": "default"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk_treestairs",
+      "Properties": {
+        "facing": "north",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitethin",
+      "Properties": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "east",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk_treestairs",
+      "Properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk_treestairs",
+      "Properties": {
+        "facing": "south",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:tresses_hair",
+      "Properties": {
+        "facing": "north",
+        "half": "lower",
+        "variant": "sunflower"
+      }
+    },
+    {
+      "Name": "srparasites:tresses_hair",
+      "Properties": {
+        "facing": "north",
+        "half": "upper",
+        "variant": "sunflower"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:deadblood",
+      "Properties": {
+        "level": "1"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitemouth",
+      "Properties": {}
+    },
+    {
+      "Name": "srparasites:parasitetrunk_treestairs",
+      "Properties": {
+        "facing": "west",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk_treestairs",
+      "Properties": {
+        "facing": "east",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestainslabhalf",
+      "Properties": {
+        "half": "top",
+        "variant": "sflesh"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk_treestairs",
+      "Properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "north",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_fleshstairs",
+      "Properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    }
+  ],
+  "size": [
+    13,
+    21,
+    13
+  ],
+  "source_path": "assets/srparasites/structures/ballbig.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

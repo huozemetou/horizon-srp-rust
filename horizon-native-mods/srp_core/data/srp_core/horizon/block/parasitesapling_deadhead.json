@@ -1,0 +1,34 @@
+{
+  "properties": {
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false
+  },
+  "shapes": {
+    "default": [
+      [
+        0.1,
+        0.0,
+        0.1,
+        0.9,
+        0.8,
+        0.9
+      ]
+    ]
+  },
+  "state_properties": {
+    "stage": {
+      "type": "enum",
+      "values": [
+        "0"
+      ]
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "deadhead"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

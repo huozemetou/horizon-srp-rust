@@ -1,0 +1,19 @@
+{
+  "key": {
+    "A": "srp_core:module_feral",
+    "B": "srp_core:module_crude",
+    "C": "srp_core:module_primitive",
+    "X": "minecraft:iron_ingot",
+    "Y": "srp_core:organ_synth"
+  },
+  "pattern": [
+    "XYX",
+    "ABC",
+    "XYX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_eschar"
+  },
+  "type": "minecraft:crafting_shaped"
+}

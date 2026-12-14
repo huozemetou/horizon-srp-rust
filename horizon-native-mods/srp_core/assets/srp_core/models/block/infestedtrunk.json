@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "particle": "srp_core:block/infestedtrunk",
+    "end": "srp_core:block/infestedtrunk",
+    "side": "srp_core:block/infestedtrunk_side"
+  }
+}

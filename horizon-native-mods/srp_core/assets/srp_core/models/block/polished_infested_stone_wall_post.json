@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_post",
+  "textures": {
+    "wall": "srp_core:block/infested_stone_polished"
+  }
+}

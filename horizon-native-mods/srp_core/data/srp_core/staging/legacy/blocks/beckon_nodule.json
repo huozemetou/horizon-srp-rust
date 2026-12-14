@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:sculk_catalyst",
+  "properties": {
+    "hardness": 3.0,
+    "light": 6
+  }
+}

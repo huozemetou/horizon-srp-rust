@@ -1,0 +1,17 @@
+{
+  "key": {
+    "M": "srp_core:module_assimilated",
+    "X": "srp_core:lurecomponent2",
+    "Y": "srp_core:assimilated_flesh"
+  },
+  "pattern": [
+    " X ",
+    "YMY",
+    " X "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_feral"
+  },
+  "type": "minecraft:crafting_shaped"
+}

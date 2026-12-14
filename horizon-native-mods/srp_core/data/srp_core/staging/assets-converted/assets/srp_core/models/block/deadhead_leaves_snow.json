@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "srp_core:block/deadhead_leaves_snow_top",
+    "side": "srp_core:block/deadhead_leaves_snow",
+    "bottom": "srp_core:block/deadhead_leaves"
+  }
+}

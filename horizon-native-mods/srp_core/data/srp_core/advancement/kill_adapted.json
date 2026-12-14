@@ -1,0 +1,143 @@
+{
+  "criteria": {
+    "k_ada_arachnida": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_arachnida"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_bolster": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_bolster"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_burrower": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_burrower"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_devourer": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_devourer"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_longarms": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_longarms"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_manducater": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_manducater"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_reeker": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_reeker"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_summoner": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_summoner"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_tozoon": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_tozoon"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_viscera": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_viscera"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_ada_yelloweye": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:ada_yelloweye"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_adapted.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:adapted_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_adapted.title"
+    }
+  },
+  "parent": "srp_core:kill_assimilated",
+  "requirements": [
+    [
+      "k_ada_arachnida"
+    ],
+    [
+      "k_ada_bolster"
+    ],
+    [
+      "k_ada_burrower"
+    ],
+    [
+      "k_ada_devourer"
+    ],
+    [
+      "k_ada_longarms"
+    ],
+    [
+      "k_ada_manducater"
+    ],
+    [
+      "k_ada_reeker"
+    ],
+    [
+      "k_ada_summoner"
+    ],
+    [
+      "k_ada_tozoon"
+    ],
+    [
+      "k_ada_viscera"
+    ],
+    [
+      "k_ada_yelloweye"
+    ]
+  ]
+}

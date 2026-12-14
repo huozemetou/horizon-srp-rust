@@ -1,0 +1,71 @@
+{
+  "blocks_count": 329,
+  "bytes": 1253,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:deadhead_tree_large_1",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:deadhead_leaves",
+      "Properties": {
+        "check_decay": "false",
+        "decayable": "false",
+        "snowy": "false"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "z",
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "y",
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "x",
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "srparasites:deadhead_grass_short",
+      "Properties": {
+        "texture": "0"
+      }
+    },
+    {
+      "Name": "minecraft:snow_layer",
+      "Properties": {
+        "layers": "1"
+      }
+    },
+    {
+      "Name": "minecraft:air",
+      "Properties": {}
+    }
+  ],
+  "size": [
+    10,
+    16,
+    11
+  ],
+  "source_path": "assets/srparasites/structures/deadhead_tree_large_1.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

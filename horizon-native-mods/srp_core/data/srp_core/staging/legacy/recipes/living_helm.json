@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "C C"
+  ],
+  "key": {
+    "C": "srp_core:hardened_chitin"
+  },
+  "result": {
+    "id": "srp_core:living_helm",
+    "count": 1
+  }
+}

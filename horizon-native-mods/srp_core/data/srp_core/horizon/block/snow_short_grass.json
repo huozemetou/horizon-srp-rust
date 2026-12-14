@@ -1,0 +1,14 @@
+{
+  "collision_shapes": {
+    "default": []
+  },
+  "properties": {
+    "explosion_resistance": 10.0,
+    "hardness": 0.1,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:grass_block"
+  },
+  "template": "minecraft:grass_block"
+}

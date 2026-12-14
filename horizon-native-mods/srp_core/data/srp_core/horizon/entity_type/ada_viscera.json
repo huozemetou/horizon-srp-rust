@@ -1,0 +1,16 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 45.0,
+    "minecraft:movement_speed": 0.33,
+    "minecraft:attack_damage": 15.0
+  },
+  "model": "srp_core:monster/gima",
+  "texture": "srp_core:entity/monster/gima",
+  "sounds": {
+    "ambient": "srp_core:agim.growl",
+    "hurt": "srp_core:agim.hurt",
+    "death": "srp_core:agim.death",
+    "step": "srp_core:step.heavy_multiple"
+  }
+}

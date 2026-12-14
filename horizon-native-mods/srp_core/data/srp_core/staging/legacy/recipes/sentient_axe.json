@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LL ",
+    "LC ",
+    " S "
+  ],
+  "key": {
+    "L": "srp_core:living_core",
+    "C": "srp_core:living_axe",
+    "S": "srp_core:assimilated_bone"
+  },
+  "result": {
+    "id": "srp_core:sentient_axe",
+    "count": 1
+  }
+}

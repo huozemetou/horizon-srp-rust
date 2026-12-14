@@ -1,0 +1,20 @@
+{
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "srp_core:entities/bogle_alt0",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "srp_core:entities/bogle_alt1",
+          "weight": 1
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "type": "minecraft:entity"
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=top,variant=dirt": {
+      "model": "srp_core:block/slabdirt_top"
+    },
+    "half=bottom,variant=dirt": {
+      "model": "srp_core:block/slabdirt_bottom"
+    }
+  }
+}

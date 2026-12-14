@@ -1,0 +1,38 @@
+{
+  "facts": [
+    "Recipe.java:22,25,58 alveolar_fluid + from BaseToFearRecipe -> potion(srparasites:fear); :128 ingredient Items.field_151145_ak; :133 output Items.field_151068_bn with fear"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:recipe_7",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "srp_core:alveolar_fluid",
+      "reference": "ForgeRegistries.ITEMS srparasites:alveolar_fluid",
+      "role": "input"
+    },
+    {
+      "count": 1,
+      "id": "minecraft:flint",
+      "reference": "Items.field_151145_ak = FLINT (Recipe.java:128)",
+      "role": "reagent"
+    }
+  ],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "forge_IBrewingRecipe/BaseToFearRecipe",
+  "registered_count": 1,
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:potion",
+      "potion_type": "srparasites:fear",
+      "reference": "Items.field_151068_bn (Recipe.java:133)",
+      "role": "output"
+    }
+  ],
+  "source": "/potion/Recipe.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "Forge IBrewingRecipe is not a mod-facing recipe kind in the generated host surface; srp_core:recovered_recipe is a read-only passthrough."
+}

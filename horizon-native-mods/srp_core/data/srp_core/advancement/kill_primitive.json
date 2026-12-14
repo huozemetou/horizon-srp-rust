@@ -1,0 +1,154 @@
+{
+  "criteria": {
+    "k_pri_arachnida": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_arachnida"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_bolster": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_bolster"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_burrower": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_burrower"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_devourer": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_devourer"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_longarms": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_longarms"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_manducater": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_manducater"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_reeker": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_reeker"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_summoner": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_summoner"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_tozoon": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_tozoon"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_vermin": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_vermin"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_viscera": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_viscera"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_pri_yelloweye": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:pri_yelloweye"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_primitive.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:primitive_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_primitive.title"
+    }
+  },
+  "parent": "srp_core:kill_assimilated",
+  "requirements": [
+    [
+      "k_pri_arachnida"
+    ],
+    [
+      "k_pri_bolster"
+    ],
+    [
+      "k_pri_burrower"
+    ],
+    [
+      "k_pri_devourer"
+    ],
+    [
+      "k_pri_longarms"
+    ],
+    [
+      "k_pri_manducater"
+    ],
+    [
+      "k_pri_reeker"
+    ],
+    [
+      "k_pri_summoner"
+    ],
+    [
+      "k_pri_tozoon"
+    ],
+    [
+      "k_pri_vermin"
+    ],
+    [
+      "k_pri_viscera"
+    ],
+    [
+      "k_pri_yelloweye"
+    ]
+  ]
+}

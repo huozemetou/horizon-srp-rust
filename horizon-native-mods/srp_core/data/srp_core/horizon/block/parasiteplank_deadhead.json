@@ -1,0 +1,19 @@
+{
+  "properties": {
+    "explosion_resistance": 10.0,
+    "hardness": 2.2,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": true,
+    "sounds": "minecraft:oak_planks"
+  },
+  "state_properties": {
+    "variant": {
+      "type": "enum",
+      "values": [
+        "deadhead"
+      ]
+    }
+  },
+  "template": "minecraft:oak_planks"
+}

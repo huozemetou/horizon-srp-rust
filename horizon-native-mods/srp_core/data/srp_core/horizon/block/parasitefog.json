@@ -1,0 +1,24 @@
+{
+  "collision_shapes": {
+    "default": []
+  },
+  "properties": {
+    "explosion_resistance": 10.0,
+    "hardness": 5.0,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": false,
+    "sounds": "minecraft:stone"
+  },
+  "state_properties": {
+    "air": {
+      "type": "enum",
+      "values": [
+        "0",
+        "1",
+        "2"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

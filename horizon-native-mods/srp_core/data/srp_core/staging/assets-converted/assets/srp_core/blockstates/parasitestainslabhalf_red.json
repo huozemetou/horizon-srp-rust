@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "half=top,variant=red": {
+      "model": "srp_core:block/slabred_top"
+    }
+  }
+}

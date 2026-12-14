@@ -1,0 +1,161 @@
+{
+  "cook_time": 200,
+  "facts": [
+    "SRPInfuserFurnaceRecipeInit.java:24 iron_ingot(Items.field_151042_j) + deadblood_fluid -> semiorganic_ingot + glass_bottle(Items.field_151069_bo), cookTime=200",
+    "SRPInfuserFurnaceRecipeInit.java:25 InfestedSand + deadblood_fluid -> InfestedGlass + glass_bottle, cookTime=200",
+    "SRPInfuserFurnaceRecipeInit.java:26-32 seven addGlassSwap(base16 -> tintedGlass2, cookTime=200): CookedFlesh->BloodyGlass, InfestedTerracotta->AshenGlass, PolandSkinBlock->SepiaGlass, HarleskinnBlock->HarlequinnGlass, Blocks.field_150432_aD->ShroudedGlass, ResidueBlock->MoodyGlass, gothShroom->ShadeGlass",
+    "SRPInfuserFurnaceRecipeInit.java:20 addGlassSwap(InfestedGlass32 + y16 -> x32, cookTime=200)"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:srpinfuserfurnacerecipeinit",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "srp_core:iron_ingot",
+      "reference": "init:24",
+      "role": "smelt"
+    },
+    {
+      "count": 1,
+      "id": "srp_core:deadblood_fluid",
+      "reference": "init:24",
+      "role": "infuse"
+    },
+    {
+      "count": 1,
+      "id": "srp_core:infestedsand",
+      "reference": "init:25 SRPBlocks.InfestedSand",
+      "role": "smelt"
+    },
+    {
+      "count": 1,
+      "id": "srp_core:deadblood_fluid",
+      "reference": "init:25",
+      "role": "infuse"
+    },
+    {
+      "count": 32,
+      "id": "srp_core:infested_glass",
+      "reference": "addGlassSwap:20",
+      "role": "smelt"
+    },
+    {
+      "count": 16,
+      "id": "srp_core:cooked_flesh",
+      "reference": "init:26",
+      "role": "infuse"
+    },
+    {
+      "count": 16,
+      "id": "srp_core:infested_terracotta",
+      "reference": "init:27",
+      "role": "infuse"
+    },
+    {
+      "count": 16,
+      "id": "srp_core:poland_skin_block",
+      "reference": "init:28 SRPBlocks.PolandSkinBlock",
+      "role": "infuse"
+    },
+    {
+      "count": 16,
+      "id": "srp_core:harleskinn_block",
+      "reference": "init:29 SRPBlocks.HarleskinnBlock",
+      "role": "infuse"
+    },
+    {
+      "count": 16,
+      "id": "minecraft:ice",
+      "reference": "init:30 Blocks.field_150432_aD = ICE (1.12.2 MCP)",
+      "role": "infuse"
+    },
+    {
+      "count": 16,
+      "id": "srp_core:residue_block",
+      "reference": "init:31",
+      "role": "infuse"
+    },
+    {
+      "count": 16,
+      "id": "srp_core:gothshroom",
+      "reference": "init:32",
+      "role": "infuse"
+    }
+  ],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "SRPInfuserFurnaceRecipeInit.add / addGlassSwap",
+  "registered_count": 9,
+  "result": [
+    {
+      "count": 1,
+      "id": "srp_core:semiorganic_ingot",
+      "reference": "init:24",
+      "role": "infusedOut"
+    },
+    {
+      "count": 1,
+      "id": "minecraft:glass_bottle",
+      "reference": "init:24",
+      "role": "bottleOut"
+    },
+    {
+      "count": 1,
+      "id": "srp_core:infested_glass",
+      "reference": "init:25",
+      "role": "infusedOut"
+    },
+    {
+      "count": 1,
+      "id": "minecraft:glass_bottle",
+      "reference": "init:25",
+      "role": "bottleOut"
+    },
+    {
+      "count": 2,
+      "id": "srp_core:bloody_glass",
+      "reference": "init:26",
+      "role": "infusedOut"
+    },
+    {
+      "count": 2,
+      "id": "srp_core:ashen_glass",
+      "reference": "init:27",
+      "role": "infusedOut"
+    },
+    {
+      "count": 2,
+      "id": "srp_core:sepia_glass",
+      "reference": "init:28",
+      "role": "infusedOut"
+    },
+    {
+      "count": 2,
+      "id": "srp_core:harlequinn_glass",
+      "reference": "init:29",
+      "role": "infusedOut"
+    },
+    {
+      "count": 2,
+      "id": "srp_core:shrouded_glass",
+      "reference": "init:30",
+      "role": "infusedOut"
+    },
+    {
+      "count": 2,
+      "id": "srp_core:moody_glass",
+      "reference": "init:31",
+      "role": "infusedOut"
+    },
+    {
+      "count": 2,
+      "id": "srp_core:shade_glass",
+      "reference": "init:32",
+      "role": "infusedOut"
+    }
+  ],
+  "source": "/recipes/SRPInfuserFurnaceRecipeInit.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "9 infuser-furnace registrations; no mod-facing infuser serializer exists, so only the read-only passthrough can carry these facts."
+}

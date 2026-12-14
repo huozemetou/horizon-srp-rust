@@ -1,0 +1,6 @@
+{
+  "parent": "srp_core:block/gore_base",
+  "textures": {
+    "texture": "srp_core:block/parasitegore_fer_big"
+  }
+}

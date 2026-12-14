@@ -1,0 +1,18 @@
+{
+  "key": {
+    "A": "srp_core:assimilated_flesh",
+    "I": "minecraft:iron_ingot",
+    "X": "minecraft:glass",
+    "Y": "minecraft:gold_nugget"
+  },
+  "pattern": [
+    " X ",
+    "XAX",
+    "YIY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:tissue_spike"
+  },
+  "type": "minecraft:crafting_shaped"
+}

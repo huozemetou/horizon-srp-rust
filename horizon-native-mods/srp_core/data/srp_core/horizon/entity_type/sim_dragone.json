@@ -1,0 +1,14 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 260.0,
+    "minecraft:movement_speed": 0.27,
+    "minecraft:attack_damage": 30.0
+  },
+  "model": "srp_core:monster/infdragone",
+  "texture": "srp_core:entity/monster/infdragone",
+  "sounds": {
+    "ambient": "srp_core:mob.silence",
+    "death": "srp_core:mob.silence"
+  }
+}

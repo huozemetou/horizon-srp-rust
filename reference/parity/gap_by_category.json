@@ -1,0 +1,104 @@
+{
+  "definition": "ID-presence coverage from disk/spec (2026-12-05 Batch A reconciliation). coverage_pct = 100*matched_ids/reference_count where ids are comparable; for recipes/loot reference ids are null (no shared id space) so name-match coverage is reported as 0% (structural) while disk presence counts are reported separately. \"staged-not-loadable\" means data exists on disk but is outside loader/live runtime paths.",
+  "categories": [
+    {
+      "category": "entities",
+      "reference_count": 143,
+      "current_count": 143,
+      "matched_ids": 143,
+      "missing_ids": 0,
+      "extra_ids": 0,
+      "coverage_pct": 100.0,
+      "status": "present",
+      "note": "ID presence: 143/143 declared in src/lib.rs match reference/spec/entities.json + declared-rows.rs. Behavior parity is PARTIAL (see REWRITE.md)."
+    },
+    {
+      "category": "items",
+      "reference_count": 285,
+      "current_count": 298,
+      "matched_ids": 285,
+      "missing_ids": 0,
+      "extra_ids": 13,
+      "coverage_pct": 100.0,
+      "status": "present",
+      "note": "ID presence: 285/285 spec non-spawn items generated + 13 spawn items = 298 total disk JSONs. Extra 13 are spawn_* items (not in spec item list)."
+    },
+    {
+      "category": "blocks",
+      "reference_count": 386,
+      "current_count": 386,
+      "matched_ids": 386,
+      "missing_ids": 0,
+      "extra_ids": 0,
+      "coverage_pct": 100.0,
+      "status": "present",
+      "note": "ID presence: 386/386 spec blocks generated."
+    },
+    {
+      "category": "biomes",
+      "reference_count": 8,
+      "current_count": 8,
+      "matched_ids": 8,
+      "missing_ids": 0,
+      "extra_ids": 0,
+      "coverage_pct": 100.0,
+      "status": "staged-not-loadable",
+      "note": "8/8 staged JSONs under staging/biome/; biome JSON is not a loader data kind (staged-not-loadable)."
+    },
+    {
+      "category": "sounds",
+      "reference_count": 432,
+      "current_count": 432,
+      "matched_ids": 432,
+      "missing_ids": 0,
+      "extra_ids": 0,
+      "coverage_pct": 100.0,
+      "status": "registered-not-shipped",
+      "note": "432/432 sound events registered in assets/srp_core/sounds.json; 0 .ogg files shipped (staged-not-loadable / missing audio assets)."
+    },
+    {
+      "category": "recipes",
+      "reference_count": 11,
+      "current_count": 11,
+      "matched_ids": 0,
+      "missing_ids": 11,
+      "extra_ids": 11,
+      "coverage_pct": 0.0,
+      "status": "present",
+      "note": "Reference recipes have no stable string ids in spec (id=null; 11 recipe entries). 11 recipe JSONs generated on disk. No shared id space for name matching (structural 0% name-match, not missing data)."
+    },
+    {
+      "category": "loot",
+      "reference_count": 5,
+      "current_count": 52,
+      "matched_ids": 0,
+      "missing_ids": 5,
+      "extra_ids": 52,
+      "coverage_pct": 0.0,
+      "status": "present",
+      "note": "Reference loot has 5 spec tables (id=null) + 161 config loot entries. Disk has 5 reference + 47 entity = 52 total loot table JSONs. No shared id space for name matching (structural 0% name-match, not missing data)."
+    },
+    {
+      "category": "advancements",
+      "reference_count": 5,
+      "current_count": 5,
+      "matched_ids": 5,
+      "missing_ids": 0,
+      "extra_ids": 0,
+      "coverage_pct": 100.0,
+      "status": "present",
+      "note": "5/5 present by normalized name (spec uses srparasites:* namespace; disk uses srp_core filenames without namespace)."
+    },
+    {
+      "category": "structures",
+      "reference_count": 55,
+      "current_count": 55,
+      "matched_ids": 55,
+      "missing_ids": 0,
+      "extra_ids": 0,
+      "coverage_pct": 100.0,
+      "status": "staged-not-loadable",
+      "note": "55/55 staged JSONs under staging/structure/; unsupported as live data (staged-not-loadable)."
+    }
+  ]
+}

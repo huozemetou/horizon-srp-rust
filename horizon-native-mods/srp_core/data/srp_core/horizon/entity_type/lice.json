@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 12.0,
+    "minecraft:movement_speed": 0.34559,
+    "minecraft:attack_damage": 11.0
+  },
+  "model": "srp_core:monster/lice",
+  "texture": "srp_core:entity/monster/lice",
+  "sounds": {
+    "ambient": "srp_core:mob.silence",
+    "hurt": "srp_core:mob.silence",
+    "death": "srp_core:mob.silence"
+  }
+}

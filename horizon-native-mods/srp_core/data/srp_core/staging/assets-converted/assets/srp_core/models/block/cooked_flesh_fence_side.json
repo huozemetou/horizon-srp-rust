@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "srp_core:block/cooked_flesh_planks"
+  }
+}

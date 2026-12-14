@@ -1,0 +1,97 @@
+{
+  "recipes": [
+    {
+      "facts": [
+        "InfuserFurnaceJEIRecipe.java:28-31 wraps InfuserFurnaceRecipe.smeltIn/infuseIn -> ingredients, infusedOut/bottleOut -> outputs"
+      ],
+      "id": "srparasites:infuserfurnacejeirecipe",
+      "source": "/compatibility/jei/InfuserFurnaceJEIRecipe.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "SRPBrewingJEIRecipe.java:20,26-29 constructor(inputs, reagents, output); getIngredients sets two input lists and one output"
+      ],
+      "id": "srparasites:srpbrewingjeirecipe",
+      "source": "/compatibility/jei/SRPBrewingJEIRecipe.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "CommonProxy.java:210 InfuseRecipes.instance().add(new ItemStack(Items.field_151042_j), new ItemStack(SRPItems.DEADBLOOD_FLUID), new ItemStack(SRPItems.semiorganicingot))",
+        "InfuseRecipes.java:18-19 add(base, reagent, result) -> map.put(Key(base,reagent), result)"
+      ],
+      "id": "srparasites:infuserecipes",
+      "source": "/recipes/InfuseRecipes.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "InfuserFurnaceRecipes.java:18-20 add(recipe); :22-31 find(smelt, infuse)"
+      ],
+      "id": "srparasites:infuserfurnacerecipes",
+      "source": "/recipes/InfuserFurnaceRecipes.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "SRPInfuserFurnaceRecipeInit.java:24 iron_ingot(Items.field_151042_j) + deadblood_fluid -> semiorganic_ingot + glass_bottle(Items.field_151069_bo), cookTime=200",
+        "SRPInfuserFurnaceRecipeInit.java:25 InfestedSand + deadblood_fluid -> InfestedGlass + glass_bottle, cookTime=200",
+        "SRPInfuserFurnaceRecipeInit.java:26-32 seven addGlassSwap(base16 -> tintedGlass2, cookTime=200): CookedFlesh->BloodyGlass, InfestedTerracotta->AshenGlass, PolandSkinBlock->SepiaGlass, HarleskinnBlock->HarlequinnGlass, Blocks.field_150432_aD->ShroudedGlass, ResidueBlock->MoodyGlass, gothShroom->ShadeGlass",
+        "SRPInfuserFurnaceRecipeInit.java:20 addGlassSwap(InfestedGlass32 + y16 -> x32, cookTime=200)"
+      ],
+      "id": "srparasites:srpinfuserfurnacerecipeinit",
+      "source": "/recipes/SRPInfuserFurnaceRecipeInit.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "InfuserFurnaceRecipe.java:10-21 fields smeltIn, infuseIn, infusedOut, bottleOut, cookTime"
+      ],
+      "id": "srparasites:infuserfurnacerecipe",
+      "source": "/recipes/InfuserFurnaceRecipe.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "Recipe.java:22,25,58 alveolar_fluid + from BaseToFearRecipe -> potion(srparasites:fear); :128 ingredient Items.field_151145_ak; :133 output Items.field_151068_bn with fear"
+      ],
+      "id": "srparasites:recipe_7",
+      "source": "/potion/Recipe.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "Recipe.java:59,89-107 potion(fear) + Items.field_151016_H -> splash_potion(Items.field_185155_bH) with fear"
+      ],
+      "id": "srparasites:recipe_8",
+      "source": "/potion/Recipe.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "Recipe.java:60,65-85 splash_potion(fear) + Items.field_185157_bK -> lingering_potion(Items.field_185156_bI) with fear"
+      ],
+      "id": "srparasites:recipe_9",
+      "source": "/potion/Recipe.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "Recipe.java:61,176-209 potion(input) + diseased_sponge -> srparasites:deadblood_fluid, water/awkward gate"
+      ],
+      "id": "srparasites:recipe_10",
+      "source": "/potion/Recipe.java",
+      "status": "recovered_java_facts"
+    },
+    {
+      "facts": [
+        "Recipe.java:62,139-172 potion(input) + thornshade_berry -> thornshade_decanter, water/awkward gate"
+      ],
+      "id": "srparasites:recipe_11",
+      "source": "/potion/Recipe.java",
+      "status": "recovered_java_facts"
+    }
+  ],
+  "source": "CFR 0.152 decompiled facts; no data JSON for these custom recipe classes"
+}

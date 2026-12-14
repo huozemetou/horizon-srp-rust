@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "active=true,depleted=false": {
+      "model": "srp_core:block/alveoli_active"
+    },
+    "active=true,depleted=true": {
+      "model": "srp_core:block/alveoli_active"
+    },
+    "active=false,depleted=false": {
+      "model": "srp_core:block/alveoli_inactive"
+    },
+    "active=false,depleted=true": {
+      "model": "srp_core:block/alveoli_inactive"
+    }
+  }
+}

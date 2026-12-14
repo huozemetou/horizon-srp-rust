@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "srp_core:lure_sac",
+    "srp_core:noxious_gland",
+    "srp_core:parasitic_tendril"
+  ],
+  "result": {
+    "id": "srp_core:scent_marker",
+    "count": 1
+  }
+}

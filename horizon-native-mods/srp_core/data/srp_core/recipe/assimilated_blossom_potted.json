@@ -1,0 +1,12 @@
+{
+  "group": "srp_potted_assimilated",
+  "ingredients": [
+    "srp_core:consumed_pot",
+    "srp_core:assimilated_blossom"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:potted_consumed_assimilated_blossom"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

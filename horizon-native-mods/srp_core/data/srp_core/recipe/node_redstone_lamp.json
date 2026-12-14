@@ -1,0 +1,16 @@
+{
+  "key": {
+    "P": "minecraft:redstone_lamp",
+    "R": "srp_core:dispatcher_drop"
+  },
+  "pattern": [
+    " R ",
+    "RPR",
+    " R "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:node_redstone_lamp"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,209 @@
+{
+  "forge_marker": 1,
+  "variants": {
+    "snowy=false,stage=0": [
+      {
+        "model": "srp_core:block/infestedsand"
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 270
+      }
+    ],
+    "snowy=false,stage=1": [
+      {
+        "model": "srp_core:block/infestedsand"
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 270
+      }
+    ],
+    "snowy=false,stage=2": [
+      {
+        "model": "srp_core:block/infestedsand"
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 270
+      }
+    ],
+    "snowy=false,stage=3": [
+      {
+        "model": "srp_core:block/infestedsand"
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 270
+      }
+    ],
+    "snowy=false,stage=4": [
+      {
+        "model": "srp_core:block/infestedsand"
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 270
+      }
+    ],
+    "snowy=false,stage=5": [
+      {
+        "model": "srp_core:block/infestedsand"
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand",
+        "y": 270
+      }
+    ],
+    "snowy=true,stage=0": [
+      {
+        "model": "srp_core:block/infestedsand_snow"
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 270
+      }
+    ],
+    "snowy=true,stage=1": [
+      {
+        "model": "srp_core:block/infestedsand_snow"
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 270
+      }
+    ],
+    "snowy=true,stage=2": [
+      {
+        "model": "srp_core:block/infestedsand_snow"
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 270
+      }
+    ],
+    "snowy=true,stage=3": [
+      {
+        "model": "srp_core:block/infestedsand_snow"
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 270
+      }
+    ],
+    "snowy=true,stage=4": [
+      {
+        "model": "srp_core:block/infestedsand_snow"
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 270
+      }
+    ],
+    "snowy=true,stage=5": [
+      {
+        "model": "srp_core:block/infestedsand_snow"
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedsand_snow",
+        "y": 270
+      }
+    ]
+  }
+}

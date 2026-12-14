@@ -1,0 +1,127 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/parasitestain_dirt"
+  },
+  "variants": {
+    "variant=dirt": [
+      {
+        "model": "srp_core:block/parasitestain_dirt"
+      },
+      {
+        "model": "srp_core:block/parasitestain_dirt",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_dirt",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_dirt",
+        "y": 270
+      }
+    ],
+    "variant=mud": [
+      {
+        "model": "srp_core:block/parasitestain_mud"
+      },
+      {
+        "model": "srp_core:block/parasitestain_mud",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_mud",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_mud",
+        "y": 270
+      }
+    ],
+    "variant=flesh": [
+      {
+        "model": "srp_core:block/parasitestain_flesh"
+      },
+      {
+        "model": "srp_core:block/parasitestain_flesh",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_flesh",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_flesh",
+        "y": 270
+      }
+    ],
+    "variant=feeler": [
+      {
+        "model": "srp_core:block/parasitestain_feeler"
+      },
+      {
+        "model": "srp_core:block/parasitestain_feeler",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_feeler",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_feeler",
+        "y": 270
+      }
+    ],
+    "variant=spore": [
+      {
+        "model": "srp_core:block/parasitestain_spore"
+      },
+      {
+        "model": "srp_core:block/parasitestain_spore",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_spore",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_spore",
+        "y": 270
+      }
+    ],
+    "variant=red": [
+      {
+        "model": "srp_core:block/parasitestain_red"
+      },
+      {
+        "model": "srp_core:block/parasitestain_red",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_red",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_red",
+        "y": 270
+      }
+    ],
+    "variant=sackflesh": [
+      {
+        "model": "srp_core:block/parasitestain_sackflesh"
+      },
+      {
+        "model": "srp_core:block/parasitestain_sackflesh",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_sackflesh",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_sackflesh",
+        "y": 270
+      }
+    ]
+  }
+}

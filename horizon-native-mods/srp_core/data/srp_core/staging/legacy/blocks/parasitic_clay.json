@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:clay",
+  "properties": {
+    "hardness": 0.6
+  }
+}

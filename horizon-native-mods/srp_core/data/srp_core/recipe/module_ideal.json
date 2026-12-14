@@ -1,0 +1,19 @@
+{
+  "key": {
+    "A": "srp_core:module_pure",
+    "B": "srp_core:module_derived",
+    "C": "srp_core:module_preeminent",
+    "X": "minecraft:iron_ingot",
+    "Y": "srp_core:organ_synth"
+  },
+  "pattern": [
+    "XYX",
+    "ABC",
+    "XYX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_ideal"
+  },
+  "type": "minecraft:crafting_shaped"
+}

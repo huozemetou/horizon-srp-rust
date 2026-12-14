@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": "srp_core:flesh_planks"
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:flesh_stairs"
+  },
+  "type": "minecraft:crafting_shaped"
+}

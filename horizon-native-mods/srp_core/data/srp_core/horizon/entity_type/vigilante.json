@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 70.0,
+    "minecraft:movement_speed": 0.2,
+    "minecraft:attack_damage": 23.0
+  },
+  "model": "srp_core:monster/anged",
+  "texture": "srp_core:entity/monster/anged",
+  "sounds": {
+    "ambient": "srp_core:anged.growl",
+    "hurt": "srp_core:anged.hurt",
+    "death": "srp_core:anged.death"
+  }
+}

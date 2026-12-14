@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 24.0,
+    "minecraft:movement_speed": 0.26999999701976773,
+    "minecraft:attack_damage": 7.5
+  },
+  "model": "srp_core:monster/infhorse",
+  "texture": "srp_core:entity/monster/infhorse",
+  "sounds": {
+    "ambient": "srp_core:infectedhorse.growl",
+    "hurt": "srp_core:infectedhorse.hurt",
+    "death": "srp_core:infectedhorse.death"
+  }
+}

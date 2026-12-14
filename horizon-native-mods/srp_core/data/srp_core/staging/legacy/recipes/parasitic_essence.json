@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "srp_core:parasite_sample",
+    "srp_core:parasitic_tendril"
+  ],
+  "result": {
+    "id": "srp_core:parasitic_essence",
+    "count": 1
+  }
+}

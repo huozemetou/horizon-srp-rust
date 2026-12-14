@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "variant=weathb": [
+      {
+        "model": "srp_core:block/parasiterubble_weathb"
+      }
+    ]
+  }
+}

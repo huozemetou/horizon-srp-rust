@@ -1,0 +1,11 @@
+{
+  "properties": {
+    "explosion_resistance": 10.0,
+    "hardness": 0.0,
+    "light": 15,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:honey_block"
+  },
+  "template": "minecraft:glass"
+}

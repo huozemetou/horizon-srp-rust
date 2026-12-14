@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "srp_core:alveoli",
+    "srp_core:alveoli"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:solid_alveoli_block"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

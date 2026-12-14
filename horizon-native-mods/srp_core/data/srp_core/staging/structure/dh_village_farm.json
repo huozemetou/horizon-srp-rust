@@ -1,0 +1,51 @@
+{
+  "blocks_count": 63,
+  "bytes": 448,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:dh_village_farm",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasitetrunk",
+      "Properties": {
+        "axis": "y",
+        "variant": "deadhead"
+      }
+    },
+    {
+      "Name": "minecraft:gravel",
+      "Properties": {}
+    },
+    {
+      "Name": "minecraft:clay",
+      "Properties": {}
+    },
+    {
+      "Name": "minecraft:concrete_powder",
+      "Properties": {
+        "color": "silver"
+      }
+    },
+    {
+      "Name": "minecraft:ice",
+      "Properties": {}
+    }
+  ],
+  "size": [
+    9,
+    1,
+    7
+  ],
+  "source_path": "assets/srparasites/structures/dh_village_farm.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

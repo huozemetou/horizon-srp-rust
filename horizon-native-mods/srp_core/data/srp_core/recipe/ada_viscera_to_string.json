@@ -1,0 +1,10 @@
+{
+  "ingredients": [
+    "srp_core:ada_viscera_drop"
+  ],
+  "result": {
+    "count": 3,
+    "id": "minecraft:string"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

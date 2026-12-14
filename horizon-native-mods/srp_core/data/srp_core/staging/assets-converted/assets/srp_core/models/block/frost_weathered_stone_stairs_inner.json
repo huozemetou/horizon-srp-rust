@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "srp_core:block/parasiterubble_weathfs",
+    "top": "srp_core:block/parasiterubble_weathfs",
+    "side": "srp_core:block/parasiterubble_weathfs"
+  }
+}

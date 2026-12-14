@@ -1,0 +1,14 @@
+{
+  "key": {
+    "#": "srp_core:residue_block"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "count": 4,
+    "id": "srp_core:residue_bricks"
+  },
+  "type": "minecraft:crafting_shaped"
+}

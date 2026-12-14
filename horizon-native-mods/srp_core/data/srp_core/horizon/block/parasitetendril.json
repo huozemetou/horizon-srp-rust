@@ -1,0 +1,26 @@
+{
+  "properties": {
+    "hardness": 0.5,
+    "light": 0,
+    "random_ticks": true,
+    "requires_tool": false
+  },
+  "state_properties": {
+    "east": {
+      "type": "boolean"
+    },
+    "north": {
+      "type": "boolean"
+    },
+    "south": {
+      "type": "boolean"
+    },
+    "up": {
+      "type": "boolean"
+    },
+    "west": {
+      "type": "boolean"
+    }
+  },
+  "template": "minecraft:stone"
+}

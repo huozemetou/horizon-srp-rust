@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "half=top,variant=stonedebris": {
+      "model": "srp_core:block/slabstonedebris_top"
+    }
+  }
+}

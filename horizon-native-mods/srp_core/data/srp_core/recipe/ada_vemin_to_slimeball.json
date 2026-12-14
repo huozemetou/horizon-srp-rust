@@ -1,0 +1,10 @@
+{
+  "ingredients": [
+    "srp_core:ada_vermin_drop"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:slime_ball"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

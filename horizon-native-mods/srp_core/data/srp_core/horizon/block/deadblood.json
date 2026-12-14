@@ -1,0 +1,9 @@
+{
+  "item": false,
+  "properties": {
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false
+  },
+  "template": "minecraft:water"
+}

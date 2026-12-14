@@ -1,0 +1,46 @@
+{
+  "texture": "assets/srp_core/textures/entity/monster/lodo.png",
+  "textureSize": [
+    64,
+    16
+  ],
+  "models": [
+    {
+      "part": "body",
+      "id": "body",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "probe",
+          "invertAxis": "xy",
+          "translate": [
+            0,
+            24,
+            0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                0
+              ],
+              "coordinates": [
+                -4,
+                -8,
+                -4,
+                8,
+                8,
+                8
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

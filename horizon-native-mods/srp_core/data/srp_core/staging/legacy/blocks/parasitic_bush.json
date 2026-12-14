@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:dead_bush",
+  "properties": {
+    "hardness": 0.0
+  }
+}

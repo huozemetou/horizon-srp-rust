@@ -1,0 +1,17 @@
+{
+  "key": {
+    "C": "srp_core:module_base",
+    "P": "srp_core:ada_viscera_drop",
+    "R": "srp_core:hive_scrap"
+  },
+  "pattern": [
+    "RPR",
+    "PCP",
+    "RPR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_dislodgement"
+  },
+  "type": "minecraft:crafting_shaped"
+}

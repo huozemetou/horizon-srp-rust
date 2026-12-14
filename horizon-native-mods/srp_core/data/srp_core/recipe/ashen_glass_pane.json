@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": "srp_core:ashen_glass"
+  },
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "count": 16,
+    "id": "srp_core:ashen_glass_pane"
+  },
+  "type": "minecraft:crafting_shaped"
+}

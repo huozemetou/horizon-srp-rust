@@ -1,0 +1,14 @@
+{
+  "key": {
+    "I": "srp_core:bloody_iron_ingot"
+  },
+  "pattern": [
+    "III",
+    "I I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:hijacked_iron_helmet"
+  },
+  "type": "minecraft:crafting_shaped"
+}

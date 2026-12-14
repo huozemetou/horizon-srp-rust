@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=biome": [
+      {
+        "model": "srp_core:block/parasiterubbledense_biome"
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_biome",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_biome",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubbledense_biome",
+        "y": 270
+      }
+    ]
+  }
+}

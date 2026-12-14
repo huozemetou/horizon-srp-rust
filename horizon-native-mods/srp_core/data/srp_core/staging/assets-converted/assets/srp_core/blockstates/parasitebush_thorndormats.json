@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=thorndormats": [
+      {
+        "model": "srp_core:block/parasitebush_thorndormats"
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorndormats",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorndormats",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorndormats",
+        "y": 270
+      }
+    ]
+  }
+}

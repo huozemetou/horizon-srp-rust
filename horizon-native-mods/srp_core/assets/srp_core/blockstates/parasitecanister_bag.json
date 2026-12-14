@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=bag": [
+      {
+        "model": "srp_core:block/parasitecanister_bag"
+      },
+      {
+        "model": "srp_core:block/parasitecanister_bag",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitecanister_bag",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitecanister_bag",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "srp_core:block/brusewood_planks"
+    },
+    "stage=1": {
+      "model": "srp_core:block/brusewood_planks"
+    },
+    "stage=2": {
+      "model": "srp_core:block/brusewood_planks"
+    },
+    "stage=3": {
+      "model": "srp_core:block/brusewood_planks"
+    },
+    "stage=4": {
+      "model": "srp_core:block/brusewood_planks"
+    },
+    "stage=5": {
+      "model": "srp_core:block/brusewood_planks"
+    }
+  }
+}

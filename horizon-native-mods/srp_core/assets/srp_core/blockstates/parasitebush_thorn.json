@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=thorn": [
+      {
+        "model": "srp_core:block/parasitebush_thorn"
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorn",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorn",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitebush_thorn",
+        "y": 270
+      }
+    ]
+  }
+}

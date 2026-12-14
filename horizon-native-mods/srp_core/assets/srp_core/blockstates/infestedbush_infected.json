@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=infected": [
+      {
+        "model": "srp_core:block/infestedbush_infected"
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_infected",
+        "y": 270
+      }
+    ]
+  }
+}

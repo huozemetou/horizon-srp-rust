@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 120.0,
+    "minecraft:movement_speed": 0.255,
+    "minecraft:attack_damage": 40.0
+  },
+  "model": "srp_core:monster/esor",
+  "texture": "srp_core:entity/monster/esor",
+  "sounds": {
+    "ambient": "srp_core:esor.growl",
+    "hurt": "srp_core:esor.hurt",
+    "death": "srp_core:esor.death"
+  }
+}

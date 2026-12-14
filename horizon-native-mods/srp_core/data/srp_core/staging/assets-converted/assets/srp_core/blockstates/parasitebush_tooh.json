@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=tooh": [
+      {
+        "model": "srp_core:block/parasitebush_tooh"
+      },
+      {
+        "model": "srp_core:block/parasitebush_tooh",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitebush_tooh",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitebush_tooh",
+        "y": 270
+      }
+    ]
+  }
+}

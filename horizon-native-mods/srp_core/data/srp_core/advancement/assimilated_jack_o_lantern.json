@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "has_ingredients": {
+      "conditions": {
+        "items": [
+          {
+            "item": "srp_core:assimilated_pumpkin"
+          },
+          {
+            "item": "minecraft:torch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_ingredients"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "srp_core:assimilated_jack_o_lantern"
+    ]
+  }
+}

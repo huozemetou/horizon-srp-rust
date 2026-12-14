@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "generated_by": "tools/verify_resourcepack.py",
+  "totals": {
+    "blockstate_files": 409,
+    "model_files": 931,
+    "texture_png_files": 792,
+    "sound_events": 432,
+    "sound_ogg_refs": 1416,
+    "sound_oggs_present_live": 1416,
+    "errors": 0,
+    "known_unreachable": 0
+  },
+  "errors": [],
+  "known_unreachable": [],
+  "model_coverage": {
+    "block_ids_total": 387,
+    "block_ids_with_blockstate": 387,
+    "missing_block_ids": [],
+    "item_ids_total": 298,
+    "item_ids_with_model": 283,
+    "missing_item_ids": [
+      "ada_burrower_drop",
+      "bow_core",
+      "bow_grip",
+      "bow_lowerlimb",
+      "bow_string",
+      "bow_upperlimb",
+      "itemmobspawner_flam",
+      "itemmobspawner_worker",
+      "relay_report",
+      "scythe_back",
+      "scythe_blade",
+      "scythe_core",
+      "scythe_handle",
+      "scythe_head",
+      "vector_report"
+    ]
+  },
+  "lang_ok": true
+}

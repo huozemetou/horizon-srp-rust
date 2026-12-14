@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": "srp_core:bone",
+    "C": "srp_core:assimilated_flesh"
+  },
+  "pattern": [
+    " A ",
+    "CA ",
+    "C  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:dried_tendons"
+  },
+  "type": "minecraft:crafting_shaped"
+}

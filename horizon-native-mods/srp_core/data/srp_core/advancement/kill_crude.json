@@ -1,0 +1,110 @@
+{
+  "criteria": {
+    "k_crux": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:crux"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_heed": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:heed"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_host": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:host"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_hostii": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:hostii"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_incomplete_medium": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:incompleteform_medium"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_incomplete_small": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:incompleteform_small"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_movingflesh": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:movingflesh"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "k_thrall": {
+      "conditions": {
+        "entity": {
+          "type": "srp_core:thrall"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.kill_crude.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:crude_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.kill_crude.title"
+    }
+  },
+  "parent": "srp_core:kill_adapted",
+  "requirements": [
+    [
+      "k_crux"
+    ],
+    [
+      "k_heed"
+    ],
+    [
+      "k_incomplete_medium"
+    ],
+    [
+      "k_incomplete_small"
+    ],
+    [
+      "k_host"
+    ],
+    [
+      "k_hostii"
+    ],
+    [
+      "k_thrall"
+    ],
+    [
+      "k_movingflesh"
+    ]
+  ]
+}

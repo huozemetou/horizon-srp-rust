@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "has_purifier": {
+      "conditions": {
+        "items": [
+          {
+            "item": "srp_core:biomepurifier"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.peacekeeper.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:biomepurifier"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.peacekeeper.title"
+    }
+  },
+  "parent": "srp_core:firmamentum_root"
+}

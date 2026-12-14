@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "srp_core:block/parasitebush_tooh_node"
+  }
+}

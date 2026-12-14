@@ -1,0 +1,392 @@
+tile.node_lamp_off.name	Node Lamp
+tile.node_lamp_on.name	Node Lamp (On)
+tile.relay_base.name	§7Relay Terminal
+tile.relay_middle.name	§7Relay Structure
+tile.relay_roof.name	§7Relay Antenna
+tile.relaycontroller.name	§6Relay Controller
+tile.srparasites.alveoli.name	Alveoli
+tile.srparasites.alveoli_growth.name	Alveoli Growth
+tile.srparasites.ashen_glass.name	Ashen Glass
+tile.srparasites.ashen_glass_pane.name	Ashen Glass Pane
+tile.srparasites.assimilated_blossom.name	Assimilated Blossom
+tile.srparasites.assimilated_jack_o_lantern.name	Assimilated Jack o'Lantern
+tile.srparasites.assimilated_pumpkin.name	Assimilated Pumpkin
+tile.srparasites.assimilated_reed.name	Assimilated Sugar Cane
+tile.srparasites.biomass_block.name	Biomass Block
+tile.srparasites.biomeheart.name	Hive Core
+tile.srparasites.biomepurifier.name	§bBiome Purifier
+tile.srparasites.bloody_glass.name	Bloody Glass
+tile.srparasites.bloody_glass_pane.name	Bloody Glass Pane
+tile.srparasites.bloodyice.name	Bloody Ice
+tile.srparasites.brucewood_button.name	Bruisewood Button
+tile.srparasites.bruisewood_bookshelf.name	Bruisewood Bookshelf
+tile.srparasites.bruisewood_fence.name	Bruisewood Fence
+tile.srparasites.bruisewood_ladder.name	Bruisewood Ladder
+tile.srparasites.bruisewood_plank_slab.name	Bruisewood Plank Slab
+tile.srparasites.bruisewood_plank_slab_double.name	Bruisewood Plank Double Slab
+tile.srparasites.bruisewood_plank_stairs.name	Bruisewood Plank Stairs
+tile.srparasites.bruisewood_plank_wall.name	Bruisewood Plank Wall
+tile.srparasites.brusewood_planks.name	Bruisewood Planks
+tile.srparasites.brusewood_pressure_plate.name	Bruisewood Pressure Plate
+tile.srparasites.brusewood_trapdoor.name	Bruisewood Trapdoor
+tile.srparasites.canisteractive.name	Gluttonous Cyst
+tile.srparasites.colonyheart.name	Parasitic Colony Core
+tile.srparasites.colonyoutpost.name	Parasitic Colony Outpost
+tile.srparasites.consumed_bookshelf.name	Consumed Bookshelf
+tile.srparasites.consumed_button.name	Consumed Button
+tile.srparasites.consumed_fence.name	Consumed Fence
+tile.srparasites.consumed_ladder.name	Consumed Ladder
+tile.srparasites.consumed_plank_slab.name	Consumed Plank Slab
+tile.srparasites.consumed_plank_slab_double.name	Consumed Plank Double Slab
+tile.srparasites.consumed_plank_wall.name	Consumed Plank Wall
+tile.srparasites.consumed_planks.name	Consumed Planks
+tile.srparasites.consumed_planks_stairs.name	Consumed Plank Stairs
+tile.srparasites.consumed_pot.name	Consumed Flower Pot
+tile.srparasites.consumed_pressure_plate.name	Consumed Pressure Plate
+tile.srparasites.consumed_trapdoor.name	Consumed Trapdoor
+tile.srparasites.consumed_workbench.name	Consumed Crafting Table
+tile.srparasites.cooked_flesh.name	Cooked Flesh
+tile.srparasites.cooked_flesh_bookshelf.name	Cooked Flesh Bookshelf
+tile.srparasites.cooked_flesh_button.name	Cooked Flesh Button
+tile.srparasites.cooked_flesh_fence.name	Cooked Flesh Fence
+tile.srparasites.cooked_flesh_ladder.name	Cooked Flesh Ladder
+tile.srparasites.cooked_flesh_planks.name	Cooked Flesh Planks
+tile.srparasites.cooked_flesh_pressure_plate.name	Cooked Flesh Pressure Plate
+tile.srparasites.cooked_flesh_slab.name	Cooked Flesh Plank Slab
+tile.srparasites.cooked_flesh_stairs.name	Cooked Flesh Stairs
+tile.srparasites.dead_head_plank_slab.name	Deadhead Plank Slab
+tile.srparasites.dead_head_plank_slab_double.name	Deadhead Plank Double Slab
+tile.srparasites.deadhead_bookshelf.name	Deadhead Bookshelf
+tile.srparasites.deadhead_button.name	Deadhead Button
+tile.srparasites.deadhead_fence.name	Deadhead Fence
+tile.srparasites.deadhead_grass_short.name	Short Deadhead Vines
+tile.srparasites.deadhead_grass_tall.name	Long Deadhead Vines
+tile.srparasites.deadhead_ladder.name	Deadhead Ladder
+tile.srparasites.deadhead_leaves.name	Deadhead Leaves
+tile.srparasites.deadhead_plank_stairs.name	Deadhead Stairs
+tile.srparasites.deadhead_pressure_plate.name	Deadhead Pressure Plate
+tile.srparasites.dermoid_cyst.name	Dermoid Cyst
+tile.srparasites.diseased_sponge.name	Diseased Sponge
+tile.srparasites.dispatchern.name	§cDispatcher Nidus
+tile.srparasites.epitome_infestation_warp_diffuser.name	Epitome Infestation Warp Diffuser
+tile.srparasites.esca_bulb.name	Esca Bulb
+tile.srparasites.esca_bulb_black.name	Esca Bulb (Black)
+tile.srparasites.esca_bulb_blue.name	Esca Bulb (Blue)
+tile.srparasites.esca_bulb_brown.name	Esca Bulb (Brown)
+tile.srparasites.esca_bulb_cyan.name	Esca Bulb (Cyan)
+tile.srparasites.esca_bulb_gray.name	Esca Bulb (Gray)
+tile.srparasites.esca_bulb_green.name	Esca Bulb (Green)
+tile.srparasites.esca_bulb_light_blue.name	Esca Bulb (Light Blue)
+tile.srparasites.esca_bulb_light_gray.name	Esca Bulb (Light Gray)
+tile.srparasites.esca_bulb_lime.name	Esca Bulb (Lime)
+tile.srparasites.esca_bulb_magenta.name	Esca Bulb (Magenta)
+tile.srparasites.esca_bulb_orange.name	Esca Bulb (Orange)
+tile.srparasites.esca_bulb_pink.name	Esca Bulb (Pink)
+tile.srparasites.esca_bulb_purple.name	Esca Bulb (Purple)
+tile.srparasites.esca_bulb_red.name	Esca Bulb (Red)
+tile.srparasites.esca_bulb_white.name	Esca Bulb (White)
+tile.srparasites.esca_bulb_yellow.name	Esca Bulb (Yellow)
+tile.srparasites.evolutionlure_eight.name	Lure (§dConcentrated++§f)
+tile.srparasites.evolutionlure_five.name	Lure (§2Substantial§f)
+tile.srparasites.evolutionlure_four.name	Lure (§eStable§f)
+tile.srparasites.evolutionlure_nine.name	Lure (§5Overloaded§f)
+tile.srparasites.evolutionlure_one.name	Lure (§4Weakened§f)
+tile.srparasites.evolutionlure_seven.name	Lure (§bConcentrated+§f)
+tile.srparasites.evolutionlure_six.name	Lure (§aConcentrated§f)
+tile.srparasites.evolutionlure_ten.name	Lure (§9Anomalous§f)
+tile.srparasites.evolutionlure_three.name	Lure (§6Slender§f)
+tile.srparasites.evolutionlure_two.name	Lure (§cFaint§f)
+tile.srparasites.flesh_bookshelf.name	Flesh Bookshelf
+tile.srparasites.flesh_button.name	Flesh Button
+tile.srparasites.flesh_fence.name	Flesh Fence
+tile.srparasites.flesh_ladder.name	Flesh Ladder
+tile.srparasites.flesh_planks.name	Flesh Planks
+tile.srparasites.flesh_pressure_plate.name	Flesh Pressure Plate
+tile.srparasites.flesh_slab.name	Flesh Plank Slab
+tile.srparasites.flesh_stairs.name	Flesh Plank Stairs
+tile.srparasites.fog_nullifier.name	Fog Nullifier
+tile.srparasites.frost_weathered_stone_slab.name	Frost Weathered Stone Slab
+tile.srparasites.frost_weathered_stone_slab_double.name	Frost Weathered Stone Double Slab
+tile.srparasites.frost_weathered_stone_stairs.name	Frost Weathered Stone Stairs
+tile.srparasites.goreada_big.name	Adapted Remains (L)
+tile.srparasites.goreada_flat.name	Adapted Remains (M)
+tile.srparasites.goreada_small.name	Adapted Remains (S)
+tile.srparasites.gorefer_big.name	Feral Remains (L)
+tile.srparasites.gorefer_flat.name	Feral Remains (M)
+tile.srparasites.gorefer_small.name	Feral Remains (S)
+tile.srparasites.goremar_big.name	Assimara Remains (L)
+tile.srparasites.goremar_flat.name	Assimara Remains (M)
+tile.srparasites.goremar_small.name	Assimara Remains (S)
+tile.srparasites.gorepri_big.name	Primitive Remains (L)
+tile.srparasites.gorepri_flat.name	Primitive Remains (M)
+tile.srparasites.gorepri_small.name	Primitive Remains (S)
+tile.srparasites.gorepur_big.name	Pure Remains (L)
+tile.srparasites.gorepur_flat.name	Pure Remains (M)
+tile.srparasites.gorepur_small.name	Pure Remains (S)
+tile.srparasites.goresim_big.name	Assimilated Remains (L)
+tile.srparasites.goresim_flat.name	Assimilated Remains (M)
+tile.srparasites.goresim_small.name	Assimilated Remains (S)
+tile.srparasites.goth_bookshelf.name	Goth Bookshelf
+tile.srparasites.goth_button.name	Goth Button
+tile.srparasites.goth_fence.name	Goth Fence
+tile.srparasites.goth_ladder.name	Goth Ladder
+tile.srparasites.goth_plank_slab.name	Goth Plank Slab
+tile.srparasites.goth_plank_slab_double.name	Goth Plank Double Slab
+tile.srparasites.goth_plank_wall.name	Goth Plank Wall
+tile.srparasites.goth_planks.name	Goth Planks
+tile.srparasites.goth_planks_stairs.name	Goth Planks Stairs
+tile.srparasites.goth_pressure_plate.name	Goth Pressure Plate
+tile.srparasites.goth_stem.name	Goth Stem
+tile.srparasites.gothshroom.name	Gothshroom
+tile.srparasites.hair_follicle_block.name	Bronchial Tube
+tile.srparasites.harlequinn_glass.name	Harlequinn Glass
+tile.srparasites.harlequinn_glass_pane.name	Harlequinn Glass Pane
+tile.srparasites.harlequinn_grass.name	Harlequinn Grass Block
+tile.srparasites.harleskinn_block.name	Harleskinn Block
+tile.srparasites.harleskinn_block_slab.name	Harleskinn Block Slab
+tile.srparasites.harleskinn_block_slab_double.name	Harleskinn Block Double Slab
+tile.srparasites.harleskinn_fence.name	Harleskinn Fence
+tile.srparasites.harleskinn_slab.name	Harleskinn Slab
+tile.srparasites.harleskinn_stairs.name	Harleskinn Stairs
+tile.srparasites.hirsute_hair.name	Hirsute Hair
+tile.srparasites.inf_ss.name	Infested Sandstone
+tile.srparasites.inf_ss_chiseled.name	Chiseled Infested Sandstone
+tile.srparasites.inf_ss_cut.name	Chiseled Cut Sandstone
+tile.srparasites.infestation_purifier.name	Creative Infestation Purifier
+tile.srparasites.infested_bookshelf.name	Infested Bookshelf
+tile.srparasites.infested_button.name	Infested Button
+tile.srparasites.infested_cactus.name	Infested Cactus
+tile.srparasites.infested_cobblestone.name	Infested Cobblestone
+tile.srparasites.infested_cobblestone_slab.name	Infested Cobblestone Slab
+tile.srparasites.infested_cobblestone_slab_double.name	Infested Cobblestone Double Slab
+tile.srparasites.infested_column.name	Infested Column
+tile.srparasites.infested_dirt_slab.name	Infested Dirt Slab
+tile.srparasites.infested_dirt_slab_double.name	Infested Dirt Double Slab
+tile.srparasites.infested_fence.name	Infested Fence
+tile.srparasites.infested_furnace.name	Infested Furnace
+tile.srparasites.infested_furnace_lit.name	Infested Furnace
+tile.srparasites.infested_glass.name	Infested Glass
+tile.srparasites.infested_glass_pane.name	Infested Glass Pane
+tile.srparasites.infested_ladder.name	Infested Ladder
+tile.srparasites.infested_leaves.name	Infested Leaves
+tile.srparasites.infested_leaves_fast.name	Infested Leaves (Fast)
+tile.srparasites.infested_plank_slab.name	Infested Plank Slab
+tile.srparasites.infested_plank_wall.name	Infested Plank Wall
+tile.srparasites.infested_planks.name	Infested Planks
+tile.srparasites.infested_planks_stairs.name	Infested Planks Stairs
+tile.srparasites.infested_polished_stone_bricks_stairs.name	Infested Polished Stone Bricks Stairs
+tile.srparasites.infested_pot.name	Infested Flower Pot
+tile.srparasites.infested_pressure_plate.name	Infested Pressure Plate
+tile.srparasites.infested_sandstone_slab.name	Infested Sandstone Slab
+tile.srparasites.infested_sandstone_slab_double.name	Infested Sandstone Double Slab
+tile.srparasites.infested_sandstone_stairs.name	Infested Sandstone Stairs
+tile.srparasites.infested_sandstone_wall.name	Infested Sandstone Wall
+tile.srparasites.infested_stone_brick_slab.name	Infested Stone Brick Slab
+tile.srparasites.infested_stone_brick_slab_double.name	Infested Stone Brick Double Slab
+tile.srparasites.infested_stone_brick_wall.name	Infested Stone Brick Wall
+tile.srparasites.infested_stone_bricks.name	Infested Stone Bricks
+tile.srparasites.infested_stone_bricks_stairs.name	Infested Stone Bricks Stairs
+tile.srparasites.infested_stone_polished.name	Polished Infested Stone
+tile.srparasites.infested_stone_slab.name	Infested Stone Slab
+tile.srparasites.infested_stone_slab_double.name	Infested Stone Double Slab
+tile.srparasites.infested_stone_stairs.name	Infested Stone Stairs
+tile.srparasites.infested_terracotta.name	Infested Terracotta
+tile.srparasites.infested_terracotta_slab.name	Infested Terracotta Slab
+tile.srparasites.infested_terracotta_slab_double.name	Infested Terracotta Double Slab
+tile.srparasites.infested_workbench.name	Infested Crafting Table
+tile.srparasites.infestedbush_arc.name	Infested Vein Roots
+tile.srparasites.infestedbush_flower1.name	Infested Vein Sprout
+tile.srparasites.infestedbush_grass1.name	Infested Vein Branches
+tile.srparasites.infestedbush_infected.name	Infested Vein Thorns
+tile.srparasites.infestedbush_spine.name	Infested Veins Bush
+tile.srparasites.infestedbush_vine.name	Infested Vein Coil
+tile.srparasites.infestedore_co.name	Pestilential Coal Ore
+tile.srparasites.infestedore_dia.name	Pestilential Diamond Ore
+tile.srparasites.infestedore_eme.name	Pestilential Emerald Ore
+tile.srparasites.infestedore_gol.name	Pestilential Gold Ore
+tile.srparasites.infestedore_iro.name	Pestilential Iron Ore
+tile.srparasites.infestedore_lap.name	Pestilential Lapis Lazuli Ore
+tile.srparasites.infestedore_red.name	Pestilential Redstone Ore
+tile.srparasites.infestedore_un.name	Pestilential Ore
+tile.srparasites.infestedrubble.name	Infested Stone
+tile.srparasites.infestedrubble_wall.name	Infested Stone Wall
+tile.srparasites.infestedsand.name	Infested Sand
+tile.srparasites.infestedstain.name	Infested Dirt
+tile.srparasites.infestedstain_wall.name	Infested Dirt Wall
+tile.srparasites.infestedtrunk.name	Infested Log
+tile.srparasites.infestremain.name	Infested Residue
+tile.srparasites.infuser_furnace.name	Metallurgical Infuser Furnace
+tile.srparasites.lipoma_mass.name	Lipoma Mass
+tile.srparasites.locs_block.name	Locs Block
+tile.srparasites.locs_block_slab.name	Locs Block Slab
+tile.srparasites.locs_block_slab_double.name	Locs Block Double Slab
+tile.srparasites.moody_glass.name	Moody Glass
+tile.srparasites.moody_glass_pane.name	Moody Glass Pane
+tile.srparasites.node_redstone_lamp.name	Node Lamp
+tile.srparasites.parasite_barrier.name	Parasite Chunk Barrier §l|§r §oCreative-Only
+tile.srparasites.parasitebush_bine.name	Nerve Ringlet
+tile.srparasites.parasitebush_decanter.name	Decanter
+tile.srparasites.parasitebush_decanterempty.name	Empty Decanter
+tile.srparasites.parasitebush_eye.name	Terminal Blinder
+tile.srparasites.parasitebush_pop.name	Parasitic Vesicle
+tile.srparasites.parasitebush_tendril.name	Capillary Net
+tile.srparasites.parasitebush_thorn.name	Thornshade
+tile.srparasites.parasitebush_thorndead.name	Dead Thornshade
+tile.srparasites.parasitebush_thorndormat.name	Dormat Thornshade
+tile.srparasites.parasitebush_thorndormats.name	Dormat Thornshade
+tile.srparasites.parasitebush_thorntwo.name	Thornshade
+tile.srparasites.parasitebush_thorntwos.name	Thornshade
+tile.srparasites.parasitebush_tooh.name	Small Incisor
+tile.srparasites.parasitecanister_bag.name	Sac of Flesh
+tile.srparasites.parasitecanister_bag_wall.name	Sac of Flesh Wall
+tile.srparasites.parasitecanister_cyst.name	Vacuous Cyst
+tile.srparasites.parasitecanister_lump.name	Grotesque Lump
+tile.srparasites.parasitecanister_sac.name	§aBladder Sac
+tile.srparasites.parasitefog.name	Fog
+tile.srparasites.parasiteloot_common.name	Benign Growth
+tile.srparasites.parasiteloot_rare.name	Metastatic Mass
+tile.srparasites.parasiteloot_uncommon.name	Malignant Growth
+tile.srparasites.parasitemouth.name	Maw
+tile.srparasites.parasiteplank_deadhead.name	Deadhead Plank
+tile.srparasites.parasiteplank_deadhead_wall.name	Deadhead Plank Wall
+tile.srparasites.parasiteplank_deadheads.name	Deadhead Plank
+tile.srparasites.parasiterubble_bone.name	Fortified Bone
+tile.srparasites.parasiterubble_boneslabdouble.name	Fortified Bone Double Slab
+tile.srparasites.parasiterubble_boneslabhalf.name	Fortified Bone Half Slab
+tile.srparasites.parasiterubble_bonestairs.name	Fortified Bone Stairs
+tile.srparasites.parasiterubble_bricks.name	Hivestone Bricks
+tile.srparasites.parasiterubble_bricks_wall.name	Hivestone Brick Wall
+tile.srparasites.parasiterubble_bricksstairs.name	Hivestone Bricks Stairs
+tile.srparasites.parasiterubble_flesh.name	Concentrated Flesh Chunk
+tile.srparasites.parasiterubble_flesh_wall.name	Concentrated Flesh Wall
+tile.srparasites.parasiterubble_fleshstairs.name	Concentrated Flesh Stairs
+tile.srparasites.parasiterubble_fungus.name	Assimilated Fungus
+tile.srparasites.parasiterubble_fungusstairs.name	Assimilated Fungus Stairs
+tile.srparasites.parasiterubble_metal.name	Hivesteel
+tile.srparasites.parasiterubble_metal_wall.name	Hivesteel Wall
+tile.srparasites.parasiterubble_metalstairs.name	Hivesteel Stairs
+tile.srparasites.parasiterubble_obsidian.name	Bleeding Obsidian
+tile.srparasites.parasiterubble_obsidianstairs.name	Bleeding Obsidian Stairs
+tile.srparasites.parasiterubble_slabdouble.name	Fortified Bone
+tile.srparasites.parasiterubble_slabhalf.name	Fortified Bone Slab
+tile.srparasites.parasiterubble_stone.name	Hivestone
+tile.srparasites.parasiterubble_stonedebris.name	Hivestone Debris
+tile.srparasites.parasiterubble_stonedebrisstairs.name	Hivestone Debris Stairs
+tile.srparasites.parasiterubble_stonestairs.name	Hivestone Stairs
+tile.srparasites.parasiterubble_weathb.name	Weathered Bricks
+tile.srparasites.parasiterubble_weathb_wall.name	Weathered Brick Wall
+tile.srparasites.parasiterubble_weathbc.name	Weathered Cobblestone
+tile.srparasites.parasiterubble_weathbc_wall.name	Weathered Cobblestone Wall
+tile.srparasites.parasiterubble_weathbcs.name	Weathered Cobblestone
+tile.srparasites.parasiterubble_weathbs.name	Weathered Bricks
+tile.srparasites.parasiterubble_weathfs.name	Frost Weathered Stone
+tile.srparasites.parasiterubble_weathfs_wall.name	Frost Weathered Stone Wall
+tile.srparasites.parasiterubble_weathfss.name	Frost Weathered Stone
+tile.srparasites.parasiterubble_wood.name	Consumed Wood
+tile.srparasites.parasiterubble_woodstairs.name	Consumed Wood Stairs
+tile.srparasites.parasiterubbledense_biome.name	Reinforced Hivestone
+tile.srparasites.parasiterubbledense_biome_wall.name	Reinforced Hivestone Wall
+tile.srparasites.parasiterubbledense_biomestairs.name	Reinforced Hivestone Stairs
+tile.srparasites.parasiterubbledense_colony.name	Parasitic Compressed Colony Stone
+tile.srparasites.parasiterubbledense_colony_wall.name	Compressed Colony Stone Wall
+tile.srparasites.parasiterubbledense_colonystairs.name	Parasitic Compressed Colony Stone Stairs
+tile.srparasites.parasiterubbledense_wall.name	Compressed Hivestone
+tile.srparasites.parasiterubbledense_wallstairs.name	Compressed Hivestone Stairs
+tile.srparasites.parasiterubbleslabhalf_bone.name	Fortified Bone Slab
+tile.srparasites.parasiterubbleslabhalf_bricks.name	Hivestone Brick Slab
+tile.srparasites.parasiterubbleslabhalf_flesh.name	Concentrated Flesh Slab
+tile.srparasites.parasiterubbleslabhalf_fungus.name	Assimilated Fungus Slab
+tile.srparasites.parasiterubbleslabhalf_metal.name	Hivesteel Slab
+tile.srparasites.parasiterubbleslabhalf_obsidian.name	Bleeding Obsidian Slab
+tile.srparasites.parasiterubbleslabhalf_stone.name	Hivestone Slab
+tile.srparasites.parasiterubbleslabhalf_stonedebris.name	Hivestone Debris Slab
+tile.srparasites.parasiterubbleslabhalf_wood.name	Consumed Wood Slab
+tile.srparasites.parasitesapling_consumed.name	Consumed Sapling
+tile.srparasites.parasitesapling_deadhead.name	Deadhead Sapling
+tile.srparasites.parasitesapling_flowertall.name	Darkwood Sapling
+tile.srparasites.parasitesapling_infested.name	Infested Sapling
+tile.srparasites.parasitesapling_tree.name	Veinwood Sapling
+tile.srparasites.parasitesapling_treethin.name	Eyesore Sapling
+tile.srparasites.parasitestain_dirt.name	Hivesoil
+tile.srparasites.parasitestain_dirtstairs.name	Hivesoil Stairs
+tile.srparasites.parasitestain_feeler.name	Compressed Arteries
+tile.srparasites.parasitestain_feelerstairs.name	Compressed Arteries Stairs
+tile.srparasites.parasitestain_flesh.name	Flesh Chunk
+tile.srparasites.parasitestain_flesh_wall.name	Flesh Chunk Wall
+tile.srparasites.parasitestain_fleshstairs.name	Flesh Chunk Stairs
+tile.srparasites.parasitestain_mud.name	Visceral Mud
+tile.srparasites.parasitestain_mudstairs.name	Visceral Mud Stairs
+tile.srparasites.parasitestain_red.name	Contusion Block
+tile.srparasites.parasitestain_sackflesh.name	Sacked Flesh Block
+tile.srparasites.parasitestain_spore.name	Mycelium Network
+tile.srparasites.parasitestainslabdouble.name	Parasite Stain Double Slab
+tile.srparasites.parasitestainslabhalf_dirt.name	Hivesoil Slab
+tile.srparasites.parasitestainslabhalf_feeler.name	Compressed Artery Slab
+tile.srparasites.parasitestainslabhalf_mud.name	Visceral Mud Slab
+tile.srparasites.parasitestainslabhalf_red.name	Contusion Slab
+tile.srparasites.parasitestainslabhalf_sackflesh.name	Sacked Flesh Slab
+tile.srparasites.parasitestainslabhalf_sflesh.name	Flesh Chunk Slab
+tile.srparasites.parasitestainslabhalf_spore.name	Mycelium Network Slab
+tile.srparasites.parasitestructure.name	Incomplete Parasitic Colony Structure
+tile.srparasites.parasitetendril.name	Parasitic Tendril
+tile.srparasites.parasitethin.name	Thin Parasitic Log
+tile.srparasites.parasitetrunk_ball.name	Bruisewood Log
+tile.srparasites.parasitetrunk_ballstairs.name	Bruisewood Stairs
+tile.srparasites.parasitetrunk_circle.name	Circle Trunk
+tile.srparasites.parasitetrunk_deadhead.name	Deadhead Log
+tile.srparasites.parasitetrunk_plant.name	Darkwood Log
+tile.srparasites.parasitetrunk_plantstairs.name	Darkwood Stairs
+tile.srparasites.parasitetrunk_tree.name	Veinwood Log
+tile.srparasites.parasitetrunk_treestairs.name	Veinwood Stairs
+tile.srparasites.parasitic_colony_core_slab.name	Parasitic Colony Core Slab
+tile.srparasites.parasitic_colony_core_slab_double.name	Parasitic Colony Core Double Slab
+tile.srparasites.parasitic_compressed_colony_stone_slab.name	Parasitic Compressed Colony Stone Slab
+tile.srparasites.parasitic_compressed_colony_stone_slab_double.name	Parasitic Compressed Colony Stone Double Slab
+tile.srparasites.poland_skin_block.name	Poland Skin Block
+tile.srparasites.poland_skin_slab.name	Poland Skin Slab
+tile.srparasites.poland_skin_slab_double.name	Poland Skin Double Slab
+tile.srparasites.polished_infested_stone_slab.name	Polished Infested Stone Slab
+tile.srparasites.polished_infested_stone_slab_double.name	Polished Infested Stone Double Slab
+tile.srparasites.polished_infested_stone_wall.name	Polished Infested Stone Wall
+tile.srparasites.potted_assimilated_blossom.name	Potted Assimilated Blossom
+tile.srparasites.potted_consumed_assimilated_blossom.name	Consumed Potted Assimilated Blossom
+tile.srparasites.reinforced_hivestone_slab.name	Reinforced Hivestone Slab
+tile.srparasites.reinforced_hivestone_slab_double.name	Reinforced Hivestone Double Slab
+tile.srparasites.relay_base.name	Relay Terminal §l|§r §oBottom
+tile.srparasites.relay_middle.name	Relay Structure §l|§r §oMiddle
+tile.srparasites.relay_roof.name	Relay Antennas §l|§r §oTop
+tile.srparasites.relaycontroller.name	Relay Controller
+tile.srparasites.residue_block.name	Residue Block
+tile.srparasites.residue_brick_slab.name	Residue Brick Slab
+tile.srparasites.residue_brick_slab_double.name	Residue Brick Double Slab
+tile.srparasites.residue_bricks.name	Residue Bricks
+tile.srparasites.residue_plants.name	Residue Bloomings
+tile.srparasites.residue_stairs.name	Residue Brick Stairs
+tile.srparasites.residue_wall.name	Residue Wall
+tile.srparasites.sac_of_flesh_slab.name	Sac of Flesh Slab
+tile.srparasites.sac_of_flesh_slab_double.name	Sac of Flesh Double Slab
+tile.srparasites.semiorganic_block.name	Semi-organic Block
+tile.srparasites.sepia_glass.name	Sepia Glass
+tile.srparasites.sepia_glass_pane.name	Sepia Glass Pane
+tile.srparasites.shade_glass.name	Shade Glass
+tile.srparasites.shade_glass_pane.name	Shade Glass Pane
+tile.srparasites.shrouded_glass.name	Shrouded Glass
+tile.srparasites.shrouded_glass_pane.name	Shrouded Glass Pane
+tile.srparasites.sick_alveoli.name	Sick Alveoli
+tile.srparasites.snow_short_grass.name	Snowy Tall Grass
+tile.srparasites.snow_tall_grass.name	Snowy Double Tall Grass
+tile.srparasites.solid_alveoli_block.name	Solid Alveoli Block
+tile.srparasites.srpweb_one.name	§8Thin Webbing
+tile.srparasites.srpweb_three.name	§8Tarnished Webbing
+tile.srparasites.srpweb_two.name	§aToxicant Webbing
+tile.srparasites.thornshade.name	Thornshade
+tile.srparasites.tresses_hair.name	Tresses Hair
+tile.srparasites.trophy_boom_orb.name	Draconite Trophy
+tile.srparasites.trophy_void_orb.name	Kirin Trophy
+tile.srparasites.tunnel.name	Tunnel
+tile.srparasites.weathered_bricks_slab.name	Weathered Bricks Slab
+tile.srparasites.weathered_bricks_slab_double.name	Weathered Bricks Double Slab
+tile.srparasites.weathered_cobblestone_slab.name	Weathered Cobblestone Slab
+tile.srparasites.weathered_cobblestone_slab_double.name	Weathered Cobblestone Double Slab
+tile.srparasites.wheathered_bricks_stairs.name	Weathered Bricks Stairs
+tile.srparasites.wheathered_cobblestone_stairs.name	Weathered Cobblestone Stairs

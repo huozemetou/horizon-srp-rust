@@ -1,0 +1,1257 @@
+{
+  "entities": {
+    "abo_head": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityAboHead",
+      "config_array": "nuuhLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 60,
+          "item": "srp_core:lurecomponent1",
+          "quantity": 2
+        }
+      ],
+      "id_register": 76,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.nuuhLoot"
+    },
+    "ada_arachnida": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityRanracAdapted",
+      "config_array": "arachnidaadaptedloot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:lurecomponent4",
+          "quantity": 3
+        },
+        {
+          "always": true,
+          "chance": 80,
+          "item": "srp_core:ada_arachnida_drop",
+          "quantity": 3
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bone",
+          "quantity": 2
+        }
+      ],
+      "id_register": 58,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.arachnidaadaptedloot"
+    },
+    "ada_bolster": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityBanoAdapted",
+      "config_array": "zetmoadaptedloot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:lurecomponent4",
+          "quantity": 3
+        },
+        {
+          "always": true,
+          "chance": 80,
+          "item": "srp_core:ada_bolster_drop",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bone",
+          "quantity": 3
+        }
+      ],
+      "id_register": 56,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.zetmoadaptedloot"
+    },
+    "ada_devourer": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityLumAdapted",
+      "config_array": "lumadaptedloot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 40,
+          "item": "srp_core:ada_devourer_drop",
+          "quantity": 4
+        },
+        {
+          "always": false,
+          "chance": 30,
+          "item": "srp_core:lurecomponent4",
+          "quantity": 3
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 2
+        }
+      ],
+      "id_register": 81,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.lumadaptedloot"
+    },
+    "ada_longarms": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityShycoAdapted",
+      "config_array": "shycoadaptedloot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 60,
+          "item": "srp_core:ada_longarms_drop",
+          "quantity": 2
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent4",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bone",
+          "quantity": 2
+        }
+      ],
+      "id_register": 51,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.shycoadaptedloot"
+    },
+    "ada_manducater": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHullAdapted",
+      "config_array": "hulladaptedloot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:ada_manducater_drop",
+          "quantity": 1
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent4",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bone",
+          "quantity": 2
+        }
+      ],
+      "id_register": 52,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.hulladaptedloot"
+    },
+    "ada_reeker": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityNoglaAdapted",
+      "config_array": "noglaadaptedloot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:ada_reeker_drop",
+          "quantity": 3
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent4",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bone",
+          "quantity": 2
+        }
+      ],
+      "id_register": 54,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.noglaadaptedloot"
+    },
+    "ada_summoner": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityCanraAdapted",
+      "config_array": "canraadaptedloot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:ada_summoner_drop",
+          "quantity": 1
+        },
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:lurecomponent4",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bone",
+          "quantity": 2
+        }
+      ],
+      "id_register": 53,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.canraadaptedloot"
+    },
+    "ada_tozoon": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityWymoAdapted",
+      "config_array": "shycoLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 40,
+          "item": "srp_core:ada_longarms_drop",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 57,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.shycoLoot"
+    },
+    "ada_yelloweye": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityEmanaAdapted",
+      "config_array": "emanaadaptedloot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 80,
+          "item": "srp_core:ada_yelloweye_drop",
+          "quantity": 1
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent4",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 55,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.emanaadaptedloot"
+    },
+    "beckon_si": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityVenkrol",
+      "config_array": "venkrolLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:beckon_drop",
+          "quantity": 3
+        }
+      ],
+      "id_register": 16,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.venkrolLoot"
+    },
+    "beckon_sii": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityVenkrolSII",
+      "config_array": "venkrolsiiLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 60,
+          "item": "srp_core:beckon_drop",
+          "quantity": 7
+        }
+      ],
+      "id_register": 18,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.venkrolsiiLoot"
+    },
+    "beckon_siii": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityVenkrolSIII",
+      "config_array": "venkrolsiiiLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 80,
+          "item": "srp_core:beckon_drop",
+          "quantity": 10
+        }
+      ],
+      "id_register": 19,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.venkrolsiiiLoot"
+    },
+    "beckon_siv": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityVenkrolSIV",
+      "config_array": "venkrolsivLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 90,
+          "item": "srp_core:beckon_drop",
+          "quantity": 30
+        }
+      ],
+      "id_register": 41,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.venkrolsivLoot"
+    },
+    "bogle": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityLencia",
+      "config_array": "lenciaLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 70,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:hive_scrap",
+          "quantity": 7
+        }
+      ],
+      "id_register": 86,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.lenciaLoot"
+    },
+    "bomber_heavy": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityJinjo",
+      "config_array": "jinjoLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:hive_scrap",
+          "quantity": 7
+        }
+      ],
+      "id_register": 65,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.jinjoLoot"
+    },
+    "bomber_light": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityOmboo",
+      "config_array": "ombooLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        }
+      ],
+      "id_register": 47,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.ombooLoot"
+    },
+    "carrier_colony": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityVesta",
+      "config_array": "vestaLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:hive_scrap",
+          "quantity": 7
+        }
+      ],
+      "id_register": 88,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.vestaLoot"
+    },
+    "dispatcher_si": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityDod",
+      "config_array": "dodsiLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:dispatcher_drop",
+          "quantity": 7
+        }
+      ],
+      "id_register": 73,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.dodsiLoot"
+    },
+    "dispatcher_sii": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityDodSII",
+      "config_array": "dodsiiLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 65,
+          "item": "srp_core:dispatcher_drop",
+          "quantity": 15
+        }
+      ],
+      "id_register": 77,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.dodsiiLoot"
+    },
+    "dispatcher_siii": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityDodSIII",
+      "config_array": "dodsiiiLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 90,
+          "item": "srp_core:dispatcher_drop",
+          "quantity": 30
+        }
+      ],
+      "id_register": 78,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.dodsiiiLoot"
+    },
+    "dispatcher_siv": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityDodSIV",
+      "config_array": "dodsivLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 100,
+          "item": "srp_core:dispatcher_drop",
+          "quantity": 70
+        }
+      ],
+      "id_register": 79,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.dodsivLoot"
+    },
+    "draconite": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHeblu",
+      "config_array": "hebluLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 100,
+          "item": "srp_core:false_apple",
+          "quantity": 1
+        }
+      ],
+      "id_register": 309,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.hebluLoot"
+    },
+    "fer_bear": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityFerBear",
+      "config_array": "ferbearLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:fishlin",
+          "quantity": 3
+        }
+      ],
+      "id_register": 306,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.ferbearLoot"
+    },
+    "gnat": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityAta",
+      "config_array": "ataLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 30,
+          "item": "srp_core:lurecomponent1",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 30,
+          "item": "srp_core:hijacked_drop",
+          "quantity": 2
+        }
+      ],
+      "id_register": 91,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.ataLoot"
+    },
+    "grunt": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityFlog",
+      "config_array": "flogLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 70,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        }
+      ],
+      "id_register": 60,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.flogLoot"
+    },
+    "haunter": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityPheon",
+      "config_array": "pheonLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:hive_scrap",
+          "quantity": 7
+        }
+      ],
+      "id_register": 87,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.pheonLoot"
+    },
+    "hi_blaze": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHiBlaze",
+      "config_array": "hiblazeLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bloody_rod",
+          "quantity": 3
+        }
+      ],
+      "id_register": 302,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.hiblazeLoot"
+    },
+    "hi_golem": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHiGolem",
+      "config_array": "higolemLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:hijacked_drop",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bloody_iron_ingot",
+          "quantity": 3
+        }
+      ],
+      "id_register": 301,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.higolemLoot"
+    },
+    "hi_skeleton": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHiSkeleton",
+      "config_array": "hiskeletonLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:bloody_bone",
+          "quantity": 3
+        }
+      ],
+      "id_register": 303,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.hiskeletonLoot"
+    },
+    "host": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHost",
+      "config_array": "hostLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 7
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 4
+        }
+      ],
+      "id_register": 48,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.hostLoot"
+    },
+    "lice": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityViin",
+      "config_array": "viinLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 30,
+          "item": "srp_core:lurecomponent1",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 30,
+          "item": "srp_core:hijacked_drop",
+          "quantity": 2
+        }
+      ],
+      "id_register": 334,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.viinLoot"
+    },
+    "mar_bear": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntitySpeBear",
+      "config_array": "marbearLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:fishlin",
+          "quantity": 3
+        }
+      ],
+      "id_register": 330,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.marbearLoot"
+    },
+    "mar_villager": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntitySpeVillager",
+      "config_array": "marvillagerLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:false_apple",
+          "quantity": 1
+        }
+      ],
+      "id_register": 323,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.marvillagerLoot"
+    },
+    "marauder": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityEsor",
+      "config_array": "esorLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        }
+      ],
+      "id_register": 50,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.esorLoot"
+    },
+    "overseer": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityAlafha",
+      "config_array": "alafhaLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        }
+      ],
+      "id_register": 9,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.alafhaLoot"
+    },
+    "pri_arachnida": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityRanrac",
+      "config_array": "arachnidaLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 40,
+          "item": "srp_core:ada_arachnida_drop",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 38,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.arachnidaLoot"
+    },
+    "pri_bolster": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityBano",
+      "config_array": "zetmoLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 40,
+          "item": "srp_core:ada_bolster_drop",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 17,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.zetmoLoot"
+    },
+    "pri_devourer": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityLum",
+      "config_array": "lumLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 40,
+          "item": "srp_core:ada_devourer_drop",
+          "quantity": 2
+        },
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 66,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.lumLoot"
+    },
+    "pri_longarms": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityShyco",
+      "config_array": "shycoLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 40,
+          "item": "srp_core:ada_longarms_drop",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 1,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.shycoLoot"
+    },
+    "pri_manducater": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHull",
+      "config_array": "hullLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:ada_manducater_drop",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 7,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.hullLoot"
+    },
+    "pri_reeker": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityNogla",
+      "config_array": "noglaLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:ada_reeker_drop",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 10,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.noglaLoot"
+    },
+    "pri_summoner": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityCanra",
+      "config_array": "canraLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:ada_summoner_drop",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 8,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.canraLoot"
+    },
+    "pri_tozoon": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityWymo",
+      "config_array": "shycoLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 40,
+          "item": "srp_core:ada_longarms_drop",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 37,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.shycoLoot"
+    },
+    "pri_yelloweye": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityEmana",
+      "config_array": "emanaLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 60,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 40,
+          "item": "srp_core:ada_yelloweye_drop",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 4,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 4,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.emanaLoot"
+    },
+    "rupter": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityMudo",
+      "config_array": "mudoLoot",
+      "entries": [
+        {
+          "always": true,
+          "chance": 70,
+          "item": "srp_core:lurecomponent1",
+          "quantity": 2
+        }
+      ],
+      "id_register": 12,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.mudoLoot"
+    },
+    "seeker": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntitySoo",
+      "config_array": "ombooLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        }
+      ],
+      "id_register": 82,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.ombooLoot"
+    },
+    "sim_adventurer": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfPlayer",
+      "config_array": "infadventurerLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 40,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 5,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        }
+      ],
+      "id_register": 40,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infadventurerLoot"
+    },
+    "sim_bear": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfBear",
+      "config_array": "infbearLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 20,
+          "item": "srp_core:fishlin",
+          "quantity": 3
+        }
+      ],
+      "id_register": 49,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infbearLoot"
+    },
+    "sim_cow": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfCow",
+      "config_array": "infcowLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        }
+      ],
+      "id_register": 13,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infcowLoot"
+    },
+    "sim_enderman": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfEnderman",
+      "config_array": "infendermanLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 10,
+          "item": "srp_core:pearl",
+          "quantity": 1
+        }
+      ],
+      "id_register": 59,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infendermanLoot"
+    },
+    "sim_horse": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfHorse",
+      "config_array": "infhorseLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        }
+      ],
+      "id_register": 44,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infhorseLoot"
+    },
+    "sim_human": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfHuman",
+      "config_array": "infhumanLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        }
+      ],
+      "id_register": 6,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infhumanLoot"
+    },
+    "sim_pig": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfPig",
+      "config_array": "infpigLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 2
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        }
+      ],
+      "id_register": 26,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infpigLoot"
+    },
+    "sim_sheep": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfSheep",
+      "config_array": "infsheepLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        }
+      ],
+      "id_register": 14,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infsheepLoot"
+    },
+    "sim_villager": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfVillager",
+      "config_array": "infvillagerLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 5,
+          "item": "srp_core:false_apple",
+          "quantity": 1
+        }
+      ],
+      "id_register": 27,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infvillagerLoot"
+    },
+    "sim_wolf": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityInfWolf",
+      "config_array": "infwolfLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 20,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent2",
+          "quantity": 1
+        }
+      ],
+      "id_register": 15,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.infwolfLoot"
+    },
+    "thrall": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityMes",
+      "config_array": "thrallLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:assimilated_flesh",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:lurecomponent3",
+          "quantity": 1
+        },
+        {
+          "always": true,
+          "chance": 10,
+          "item": "srp_core:bone",
+          "quantity": 1
+        }
+      ],
+      "id_register": 80,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.thrallLoot"
+    },
+    "vigilante": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityAnged",
+      "config_array": "angedLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        }
+      ],
+      "id_register": 25,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.angedLoot"
+    },
+    "warden": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityGanro",
+      "config_array": "ganroLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        }
+      ],
+      "id_register": 33,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.ganroLoot"
+    },
+    "wraith": {
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityElvia",
+      "config_array": "elviaLoot",
+      "entries": [
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:lurecomponent5",
+          "quantity": 1
+        },
+        {
+          "always": false,
+          "chance": 80,
+          "item": "srp_core:hive_scrap",
+          "quantity": 7
+        }
+      ],
+      "id_register": 85,
+      "source": "SRPEventHandlerBus.setLoot switch; SRPConfigMobs.elviaLoot"
+    }
+  },
+  "entity_count": 61,
+  "exception_count": 7,
+  "exceptions": [
+    {
+      "entity": "ada_devourer",
+      "raw": "srpmeshi:devourercala;50;1;true",
+      "reason": "item belongs to another mod (srpmeshi)"
+    },
+    {
+      "entity": "buglin",
+      "raw": "srpmeshi:raw_buglin;50;1;true",
+      "reason": "item belongs to another mod (srpmeshi)"
+    },
+    {
+      "entity": "draconite",
+      "raw": "srparasites:trophy_boom_orb;100;1;true",
+      "reason": "item trophy_boom_orb is not declared by srp_core"
+    },
+    {
+      "entity": "fer_cow",
+      "raw": "srpmeshi:vilebeefr;40;1;true",
+      "reason": "item belongs to another mod (srpmeshi)"
+    },
+    {
+      "entity": "kirin",
+      "raw": "srparasites:trophy_void_orb;100;1;true",
+      "reason": "item trophy_void_orb is not declared by srp_core"
+    },
+    {
+      "entity": "pri_devourer",
+      "raw": "srpmeshi:devourercala;30;1;true",
+      "reason": "item belongs to another mod (srpmeshi)"
+    },
+    {
+      "entity": "sim_cow",
+      "raw": "srpmeshi:vilebeefr;30;1;true",
+      "reason": "item belongs to another mod (srpmeshi)"
+    }
+  ],
+  "generator": "tools/recover_entity_loot.py",
+  "reference": "SRParasites 1.10.9 (Forge 1.12.2)",
+  "schema": 1,
+  "semantics": {
+    "always_false": "one row chosen uniformly among all false rows, then rand(100) < chance and 1+rand(quantity) drops",
+    "always_true": "independent roll per row: rand(100) < chance, then 1+rand(quantity) drops",
+    "runtime_gates_not_reproduced": [
+      "DEBAR effect",
+      "COTH immunity NBT"
+    ]
+  },
+  "table_count": 114
+}

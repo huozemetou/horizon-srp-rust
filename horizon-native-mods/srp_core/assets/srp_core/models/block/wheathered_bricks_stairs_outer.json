@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "srp_core:block/parasiterubble_weathb",
+    "top": "srp_core:block/parasiterubble_weathb",
+    "side": "srp_core:block/parasiterubble_weathb"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "end=false,node=false,variant=bine": [
+      {
+        "model": "srp_core:block/parasitebush_bine"
+      },
+      {
+        "model": "srp_core:block/parasitebush_bine",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitebush_bine",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitebush_bine",
+        "y": 270
+      }
+    ]
+  }
+}

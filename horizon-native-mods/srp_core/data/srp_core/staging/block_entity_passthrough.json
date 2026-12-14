@@ -1,0 +1,89 @@
+{
+  "schema": "srp-core.block-entities/1",
+  "generated_by": "tools/build_structure_data.py",
+  "note": "Exact 1.12.2 block-entity NBT tags from reference structure NBTs. The generated StructureDef carries only id/size/palettes/blocks; no mod-facing block-entity NBT writer is exposed by the host (all block_entity_* functions are client-side), so these payloads are a documented read-only passthrough, not a runtime claim.",
+  "engine_schema_supported": false,
+  "block_entities": [
+    {
+      "structure_id": "srp_core:dh_village_blacksmith",
+      "source_path": "assets/srparasites/structures/dh_village_blacksmith.nbt",
+      "pos": [
+        5,
+        1,
+        1
+      ],
+      "state": 6,
+      "tag": {
+        "Items": [],
+        "id": "minecraft:chest",
+        "Lock": ""
+      }
+    },
+    {
+      "structure_id": "srp_core:dh_village_blacksmith",
+      "source_path": "assets/srparasites/structures/dh_village_blacksmith.nbt",
+      "pos": [
+        6,
+        2,
+        3
+      ],
+      "state": 7,
+      "tag": {
+        "CookTime": 0,
+        "BurnTime": 0,
+        "Items": [],
+        "id": "srparasites:infested_furnace",
+        "CurrentBurnTime": 0,
+        "CookTimeTotal": 200
+      }
+    },
+    {
+      "structure_id": "srp_core:dh_village_blacksmith",
+      "source_path": "assets/srparasites/structures/dh_village_blacksmith.nbt",
+      "pos": [
+        6,
+        3,
+        3
+      ],
+      "state": 7,
+      "tag": {
+        "CookTime": 0,
+        "BurnTime": 0,
+        "Items": [],
+        "id": "srparasites:infested_furnace",
+        "CurrentBurnTime": 0,
+        "CookTimeTotal": 200
+      }
+    },
+    {
+      "structure_id": "srp_core:meteor",
+      "source_path": "assets/srparasites/structures/meteor.nbt",
+      "pos": [
+        18,
+        9,
+        16
+      ],
+      "state": 15,
+      "tag": {
+        "Items": [],
+        "id": "srparasites:dermoid_cyst",
+        "Lock": ""
+      }
+    },
+    {
+      "structure_id": "srp_core:meteor",
+      "source_path": "assets/srparasites/structures/meteor.nbt",
+      "pos": [
+        22,
+        14,
+        22
+      ],
+      "state": 16,
+      "tag": {
+        "Items": [],
+        "id": "srparasites:dermoid_cyst",
+        "Lock": ""
+      }
+    }
+  ]
+}

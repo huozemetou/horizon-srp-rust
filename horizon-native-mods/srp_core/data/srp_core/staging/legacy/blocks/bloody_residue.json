@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:redstone_block",
+  "properties": {
+    "hardness": 0.5,
+    "light": 1
+  }
+}

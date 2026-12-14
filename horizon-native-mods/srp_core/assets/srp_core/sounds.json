@@ -1,0 +1,6544 @@
+{
+  "acanra.death": {
+    "category": "hostile",
+    "id": "srp_core:acanra.death",
+    "sounds": [
+      "srparasites:adaptedsummonerdeath"
+    ],
+    "subtitle": "subtitles.adasummonerdeath"
+  },
+  "acanra.growl": {
+    "category": "hostile",
+    "id": "srp_core:acanra.growl",
+    "sounds": [
+      "srparasites:adaptedsummonerliving1",
+      "srparasites:adaptedsummonerliving2",
+      "srparasites:adaptedsummonerliving3",
+      "srparasites:adaptedsummonerliving4",
+      "srparasites:adaptedsummonerliving5"
+    ],
+    "subtitle": "subtitles.adasummonerliving"
+  },
+  "acanra.hurt": {
+    "category": "hostile",
+    "id": "srp_core:acanra.hurt",
+    "sounds": [
+      "srparasites:adaptedsummonerhurt1",
+      "srparasites:adaptedsummonerhurt2",
+      "srparasites:adaptedsummonerhurt3"
+    ],
+    "subtitle": "subtitles.adasummonerhurt"
+  },
+  "acanra.special": {
+    "category": "hostile",
+    "id": "srp_core:acanra.special",
+    "sounds": [
+      "srparasites:adaptedsummonerscream"
+    ],
+    "subtitle": "subtitles.adasummonersummon"
+  },
+  "adaptation.full": {
+    "category": "hostile",
+    "id": "srp_core:adaptation.full",
+    "sounds": [
+      "srparasites:misc/adapted1",
+      "srparasites:misc/adapted2",
+      "srparasites:misc/adapted3"
+    ],
+    "subtitle": "subtitles.adaptationfull"
+  },
+  "adaptation.parcial": {
+    "category": "hostile",
+    "id": "srp_core:adaptation.parcial",
+    "sounds": [
+      "srparasites:misc/adaptating1",
+      "srparasites:misc/adaptating2",
+      "srparasites:misc/adaptating3"
+    ],
+    "subtitle": "subtitles.adaptationpart"
+  },
+  "adapted.v": {
+    "category": "hostile",
+    "id": "srp_core:adapted.v",
+    "sounds": [
+      "srparasites:misc/vomit"
+    ],
+    "subtitle": "subtitles.adavomit"
+  },
+  "aemana.death": {
+    "category": "hostile",
+    "id": "srp_core:aemana.death",
+    "sounds": [
+      "srparasites:adaptedyelloweyedeath"
+    ],
+    "subtitle": "subtitles.adayelloweyehurt"
+  },
+  "aemana.growl": {
+    "category": "hostile",
+    "id": "srp_core:aemana.growl",
+    "sounds": [
+      "srparasites:adaptedyelloweyeliving1",
+      "srparasites:adaptedyelloweyeliving2",
+      "srparasites:adaptedyelloweyeliving3"
+    ],
+    "subtitle": "subtitles.adayelloweyeliving"
+  },
+  "aemana.hurt": {
+    "category": "hostile",
+    "id": "srp_core:aemana.hurt",
+    "sounds": [
+      "srparasites:adaptedyelloweyehurt1",
+      "srparasites:adaptedyelloweyehurt2",
+      "srparasites:adaptedyelloweyehurt3"
+    ],
+    "subtitle": "subtitles.adayelloweyehurt"
+  },
+  "aemana.shootingpost": {
+    "category": "hostile",
+    "id": "srp_core:aemana.shootingpost",
+    "sounds": [
+      "srparasites:adaptedyelloweyeshooting"
+    ],
+    "subtitle": "subtitles.adayelloweyeshoot"
+  },
+  "agim.death": {
+    "category": "hostile",
+    "id": "srp_core:agim.death",
+    "sounds": [
+      "srparasites:ada_viscera_death"
+    ]
+  },
+  "agim.growl": {
+    "category": "hostile",
+    "id": "srp_core:agim.growl",
+    "sounds": [
+      "srparasites:ada_viscera_living_1",
+      "srparasites:ada_viscera_living_2",
+      "srparasites:ada_viscera_living_3",
+      "srparasites:ada_viscera_living_4"
+    ]
+  },
+  "agim.hurt": {
+    "category": "hostile",
+    "id": "srp_core:agim.hurt",
+    "sounds": [
+      "srparasites:ada_viscera_hurt_1",
+      "srparasites:ada_viscera_hurt_2",
+      "srparasites:ada_viscera_hurt_3"
+    ]
+  },
+  "ahull.death": {
+    "category": "hostile",
+    "id": "srp_core:ahull.death",
+    "sounds": [
+      "srparasites:adaptedmanducatordeath"
+    ],
+    "subtitle": "subtitles.adamandudeath"
+  },
+  "ahull.growl": {
+    "category": "hostile",
+    "id": "srp_core:ahull.growl",
+    "sounds": [
+      "srparasites:adaptedmanducatorliving1",
+      "srparasites:adaptedmanducatorliving2",
+      "srparasites:adaptedmanducatorliving3",
+      "srparasites:adaptedmanducatorliving4"
+    ],
+    "subtitle": "subtitles.adamanduliving"
+  },
+  "ahull.hurt": {
+    "category": "hostile",
+    "id": "srp_core:ahull.hurt",
+    "sounds": [
+      "srparasites:adaptedmanducatorhurt1",
+      "srparasites:adaptedmanducatorhurt2",
+      "srparasites:adaptedmanducatorhurt3"
+    ],
+    "subtitle": "subtitles.adamanduhurt"
+  },
+  "aiki.death": {
+    "category": "hostile",
+    "id": "srp_core:aiki.death",
+    "sounds": [
+      "srparasites:adapted_vermin_death"
+    ],
+    "subtitle": "subtitles.adaverminhurt"
+  },
+  "aiki.growl": {
+    "category": "hostile",
+    "id": "srp_core:aiki.growl",
+    "sounds": [
+      "srparasites:adapted_vermin_idle_1",
+      "srparasites:adapted_vermin_idle_2",
+      "srparasites:adapted_vermin_idle_3"
+    ],
+    "subtitle": "subtitles.adaverminidle"
+  },
+  "aiki.hurt": {
+    "category": "hostile",
+    "id": "srp_core:aiki.hurt",
+    "sounds": [
+      "srparasites:adapted_vermin_hurt_1",
+      "srparasites:adapted_vermin_hurt_2",
+      "srparasites:adapted_vermin_hurt_3"
+    ],
+    "subtitle": "subtitles.adaverminhurt"
+  },
+  "alafha.death": {
+    "category": "hostile",
+    "id": "srp_core:alafha.death",
+    "sounds": [
+      "srparasites:alafha_death"
+    ]
+  },
+  "alafha.growl": {
+    "category": "hostile",
+    "id": "srp_core:alafha.growl",
+    "sounds": [
+      "srparasites:alafha_growl",
+      "srparasites:alafha_growl1",
+      "srparasites:alafha_growl2"
+    ]
+  },
+  "alafha.hurt": {
+    "category": "hostile",
+    "id": "srp_core:alafha.hurt",
+    "sounds": [
+      "srparasites:alafha_hurt",
+      "srparasites:alafha_hurt1",
+      "srparasites:alafha_hurt2"
+    ]
+  },
+  "alafha.shooting": {
+    "category": "hostile",
+    "id": "srp_core:alafha.shooting",
+    "sounds": [
+      "srparasites:alafha_shooting"
+    ]
+  },
+  "alafha.shootingpost": {
+    "category": "hostile",
+    "id": "srp_core:alafha.shootingpost",
+    "sounds": [
+      "srparasites:alafha_shootingpost"
+    ]
+  },
+  "ancient": {
+    "category": "record",
+    "id": "srp_core:ancient",
+    "sounds": [
+      {
+        "name": "srparasites:misc/ancient",
+        "stream": true
+      }
+    ]
+  },
+  "ancient.mob": {
+    "category": "hostile",
+    "id": "srp_core:ancient.mob",
+    "sounds": [
+      "srparasites:misc/ancient"
+    ]
+  },
+  "ancient.pod": {
+    "category": "hostile",
+    "id": "srp_core:ancient.pod",
+    "sounds": [
+      "srparasites:misc/ancient_pods"
+    ]
+  },
+  "anged.death": {
+    "category": "hostile",
+    "id": "srp_core:anged.death",
+    "sounds": [
+      "srparasites:vigilantedeath"
+    ],
+    "subtitle": "subtitles.vigideath"
+  },
+  "anged.growl": {
+    "category": "hostile",
+    "id": "srp_core:anged.growl",
+    "sounds": [
+      "srparasites:vigilanteliving1",
+      "srparasites:vigilanteliving2",
+      "srparasites:vigilanteliving3",
+      "srparasites:vigilanteliving4"
+    ],
+    "subtitle": "subtitles.vigiliving"
+  },
+  "anged.hurt": {
+    "category": "hostile",
+    "id": "srp_core:anged.hurt",
+    "sounds": [
+      "srparasites:vigilantehurt1",
+      "srparasites:vigilantehurt2",
+      "srparasites:vigilantehurt3",
+      "srparasites:vigilantehurt4"
+    ],
+    "subtitle": "subtitles.vigihurt"
+  },
+  "anged.shooting": {
+    "category": "hostile",
+    "id": "srp_core:anged.shooting",
+    "sounds": [
+      "srparasites:anged_shooting"
+    ]
+  },
+  "anged.shootingpost": {
+    "category": "hostile",
+    "id": "srp_core:anged.shootingpost",
+    "sounds": [
+      "srparasites:anged_shootingpost"
+    ]
+  },
+  "anogla.death": {
+    "category": "hostile",
+    "id": "srp_core:anogla.death",
+    "sounds": [
+      "srparasites:adaptedreekerdeath"
+    ],
+    "subtitle": "subtitles.adareekerdeath"
+  },
+  "anogla.growl": {
+    "category": "hostile",
+    "id": "srp_core:anogla.growl",
+    "sounds": [
+      "srparasites:adaptedreekerliving1",
+      "srparasites:adaptedreekerliving2",
+      "srparasites:adaptedreekerliving3",
+      "srparasites:adaptedreekerliving4",
+      "srparasites:adaptedreekerliving5"
+    ],
+    "subtitle": "subtitles.adareekerliving"
+  },
+  "anogla.hurt": {
+    "category": "hostile",
+    "id": "srp_core:anogla.hurt",
+    "sounds": [
+      "srparasites:adaptedreekerhurt1",
+      "srparasites:adaptedreekerhurt2",
+      "srparasites:adaptedreekerhurt3",
+      "srparasites:adaptedreekerhurt4"
+    ],
+    "subtitle": "subtitles.adareekerhurt"
+  },
+  "aranrac.death": {
+    "category": "hostile",
+    "id": "srp_core:aranrac.death",
+    "sounds": [
+      "srparasites:adaptedarachnidadeath"
+    ],
+    "subtitle": "subtitles.adaarachdeath"
+  },
+  "aranrac.growl": {
+    "category": "hostile",
+    "id": "srp_core:aranrac.growl",
+    "sounds": [
+      "srparasites:adaptedarachnidaliving1",
+      "srparasites:adaptedarachnidaliving2",
+      "srparasites:adaptedarachnidaliving3",
+      "srparasites:adaptedarachnidaliving4"
+    ],
+    "subtitle": "subtitles.adaarachliving"
+  },
+  "aranrac.hurt": {
+    "category": "hostile",
+    "id": "srp_core:aranrac.hurt",
+    "sounds": [
+      "srparasites:adaptedarachnidahurt1",
+      "srparasites:adaptedarachnidahurt2",
+      "srparasites:adaptedarachnidahurt3"
+    ],
+    "subtitle": "subtitles.adaarachhurt"
+  },
+  "aranrac.step": {
+    "category": "hostile",
+    "id": "srp_core:aranrac.step",
+    "sounds": [
+      "srparasites:adaptedarachnidastep1",
+      "srparasites:adaptedarachnidastep2",
+      "srparasites:adaptedarachnidastep4",
+      "srparasites:adaptedarachnidastep3"
+    ]
+  },
+  "ashyco.death": {
+    "category": "hostile",
+    "id": "srp_core:ashyco.death",
+    "sounds": [
+      "srparasites:adaptedlongarmsdeath"
+    ]
+  },
+  "ashyco.growl": {
+    "category": "hostile",
+    "id": "srp_core:ashyco.growl",
+    "sounds": [
+      "srparasites:adaptedlongarmsliving1",
+      "srparasites:adaptedlongarmsliving2",
+      "srparasites:adaptedlongarmsliving3",
+      "srparasites:adaptedlongarmsliving4",
+      "srparasites:adaptedlongarmsliving5"
+    ]
+  },
+  "ashyco.hurt": {
+    "category": "hostile",
+    "id": "srp_core:ashyco.hurt",
+    "sounds": [
+      "srparasites:adaptedlongarmshurt1",
+      "srparasites:adaptedlongarmshurt2",
+      "srparasites:adaptedlongarmshurt3"
+    ]
+  },
+  "assenderman.death": {
+    "category": "hostile",
+    "id": "srp_core:assenderman.death",
+    "sounds": [
+      "srparasites:mob/assimara/enderman/death"
+    ],
+    "subtitle": "subtitles.assendermandeath"
+  },
+  "assenderman.growl": {
+    "category": "hostile",
+    "id": "srp_core:assenderman.growl",
+    "sounds": [
+      "srparasites:mob/assimara/enderman/idle1",
+      "srparasites:mob/assimara/enderman/idle2",
+      "srparasites:mob/assimara/enderman/idle3",
+      "srparasites:mob/assimara/enderman/idle4",
+      "srparasites:mob/assimara/enderman/idle5"
+    ],
+    "subtitle": "subtitles.assendermanliving"
+  },
+  "assenderman.hurt": {
+    "category": "hostile",
+    "id": "srp_core:assenderman.hurt",
+    "sounds": [
+      "srparasites:mob/assimara/enderman/hurt1",
+      "srparasites:mob/assimara/enderman/hurt2",
+      "srparasites:mob/assimara/enderman/hurt3",
+      "srparasites:mob/assimara/enderman/hurt4"
+    ],
+    "subtitle": "subtitles.assendermanhurt"
+  },
+  "assenderman.portal": {
+    "category": "hostile",
+    "id": "srp_core:assenderman.portal",
+    "sounds": [
+      "srparasites:mob/assimara/enderman/portal1",
+      "srparasites:mob/assimara/enderman/portal2"
+    ],
+    "subtitle": "subtitles.assendermanteleports"
+  },
+  "assimadventurer.death": {
+    "category": "hostile",
+    "id": "srp_core:assimadventurer.death",
+    "sounds": [
+      "srparasites:mob/assimilated/human/death"
+    ],
+    "subtitle": "subtitles.assimhumandeath"
+  },
+  "assimadventurer.growl": {
+    "category": "hostile",
+    "id": "srp_core:assimadventurer.growl",
+    "sounds": [
+      "srparasites:mob/assimilated/adventurer/breath1",
+      "srparasites:mob/assimilated/adventurer/breath2",
+      "srparasites:mob/assimilated/adventurer/breath3"
+    ],
+    "subtitle": "subtitles.assimadvliving"
+  },
+  "assimadventurer.hurt": {
+    "category": "hostile",
+    "id": "srp_core:assimadventurer.hurt",
+    "sounds": [
+      "srparasites:mob/assimilated/human/hurt1",
+      "srparasites:mob/assimilated/human/hurt2",
+      "srparasites:mob/assimilated/human/hurt3"
+    ],
+    "subtitle": "subtitles.assimhumanhurt"
+  },
+  "attack.bano": {
+    "category": "hostile",
+    "id": "srp_core:attack.bano",
+    "sounds": [
+      "srparasites:ada_bolster_special"
+    ]
+  },
+  "attack.emana": {
+    "category": "hostile",
+    "id": "srp_core:attack.emana",
+    "sounds": [
+      "srparasites:ada_yelloweye_special"
+    ]
+  },
+  "attack.gim": {
+    "category": "hostile",
+    "id": "srp_core:attack.gim",
+    "sounds": [
+      "srparasites:ada_viscera_special"
+    ]
+  },
+  "attack.nogla": {
+    "category": "hostile",
+    "id": "srp_core:attack.nogla",
+    "sounds": [
+      "srparasites:ada_reeker_special"
+    ]
+  },
+  "attack.ranrac": {
+    "category": "hostile",
+    "id": "srp_core:attack.ranrac",
+    "sounds": [
+      "srparasites:ada_arachnida_special"
+    ]
+  },
+  "attack.shyco": {
+    "category": "hostile",
+    "id": "srp_core:attack.shyco",
+    "sounds": [
+      "srparasites:ada_longarm_special"
+    ]
+  },
+  "attack.wymo": {
+    "category": "hostile",
+    "id": "srp_core:attack.wymo",
+    "sounds": [
+      "srparasites:mob/adapted/tozoon/special"
+    ],
+    "subtitle": "subtitles.tozoon.special"
+  },
+  "awymo.death": {
+    "category": "hostile",
+    "id": "srp_core:awymo.death",
+    "sounds": [
+      "srparasites:mob/adapted/tozoon/death"
+    ],
+    "subtitle": "subtitles.tozoon.death"
+  },
+  "awymo.dig": {
+    "category": "hostile",
+    "id": "srp_core:awymo.dig",
+    "sounds": [
+      "srparasites:mob/dig/digging1",
+      "srparasites:mob/dig/digging2",
+      "srparasites:mob/dig/digging3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "awymo.growl": {
+    "category": "hostile",
+    "id": "srp_core:awymo.growl",
+    "sounds": [
+      "srparasites:mob/adapted/tozoon/idle1",
+      "srparasites:mob/adapted/tozoon/idle2",
+      "srparasites:mob/adapted/tozoon/idle3",
+      "srparasites:mob/adapted/tozoon/idle4"
+    ],
+    "subtitle": "subtitles.tozoon.idle"
+  },
+  "awymo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:awymo.hurt",
+    "sounds": [
+      "srparasites:mob/adapted/tozoon/hurt1",
+      "srparasites:mob/adapted/tozoon/hurt2",
+      "srparasites:mob/adapted/tozoon/hurt3"
+    ],
+    "subtitle": "subtitles.tozoon.hurt"
+  },
+  "azaa.death": {
+    "category": "hostile",
+    "id": "srp_core:azaa.death",
+    "sounds": [
+      "srparasites:prim_burrower_digging_1"
+    ]
+  },
+  "azaa.dig": {
+    "category": "hostile",
+    "id": "srp_core:azaa.dig",
+    "sounds": [
+      "srparasites:mob/dig/digging1",
+      "srparasites:mob/dig/digging2",
+      "srparasites:mob/dig/digging3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "azaa.growl": {
+    "category": "hostile",
+    "id": "srp_core:azaa.growl",
+    "sounds": [
+      "srparasites:prim_burrower_digging_1",
+      "srparasites:prim_burrower_digging_2",
+      "srparasites:prim_burrower_digging_3"
+    ]
+  },
+  "azaa.hurt": {
+    "category": "hostile",
+    "id": "srp_core:azaa.hurt",
+    "sounds": [
+      "srparasites:prim_burrower_digging_1",
+      "srparasites:prim_burrower_digging_2",
+      "srparasites:prim_burrower_digging_3"
+    ]
+  },
+  "azetmo.death": {
+    "category": "hostile",
+    "id": "srp_core:azetmo.death",
+    "sounds": [
+      "srparasites:adaptedbolsterdeath"
+    ],
+    "subtitle": "subtitles.adabolsterdeath"
+  },
+  "azetmo.growl": {
+    "category": "hostile",
+    "id": "srp_core:azetmo.growl",
+    "sounds": [
+      "srparasites:adaptedbolsterliving1",
+      "srparasites:adaptedbolsterliving2",
+      "srparasites:adaptedbolsterliving3"
+    ],
+    "subtitle": "subtitles.adabolsterliving"
+  },
+  "azetmo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:azetmo.hurt",
+    "sounds": [
+      "srparasites:adaptedbolsterhurt1",
+      "srparasites:adaptedbolsterhurt2",
+      "srparasites:adaptedbolsterhurt3"
+    ],
+    "subtitle": "subtitles.adabolsterhurt"
+  },
+  "biome.heart": {
+    "category": "hostile",
+    "id": "srp_core:biome.heart",
+    "sounds": [
+      "srparasites:biome_heart"
+    ],
+    "subtitle": "subtitles.biomeheart"
+  },
+  "blizzard_reverse": {
+    "category": "ambient",
+    "id": "srp_core:blizzard_reverse",
+    "sounds": [
+      {
+        "name": "srparasites:misc/snow_reversal",
+        "stream": true
+      }
+    ]
+  },
+  "block.beckon.dig": {
+    "category": "block",
+    "id": "srp_core:block.beckon.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/beckon/dig1",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig1",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig1",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig2",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig2",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig2",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig3",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig3",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig3",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig4",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig4",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig4",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig5",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig5",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig5",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig6",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig6",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig6",
+        "pitch": 1.3,
+        "volume": 1.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.beckon.fall": {
+    "category": "block",
+    "id": "srp_core:block.beckon.fall",
+    "sounds": [
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.3,
+        "volume": 1.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.beckon.hit": {
+    "category": "block",
+    "id": "srp_core:block.beckon.hit",
+    "sounds": [
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.3,
+        "volume": 1.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.beckon.place": {
+    "category": "block",
+    "id": "srp_core:block.beckon.place",
+    "sounds": [
+      {
+        "name": "srparasites:block/beckon/dig1",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig1",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig1",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig2",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig2",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig2",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig3",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig3",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig3",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig4",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig4",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig4",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig5",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig5",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig5",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig6",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig6",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/dig6",
+        "pitch": 1.3,
+        "volume": 1.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.beckon.step": {
+    "category": "block",
+    "id": "srp_core:block.beckon.step",
+    "sounds": [
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step1",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step2",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step3",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step4",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step5",
+        "pitch": 1.3,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.1,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.2,
+        "volume": 1.5
+      },
+      {
+        "name": "srparasites:block/beckon/step6",
+        "pitch": 1.3,
+        "volume": 1.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.carcass.use": {
+    "category": "block",
+    "id": "srp_core:block.carcass.use",
+    "sounds": [
+      {
+        "name": "srparasites:block/lure/carcass",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:block/lure/carcass",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:block/lure/carcass",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.carcass.use"
+  },
+  "block.flesh.dig": {
+    "category": "block",
+    "id": "srp_core:block.flesh.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/dig1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/dig2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/dig2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/dig3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/dig3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/dig4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/dig4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.flesh.fall": {
+    "category": "block",
+    "id": "srp_core:block.flesh.fall",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.flesh.hit": {
+    "category": "block",
+    "id": "srp_core:block.flesh.hit",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.flesh.place": {
+    "category": "block",
+    "id": "srp_core:block.flesh.place",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/dig1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/dig2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/dig2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/dig3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/dig3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/dig4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/dig4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.flesh.step": {
+    "category": "block",
+    "id": "srp_core:block.flesh.step",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/step5",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.flesh_light.dig": {
+    "category": "block",
+    "id": "srp_core:block.flesh_light.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/light/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.flesh_light.fall": {
+    "category": "block",
+    "id": "srp_core:block.flesh_light.fall",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.flesh_light.hit": {
+    "category": "block",
+    "id": "srp_core:block.flesh_light.hit",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.flesh_light.place": {
+    "category": "block",
+    "id": "srp_core:block.flesh_light.place",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/light/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/dig4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.flesh_light.step": {
+    "category": "block",
+    "id": "srp_core:block.flesh_light.step",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step5",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/light/step6",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.fog": {
+    "category": "block",
+    "id": "srp_core:block.fog",
+    "sounds": [
+      {
+        "name": "srparasites:block/fog/fog1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/fog/fog2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/fog/fog3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/fog/fog1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/fog/fog2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/fog/fog3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/fog/fog1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/fog/fog2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/fog/fog3",
+        "pitch": 1.3
+      }
+    ]
+  },
+  "block.heart.dig": {
+    "category": "block",
+    "id": "srp_core:block.heart.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/heart/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/heart/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/heart/dig1",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.heart.hit": {
+    "category": "block",
+    "id": "srp_core:block.heart.hit",
+    "sounds": [
+      {
+        "name": "srparasites:block/flesh/heart/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step5",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step6",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step6",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/flesh/heart/step6",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.lure.dig": {
+    "category": "block",
+    "id": "srp_core:block.lure.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/lure/dig1",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/lure/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/dig1",
+        "pitch": 1.25
+      },
+      {
+        "name": "srparasites:block/lure/dig2",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/lure/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/dig2",
+        "pitch": 1.25
+      },
+      {
+        "name": "srparasites:block/lure/dig3",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/lure/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/dig3",
+        "pitch": 1.25
+      },
+      {
+        "name": "srparasites:block/lure/dig4",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/lure/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/dig4",
+        "pitch": 1.25
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.lure.fall": {
+    "category": "block",
+    "id": "srp_core:block.lure.fall",
+    "sounds": [
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.lure.hit": {
+    "category": "block",
+    "id": "srp_core:block.lure.hit",
+    "sounds": [
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.lure.place": {
+    "category": "block",
+    "id": "srp_core:block.lure.place",
+    "sounds": [
+      {
+        "name": "srparasites:block/lure/place1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/place1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/place1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/place2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/place2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/place2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/place3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/place3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/place3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/place4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/place4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/place4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.lure.step": {
+    "category": "block",
+    "id": "srp_core:block.lure.step",
+    "sounds": [
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/lure/step4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.lure.use": {
+    "category": "block",
+    "id": "srp_core:block.lure.use",
+    "sounds": [
+      {
+        "name": "srparasites:block/lure/use1",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:block/lure/use1",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:block/lure/use1",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:block/lure/use2",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:block/lure/use2",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:block/lure/use2",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.lure.use"
+  },
+  "block.purifier.dig": {
+    "category": "block",
+    "id": "srp_core:block.purifier.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/purifier/dig1",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/purifier/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/dig1",
+        "pitch": 1.25
+      },
+      {
+        "name": "srparasites:block/purifier/dig2",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/purifier/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/dig2",
+        "pitch": 1.25
+      },
+      {
+        "name": "srparasites:block/purifier/dig3",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/purifier/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/dig3",
+        "pitch": 1.25
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.purifier.fall": {
+    "category": "block",
+    "id": "srp_core:block.purifier.fall",
+    "sounds": [
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.purifier.hit": {
+    "category": "block",
+    "id": "srp_core:block.purifier.hit",
+    "sounds": [
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.purifier.place": {
+    "category": "block",
+    "id": "srp_core:block.purifier.place",
+    "sounds": [
+      {
+        "name": "srparasites:block/purifier/place1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/place1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/place1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/place2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/place2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/place2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/place3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/place3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/place3",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.purifier.step": {
+    "category": "block",
+    "id": "srp_core:block.purifier.step",
+    "sounds": [
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/purifier/step4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.purifier.use": {
+    "category": "block",
+    "id": "srp_core:block.purifier.use",
+    "sounds": [
+      {
+        "name": "srparasites:block/purifier/use1",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:block/purifier/use1",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:block/purifier/use1",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:block/purifier/use2",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:block/purifier/use2",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:block/purifier/use2",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:block/purifier/use3",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:block/purifier/use3",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:block/purifier/use3",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:block/purifier/use4",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:block/purifier/use4",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:block/purifier/use4",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.purifier.use"
+  },
+  "block.soil.dig": {
+    "category": "block",
+    "id": "srp_core:block.soil.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/soil/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/dig1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/dig2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/dig2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/dig3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/dig3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/dig4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/dig4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.soil.fall": {
+    "category": "block",
+    "id": "srp_core:block.soil.fall",
+    "sounds": [
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.soil.hit": {
+    "category": "block",
+    "id": "srp_core:block.soil.hit",
+    "sounds": [
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.soil.place": {
+    "category": "block",
+    "id": "srp_core:block.soil.place",
+    "sounds": [
+      {
+        "name": "srparasites:block/soil/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/dig1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/dig2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/dig2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/dig3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/dig3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/dig4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/dig4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.soil.step": {
+    "category": "block",
+    "id": "srp_core:block.soil.step",
+    "sounds": [
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step4",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step5",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step6",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/soil/step7",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.tunnel.dig": {
+    "category": "block",
+    "id": "srp_core:block.tunnel.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/tunnel/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/tunnel/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/tunnel/dig1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/tunnel/dig2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/tunnel/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/tunnel/dig2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/tunnel/dig3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/tunnel/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/tunnel/dig3",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.vomit.dig": {
+    "category": "block",
+    "id": "srp_core:block.vomit.dig",
+    "sounds": [
+      {
+        "name": "srparasites:block/vomit/dig1",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/vomit/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/dig1",
+        "pitch": 1.25
+      },
+      {
+        "name": "srparasites:block/vomit/dig2",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/vomit/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/dig2",
+        "pitch": 1.25
+      },
+      {
+        "name": "srparasites:block/vomit/dig3",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/vomit/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/dig3",
+        "pitch": 1.25
+      },
+      {
+        "name": "srparasites:block/vomit/dig4",
+        "pitch": 1.15
+      },
+      {
+        "name": "srparasites:block/vomit/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/dig4",
+        "pitch": 1.25
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.vomit.fall": {
+    "category": "block",
+    "id": "srp_core:block.vomit.fall",
+    "sounds": [
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.vomit.hit": {
+    "category": "block",
+    "id": "srp_core:block.vomit.hit",
+    "sounds": [
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.vomit.place": {
+    "category": "block",
+    "id": "srp_core:block.vomit.place",
+    "sounds": [
+      {
+        "name": "srparasites:block/vomit/dig1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/dig1",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/dig1",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/dig2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/dig2",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/dig2",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/dig3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/dig3",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/dig3",
+        "pitch": 1.3
+      },
+      {
+        "name": "srparasites:block/vomit/dig4",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:block/vomit/dig4",
+        "pitch": 1.2
+      },
+      {
+        "name": "srparasites:block/vomit/dig4",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.vomit.step": {
+    "category": "block",
+    "id": "srp_core:block.vomit.step",
+    "sounds": [
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.1,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.2,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step1",
+        "pitch": 1.3,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.1,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.2,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step2",
+        "pitch": 1.3,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.1,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.2,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step3",
+        "pitch": 1.3,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.1,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.2,
+        "volume": 4
+      },
+      {
+        "name": "srparasites:block/vomit/step4",
+        "pitch": 1.3,
+        "volume": 4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "blockinfest.break": {
+    "category": "block",
+    "id": "srp_core:blockinfest.break",
+    "sounds": [
+      "srparasites:blockinfest_break"
+    ]
+  },
+  "blockinfest.hit": {
+    "category": "block",
+    "id": "srp_core:blockinfest.hit",
+    "sounds": [
+      "srparasites:blockinfest_hit"
+    ]
+  },
+  "blockinfest.place": {
+    "category": "block",
+    "id": "srp_core:blockinfest.place",
+    "sounds": [
+      "srparasites:blockinfest_place"
+    ]
+  },
+  "blockinfest.step": {
+    "category": "block",
+    "id": "srp_core:blockinfest.step",
+    "sounds": [
+      "srparasites:blockinfest_step"
+    ]
+  },
+  "bodies.death": {
+    "category": "hostile",
+    "id": "srp_core:bodies.death",
+    "sounds": [],
+    "subtitle": "subtitles.abobodies.death"
+  },
+  "bodies.growl": {
+    "category": "hostile",
+    "id": "srp_core:bodies.growl",
+    "sounds": [
+      "srparasites:mob/abomination/body/idle1",
+      "srparasites:mob/abomination/body/idle2"
+    ],
+    "subtitle": "subtitles.abobodies.idle"
+  },
+  "bodies.hurt": {
+    "category": "hostile",
+    "id": "srp_core:bodies.hurt",
+    "sounds": [
+      {
+        "name": "srparasites:assimilatedsheephurt1",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedsheephurt2",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedsheephurt3",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedcowhurt1",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedcowhurt2",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedcowhurt3",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedpighurt1",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedpighurt2",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedpighurt3",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedhorsehurt1",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedhorsehurt2",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedhorsehurt3",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedwolfhurt1",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedwolfhurt2",
+        "pitch": 0.4
+      },
+      {
+        "name": "srparasites:assimilatedwolfhurt3",
+        "pitch": 0.4
+      }
+    ],
+    "subtitle": "subtitles.abobodies.hurt"
+  },
+  "buthol.boom": {
+    "category": "hostile",
+    "id": "srp_core:buthol.boom",
+    "sounds": [
+      "srparasites:buthol_explotion"
+    ],
+    "subtitle": "subtitles.entity.generic.explode"
+  },
+  "canra.death": {
+    "category": "hostile",
+    "id": "srp_core:canra.death",
+    "sounds": [
+      "srparasites:canra_death"
+    ]
+  },
+  "canra.growl": {
+    "category": "hostile",
+    "id": "srp_core:canra.growl",
+    "sounds": [
+      "srparasites:canra_growl"
+    ]
+  },
+  "canra.hurt": {
+    "category": "hostile",
+    "id": "srp_core:canra.hurt",
+    "sounds": [
+      "srparasites:canra_hurt"
+    ]
+  },
+  "canra.special": {
+    "category": "hostile",
+    "id": "srp_core:canra.special",
+    "sounds": [
+      "srparasites:canra_special"
+    ]
+  },
+  "carrier.death": {
+    "category": "hostile",
+    "id": "srp_core:carrier.death",
+    "sounds": [
+      "srparasites:carrierdeath"
+    ],
+    "subtitle": "subtitles.carrierdeath"
+  },
+  "carrier.growl": {
+    "category": "hostile",
+    "id": "srp_core:carrier.growl",
+    "sounds": [
+      "srparasites:carrierliving1",
+      "srparasites:carrierliving2"
+    ],
+    "subtitle": "subtitles.carrierliving"
+  },
+  "carrier.hurt": {
+    "category": "hostile",
+    "id": "srp_core:carrier.hurt",
+    "sounds": [
+      "srparasites:carrierhurt1",
+      "srparasites:carrierhurt2"
+    ],
+    "subtitle": "subtitles.carrierhurt"
+  },
+  "celestial.dark_days.ending": {
+    "category": "ambient",
+    "id": "srp_core:celestial.dark_days.ending",
+    "sounds": [
+      "srparasites:celestial/dark_days_ending"
+    ]
+  },
+  "celestial.dark_days.rumble": {
+    "category": "ambient",
+    "id": "srp_core:celestial.dark_days.rumble",
+    "sounds": [
+      {
+        "name": "srparasites:celestial/dark_days_rumble",
+        "stream": true
+      }
+    ]
+  },
+  "celestial.dark_days.start": {
+    "category": "ambient",
+    "id": "srp_core:celestial.dark_days.start",
+    "sounds": [
+      "srparasites:celestial/dark_days_start"
+    ]
+  },
+  "colony.one": {
+    "category": "hostile",
+    "id": "srp_core:colony.one",
+    "sounds": [
+      "srparasites:misc/colony1"
+    ]
+  },
+  "compendium.unlock.block": {
+    "category": "player",
+    "id": "srp_core:compendium.unlock.block",
+    "sounds": [
+      "srparasites:bestiary/block/unlock1",
+      "srparasites:bestiary/block/unlock2",
+      "srparasites:bestiary/block/unlock3",
+      "srparasites:bestiary/block/unlock4",
+      "srparasites:bestiary/block/unlock5",
+      "srparasites:bestiary/block/unlock6",
+      "srparasites:bestiary/block/unlock7",
+      "srparasites:bestiary/block/unlock8"
+    ],
+    "subtitle": "subtitles.compendium.unlocked"
+  },
+  "compendium.unlock.celestial": {
+    "category": "player",
+    "id": "srp_core:compendium.unlock.celestial",
+    "sounds": [
+      "srparasites:bestiary/celestial/unlock1",
+      "srparasites:bestiary/celestial/unlock2",
+      "srparasites:bestiary/celestial/unlock3",
+      "srparasites:bestiary/celestial/unlock4",
+      "srparasites:bestiary/celestial/unlock5",
+      "srparasites:bestiary/celestial/unlock6",
+      "srparasites:bestiary/celestial/unlock7",
+      "srparasites:bestiary/celestial/unlock8"
+    ],
+    "subtitle": "subtitles.compendium.unlocked"
+  },
+  "compendium.unlock.entity": {
+    "category": "player",
+    "id": "srp_core:compendium.unlock.entity",
+    "sounds": [
+      "srparasites:bestiary/entity/unlock1",
+      "srparasites:bestiary/entity/unlock2",
+      "srparasites:bestiary/entity/unlock3",
+      "srparasites:bestiary/entity/unlock4",
+      "srparasites:bestiary/entity/unlock5",
+      "srparasites:bestiary/entity/unlock6",
+      "srparasites:bestiary/entity/unlock7",
+      "srparasites:bestiary/entity/unlock8"
+    ],
+    "subtitle": "subtitles.compendium.unlocked"
+  },
+  "compendium.unlock.item": {
+    "category": "player",
+    "id": "srp_core:compendium.unlock.item",
+    "sounds": [
+      "srparasites:bestiary/item/unlock1",
+      "srparasites:bestiary/item/unlock2",
+      "srparasites:bestiary/item/unlock3",
+      "srparasites:bestiary/item/unlock4",
+      "srparasites:bestiary/item/unlock5",
+      "srparasites:bestiary/item/unlock6",
+      "srparasites:bestiary/item/unlock7",
+      "srparasites:bestiary/item/unlock8"
+    ],
+    "subtitle": "subtitles.compendium.unlocked"
+  },
+  "crux.death": {
+    "category": "hostile",
+    "id": "srp_core:crux.death",
+    "sounds": [
+      "srparasites:crux_death"
+    ],
+    "subtitle": "subtitles.cruxdeath"
+  },
+  "crux.growl": {
+    "category": "hostile",
+    "id": "srp_core:crux.growl",
+    "sounds": [
+      "srparasites:crux_living_1",
+      "srparasites:crux_living_2",
+      "srparasites:crux_living_3",
+      "srparasites:crux_living_4",
+      "srparasites:crux_living_5",
+      "srparasites:crux_living_6"
+    ],
+    "subtitle": "subtitles.cruxliving"
+  },
+  "crux.hurt": {
+    "category": "hostile",
+    "id": "srp_core:crux.hurt",
+    "sounds": [
+      "srparasites:crux_hurt_1",
+      "srparasites:crux_hurt_2",
+      "srparasites:crux_hurt_3",
+      "srparasites:crux_hurt_4"
+    ],
+    "subtitle": "subtitles.cruxhurt"
+  },
+  "cyst.eating": {
+    "category": "hostile",
+    "id": "srp_core:cyst.eating",
+    "sounds": [
+      "srparasites:block/flesh/cyst/eating"
+    ],
+    "subtitle": "subtitles.cysteats"
+  },
+  "dislo.s0": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s0",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_1"
+    ]
+  },
+  "dislo.s1": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s1",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_2"
+    ]
+  },
+  "dislo.s10": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s10",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_11"
+    ]
+  },
+  "dislo.s11": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s11",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_12"
+    ]
+  },
+  "dislo.s12": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s12",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_13"
+    ]
+  },
+  "dislo.s13": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s13",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_14"
+    ]
+  },
+  "dislo.s14": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s14",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_15"
+    ]
+  },
+  "dislo.s15": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s15",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_16"
+    ]
+  },
+  "dislo.s16": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s16",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_17"
+    ]
+  },
+  "dislo.s17": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s17",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_18"
+    ]
+  },
+  "dislo.s18": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s18",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_19"
+    ]
+  },
+  "dislo.s19": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s19",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_20"
+    ]
+  },
+  "dislo.s2": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s2",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_3"
+    ]
+  },
+  "dislo.s20": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s20",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_21"
+    ]
+  },
+  "dislo.s21": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s21",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_22"
+    ]
+  },
+  "dislo.s22": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s22",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_23"
+    ]
+  },
+  "dislo.s23": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s23",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_24"
+    ]
+  },
+  "dislo.s24": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s24",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_25"
+    ]
+  },
+  "dislo.s25": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s25",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_26"
+    ]
+  },
+  "dislo.s26": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s26",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_27"
+    ]
+  },
+  "dislo.s27": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s27",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_28"
+    ]
+  },
+  "dislo.s28": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s28",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_29"
+    ]
+  },
+  "dislo.s29": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s29",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_30"
+    ]
+  },
+  "dislo.s3": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s3",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_4"
+    ]
+  },
+  "dislo.s4": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s4",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_5"
+    ]
+  },
+  "dislo.s5": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s5",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_6"
+    ]
+  },
+  "dislo.s6": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s6",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_7"
+    ]
+  },
+  "dislo.s7": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s7",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_8"
+    ]
+  },
+  "dislo.s8": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s8",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_9"
+    ]
+  },
+  "dislo.s9": {
+    "category": "hostile",
+    "id": "srp_core:dislo.s9",
+    "sounds": [
+      "srparasites:misc/dislo/dislo_10"
+    ]
+  },
+  "dod.nak": {
+    "category": "hostile",
+    "id": "srp_core:dod.nak",
+    "sounds": [
+      "srparasites:mob/dig/emerge_alt1",
+      "srparasites:mob/dig/emerge_alt2",
+      "srparasites:mob/dig/emerge_alt3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "dod.si": {
+    "category": "hostile",
+    "id": "srp_core:dod.si",
+    "sounds": [
+      "srparasites:mob/nexus/stage1/dispatcher/appear"
+    ],
+    "subtitle": "subtitles.dispatcher.appear"
+  },
+  "dod.sii": {
+    "category": "hostile",
+    "id": "srp_core:dod.sii",
+    "sounds": [
+      "srparasites:mob/nexus/stage2/dispatcher/appear"
+    ],
+    "subtitle": "subtitles.dispatcher.appear"
+  },
+  "dod.siii": {
+    "category": "hostile",
+    "id": "srp_core:dod.siii",
+    "sounds": [
+      "srparasites:mob/nexus/stage3/dispatcher/appear"
+    ],
+    "subtitle": "subtitles.dispatcher.appear"
+  },
+  "dod.siv": {
+    "category": "hostile",
+    "id": "srp_core:dod.siv",
+    "sounds": [
+      "srparasites:mob/nexus/stage4/dispatcher/appear"
+    ],
+    "subtitle": "subtitles.dispatcher.appear"
+  },
+  "dod.ten": {
+    "category": "hostile",
+    "id": "srp_core:dod.ten",
+    "sounds": [
+      "srparasites:mob/dig/emerge_alt1",
+      "srparasites:mob/dig/emerge_alt2",
+      "srparasites:mob/dig/emerge_alt3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "done.death": {
+    "category": "hostile",
+    "id": "srp_core:done.death",
+    "sounds": [
+      "srparasites:prim_dredge_death"
+    ],
+    "subtitle": "subtitles.dredgedeath"
+  },
+  "done.growl": {
+    "category": "hostile",
+    "id": "srp_core:done.growl",
+    "sounds": [
+      "srparasites:prim_dredge_living_1",
+      "srparasites:prim_dredge_living_2",
+      "srparasites:prim_dredge_living_3",
+      "srparasites:prim_dredge_living_4"
+    ],
+    "subtitle": "subtitles.dredgeliving"
+  },
+  "done.hurt": {
+    "category": "hostile",
+    "id": "srp_core:done.hurt",
+    "sounds": [
+      "srparasites:prim_dredge_hurt_1",
+      "srparasites:prim_dredge_hurt_2",
+      "srparasites:prim_dredge_hurt_3",
+      "srparasites:prim_dredge_hurt_4"
+    ],
+    "subtitle": "subtitles.dredgehurt"
+  },
+  "dorpa.range": {
+    "category": "hostile",
+    "id": "srp_core:dorpa.range",
+    "sounds": [
+      "srparasites:dorpa_rangea"
+    ]
+  },
+  "effect.rage": {
+    "category": "hostile",
+    "id": "srp_core:effect.rage",
+    "sounds": [
+      {
+        "name": "srparasites:misc/rage1"
+      },
+      {
+        "name": "srparasites:misc/rage2"
+      },
+      {
+        "name": "srparasites:misc/rage3"
+      },
+      {
+        "name": "srparasites:misc/rage1",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:misc/rage2",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:misc/rage3",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:misc/rage1",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:misc/rage2",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:misc/rage3",
+        "pitch": 1.05
+      }
+    ]
+  },
+  "elvia.death": {
+    "category": "hostile",
+    "id": "srp_core:elvia.death",
+    "sounds": [
+      "srparasites:elviadeath"
+    ],
+    "subtitle": "subtitles.bogledeath"
+  },
+  "elvia.growl": {
+    "category": "hostile",
+    "id": "srp_core:elvia.growl",
+    "sounds": [
+      "srparasites:elvialiving1",
+      "srparasites:elvialiving2",
+      "srparasites:elvialiving3"
+    ],
+    "subtitle": "subtitles.bogleliving"
+  },
+  "elvia.hurt": {
+    "category": "hostile",
+    "id": "srp_core:elvia.hurt",
+    "sounds": [
+      "srparasites:elviahurt1",
+      "srparasites:elviahurt2",
+      "srparasites:elviahurt3"
+    ],
+    "subtitle": "subtitles.boglehurt"
+  },
+  "emana.death": {
+    "category": "hostile",
+    "id": "srp_core:emana.death",
+    "sounds": [
+      "srparasites:emana_death"
+    ]
+  },
+  "emana.growl": {
+    "category": "hostile",
+    "id": "srp_core:emana.growl",
+    "sounds": [
+      "srparasites:emana_growl"
+    ]
+  },
+  "emana.hurt": {
+    "category": "hostile",
+    "id": "srp_core:emana.hurt",
+    "sounds": [
+      "srparasites:emana_hurt"
+    ]
+  },
+  "emana.shooting": {
+    "category": "hostile",
+    "id": "srp_core:emana.shooting",
+    "sounds": [
+      "srparasites:emana_shooting"
+    ]
+  },
+  "emana.shootingpost": {
+    "category": "hostile",
+    "id": "srp_core:emana.shootingpost",
+    "sounds": [
+      "srparasites:emana_shootingpost"
+    ]
+  },
+  "esor.death": {
+    "category": "hostile",
+    "id": "srp_core:esor.death",
+    "sounds": [
+      "srparasites:marauderdeath"
+    ],
+    "subtitle": "subtitles.marauderdeath"
+  },
+  "esor.growl": {
+    "category": "hostile",
+    "id": "srp_core:esor.growl",
+    "sounds": [
+      "srparasites:marauderliving1",
+      "srparasites:marauderliving2",
+      "srparasites:marauderliving3"
+    ],
+    "subtitle": "subtitles.marauderliving"
+  },
+  "esor.hurt": {
+    "category": "hostile",
+    "id": "srp_core:esor.hurt",
+    "sounds": [
+      "srparasites:marauderhurt1",
+      "srparasites:marauderhurt2",
+      "srparasites:marauderhurt3"
+    ],
+    "subtitle": "subtitles.marauderhurt"
+  },
+  "evolution.phaseeight": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phaseeight",
+    "sounds": [
+      "srparasites:misc/evolution/phase8"
+    ]
+  },
+  "evolution.phasefive": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phasefive",
+    "sounds": [
+      "srparasites:misc/evolution/phase5"
+    ]
+  },
+  "evolution.phasefour": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phasefour",
+    "sounds": [
+      "srparasites:misc/evolution/phase4"
+    ]
+  },
+  "evolution.phasenine": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phasenine",
+    "sounds": [
+      "srparasites:misc/evolution/phase9"
+    ]
+  },
+  "evolution.phaseone": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phaseone",
+    "sounds": [
+      "srparasites:misc/evolution/phase1"
+    ]
+  },
+  "evolution.phaseseven": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phaseseven",
+    "sounds": [
+      "srparasites:misc/evolution/phase7"
+    ]
+  },
+  "evolution.phasesix": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phasesix",
+    "sounds": [
+      "srparasites:misc/evolution/phase6"
+    ]
+  },
+  "evolution.phaseten": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phaseten",
+    "sounds": [
+      "srparasites:misc/evolution/phase10"
+    ]
+  },
+  "evolution.phasethree": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phasethree",
+    "sounds": [
+      "srparasites:misc/evolution/phase3"
+    ]
+  },
+  "evolution.phasetwo": {
+    "category": "hostile",
+    "id": "srp_core:evolution.phasetwo",
+    "sounds": [
+      "srparasites:misc/evolution/phase2"
+    ]
+  },
+  "flesh.death": {
+    "category": "hostile",
+    "id": "srp_core:flesh.death",
+    "sounds": [
+      "srparasites:mob/crude/moving_flesh/death"
+    ],
+    "subtitle": "subtitles.fleshdeath"
+  },
+  "flesh.eat": {
+    "category": "hostile",
+    "id": "srp_core:flesh.eat",
+    "sounds": [
+      "srparasites:mob/crude/moving_flesh/eat"
+    ],
+    "subtitle": "subtitles.flesheat"
+  },
+  "flesh.grow": {
+    "category": "hostile",
+    "id": "srp_core:flesh.grow",
+    "sounds": [
+      "srparasites:mob/crude/moving_flesh/grow"
+    ],
+    "subtitle": "subtitles.fleshgrow"
+  },
+  "flesh.growl": {
+    "category": "hostile",
+    "id": "srp_core:flesh.growl",
+    "sounds": [
+      "srparasites:mob/crude/moving_flesh/idle1",
+      "srparasites:mob/crude/moving_flesh/idle2",
+      "srparasites:mob/crude/moving_flesh/idle3"
+    ],
+    "subtitle": "subtitles.fleshliving"
+  },
+  "flesh.hurt": {
+    "category": "hostile",
+    "id": "srp_core:flesh.hurt",
+    "sounds": [
+      "srparasites:mob/crude/moving_flesh/hurt"
+    ],
+    "subtitle": "subtitles.fleshhurt"
+  },
+  "flesh.primitive": {
+    "category": "hostile",
+    "id": "srp_core:flesh.primitive",
+    "sounds": [
+      "srparasites:mob/crude/moving_flesh/primitive"
+    ],
+    "subtitle": "subtitles.fleshprimitive"
+  },
+  "ganro.death": {
+    "category": "hostile",
+    "id": "srp_core:ganro.death",
+    "sounds": [
+      "srparasites:wardendeath"
+    ],
+    "subtitle": "subtitles.wardendeath"
+  },
+  "ganro.growl": {
+    "category": "hostile",
+    "id": "srp_core:ganro.growl",
+    "sounds": [
+      "srparasites:wardenliving1",
+      "srparasites:wardenliving2",
+      "srparasites:wardenliving3"
+    ],
+    "subtitle": "subtitles.wardenliving"
+  },
+  "ganro.hurt": {
+    "category": "hostile",
+    "id": "srp_core:ganro.hurt",
+    "sounds": [
+      "srparasites:wardenhurt1",
+      "srparasites:wardenhurt2",
+      "srparasites:wardenhurt3"
+    ],
+    "subtitle": "subtitles.wardenhurt"
+  },
+  "gim.death": {
+    "category": "hostile",
+    "id": "srp_core:gim.death",
+    "sounds": [
+      "srparasites:prim_viscera_death"
+    ]
+  },
+  "gim.growl": {
+    "category": "hostile",
+    "id": "srp_core:gim.growl",
+    "sounds": [
+      "srparasites:prim_viscera_living_1",
+      "srparasites:prim_viscera_living_2",
+      "srparasites:prim_viscera_living_3"
+    ]
+  },
+  "gim.hurt": {
+    "category": "hostile",
+    "id": "srp_core:gim.hurt",
+    "sounds": [
+      "srparasites:prim_viscera_hurt_1",
+      "srparasites:prim_viscera_hurt_2",
+      "srparasites:prim_viscera_hurt_3"
+    ]
+  },
+  "heblu.bell_chargeup": {
+    "category": "hostile",
+    "distance": 64,
+    "id": "srp_core:heblu.bell_chargeup",
+    "sounds": [
+      {
+        "name": "srparasites:mob/derived/draconite/heblu_bell_chargup",
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.draconite.bell_chargeup"
+  },
+  "heblu.death": {
+    "category": "hostile",
+    "id": "srp_core:heblu.death",
+    "sounds": [
+      "srparasites:mob/derived/draconite/death"
+    ],
+    "subtitle": "subtitles.draconite.death"
+  },
+  "heblu.growl": {
+    "category": "hostile",
+    "id": "srp_core:heblu.growl",
+    "sounds": [
+      "srparasites:mob/derived/draconite/idle1",
+      "srparasites:mob/derived/draconite/idle2",
+      "srparasites:mob/derived/draconite/idle3",
+      "srparasites:mob/derived/draconite/idle4",
+      "srparasites:mob/derived/draconite/idle5"
+    ],
+    "subtitle": "subtitles.draconite.idle"
+  },
+  "heblu.hurt": {
+    "category": "hostile",
+    "id": "srp_core:heblu.hurt",
+    "sounds": [
+      "srparasites:mob/derived/draconite/idle3",
+      "srparasites:mob/derived/draconite/idle4",
+      "srparasites:mob/derived/draconite/idle5"
+    ],
+    "subtitle": "subtitles.draconite.hurt"
+  },
+  "heblu.light_impact": {
+    "category": "hostile",
+    "id": "srp_core:heblu.light_impact",
+    "sounds": [
+      "srparasites:mob/derived/draconite/heblu_light_impact",
+      "srparasites:mob/derived/draconite/heblu_light_impact_1"
+    ],
+    "subtitle": "subtitles.draconite.light_impact"
+  },
+  "heblu.parry": {
+    "category": "hostile",
+    "id": "srp_core:heblu.parry",
+    "sounds": [
+      "srparasites:mob/derived/draconite/parry1",
+      "srparasites:mob/derived/draconite/parry2",
+      "srparasites:mob/derived/draconite/parry3"
+    ],
+    "subtitle": "subtitles.draconite.parry"
+  },
+  "heblu.shoot": {
+    "category": "hostile",
+    "id": "srp_core:heblu.shoot",
+    "sounds": [
+      "srparasites:mob/derived/draconite/fire_shoot"
+    ],
+    "subtitle": "subtitles.draconite.shoot"
+  },
+  "hiblaze.death": {
+    "category": "hostile",
+    "id": "srp_core:hiblaze.death",
+    "sounds": [
+      "srparasites:mob/hijacked/blaze/death"
+    ],
+    "subtitle": "subtitles.hi_blaze.death"
+  },
+  "hiblaze.fire": {
+    "category": "hostile",
+    "id": "srp_core:hiblaze.fire",
+    "sounds": [
+      "srparasites:mob/hijacked/blaze/shoot"
+    ],
+    "subtitle": "subtitles.hi_blaze.shoot"
+  },
+  "hiblaze.growl": {
+    "category": "hostile",
+    "id": "srp_core:hiblaze.growl",
+    "sounds": [
+      "srparasites:mob/hijacked/blaze/idle1",
+      "srparasites:mob/hijacked/blaze/idle2",
+      "srparasites:mob/hijacked/blaze/idle3"
+    ],
+    "subtitle": "subtitles.hi_blaze.idle"
+  },
+  "hiblaze.hurt": {
+    "category": "hostile",
+    "id": "srp_core:hiblaze.hurt",
+    "sounds": [
+      "srparasites:mob/hijacked/blaze/hurt1",
+      "srparasites:mob/hijacked/blaze/hurt2",
+      "srparasites:mob/hijacked/blaze/hurt3",
+      "srparasites:mob/hijacked/blaze/hurt4"
+    ],
+    "subtitle": "subtitles.hi_blaze.hurt"
+  },
+  "higolem.death": {
+    "category": "hostile",
+    "id": "srp_core:higolem.death",
+    "sounds": [
+      "srparasites:mob/hijacked/golem/death"
+    ],
+    "subtitle": "subtitles.hi_golem.death"
+  },
+  "higolem.growl": {
+    "category": "hostile",
+    "id": "srp_core:higolem.growl",
+    "sounds": [
+      "srparasites:mob/hijacked/golem/idle1",
+      "srparasites:mob/hijacked/golem/idle2",
+      "srparasites:mob/hijacked/golem/idle3"
+    ],
+    "subtitle": "subtitles.hi_golem.idle"
+  },
+  "higolem.hurt": {
+    "category": "hostile",
+    "id": "srp_core:higolem.hurt",
+    "sounds": [
+      "srparasites:mob/hijacked/golem/hurt1",
+      "srparasites:mob/hijacked/golem/hurt2",
+      "srparasites:mob/hijacked/golem/hurt3"
+    ],
+    "subtitle": "subtitles.hi_golem.hurt"
+  },
+  "host.death": {
+    "category": "hostile",
+    "id": "srp_core:host.death",
+    "sounds": [
+      "srparasites:mob/crude/host/death"
+    ],
+    "subtitle": "subtitles.hostdeath"
+  },
+  "host.em": {
+    "category": "hostile",
+    "id": "srp_core:host.em",
+    "sounds": [
+      "srparasites:mob/crude/host/reveal1",
+      "srparasites:mob/crude/host/reveal2",
+      "srparasites:mob/crude/host/reveal3"
+    ],
+    "subtitle": "subtitles.hostemerge"
+  },
+  "host.growl": {
+    "category": "hostile",
+    "id": "srp_core:host.growl",
+    "sounds": [
+      "srparasites:mob/crude/host/idle1",
+      "srparasites:mob/crude/host/idle2"
+    ],
+    "subtitle": "subtitles.hostidle"
+  },
+  "host.hurt": {
+    "category": "hostile",
+    "id": "srp_core:host.hurt",
+    "sounds": [
+      "srparasites:mob/crude/host/hurt1",
+      "srparasites:mob/crude/host/hurt2",
+      "srparasites:mob/crude/host/hurt3"
+    ],
+    "subtitle": "subtitles.hosthurt"
+  },
+  "host.underground": {
+    "category": "hostile",
+    "id": "srp_core:host.underground",
+    "sounds": [
+      "srparasites:mob/crude/host/burrow1",
+      "srparasites:mob/crude/host/burrow2",
+      "srparasites:mob/crude/host/burrow3"
+    ],
+    "subtitle": "subtitles.hostidle"
+  },
+  "hull.c": {
+    "category": "hostile",
+    "id": "srp_core:hull.c",
+    "sounds": [
+      "srparasites:adaptedmanducatorcamouflaging"
+    ],
+    "subtitle": "subtitles.adamaducamo"
+  },
+  "hull.death": {
+    "category": "hostile",
+    "id": "srp_core:hull.death",
+    "sounds": [
+      "srparasites:hull_death"
+    ]
+  },
+  "hull.growl": {
+    "category": "hostile",
+    "id": "srp_core:hull.growl",
+    "sounds": [
+      "srparasites:hull_growl"
+    ]
+  },
+  "hull.hurt": {
+    "category": "hostile",
+    "id": "srp_core:hull.hurt",
+    "sounds": [
+      "srparasites:hull_hurt"
+    ]
+  },
+  "iki.death": {
+    "category": "hostile",
+    "id": "srp_core:iki.death",
+    "sounds": [
+      "srparasites:vermindeath"
+    ],
+    "subtitle": "subtitles.vermindeath"
+  },
+  "iki.growl": {
+    "category": "hostile",
+    "id": "srp_core:iki.growl",
+    "sounds": [
+      "srparasites:verminliving1",
+      "srparasites:verminliving2",
+      "srparasites:verminliving3"
+    ],
+    "subtitle": "subtitles.verminliving"
+  },
+  "iki.hurt": {
+    "category": "hostile",
+    "id": "srp_core:iki.hurt",
+    "sounds": [
+      "srparasites:verminhurt1",
+      "srparasites:verminhurt2"
+    ],
+    "subtitle": "subtitles.verminhurt"
+  },
+  "infected.death": {
+    "category": "hostile",
+    "id": "srp_core:infected.death",
+    "sounds": [
+      "srparasites:infectedanimal_death",
+      "srparasites:infected_death"
+    ]
+  },
+  "infected.growl": {
+    "category": "hostile",
+    "id": "srp_core:infected.growl",
+    "sounds": [
+      "srparasites:infectedanimal_growl",
+      "srparasites:infected_ambient"
+    ]
+  },
+  "infected.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infected.hurt",
+    "sounds": [
+      "srparasites:infectedanimal_hurt",
+      "srparasites:infected_hurt"
+    ]
+  },
+  "infected.melt": {
+    "category": "hostile",
+    "id": "srp_core:infected.melt",
+    "sounds": [
+      "srparasites:mob/crude/moving_flesh/infected_melting"
+    ],
+    "subtitle": "subtitles.infectedfleshmelt"
+  },
+  "infectedbear.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedbear.death",
+    "sounds": [
+      "srparasites:assimilatedbeardeath"
+    ],
+    "subtitle": "subtitles.assimbeardeath"
+  },
+  "infectedbear.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedbear.growl",
+    "sounds": [
+      "srparasites:assimilatedbearliving1",
+      "srparasites:assimilatedbearliving2",
+      "srparasites:assimilatedbearliving3"
+    ],
+    "subtitle": "subtitles.assimbearliving"
+  },
+  "infectedbear.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedbear.hurt",
+    "sounds": [
+      "srparasites:assimilatedbearhurt1",
+      "srparasites:assimilatedbearhurt2",
+      "srparasites:assimilatedbearhurt3"
+    ],
+    "subtitle": "subtitles.assimbearhurt"
+  },
+  "infectedcow.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedcow.death",
+    "sounds": [
+      "srparasites:assimilatedcowdeath"
+    ],
+    "subtitle": "subtitles.assimcowdeath"
+  },
+  "infectedcow.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedcow.growl",
+    "sounds": [
+      "srparasites:assimilatedcowliving1",
+      "srparasites:assimilatedcowliving2",
+      "srparasites:assimilatedcowliving3"
+    ],
+    "subtitle": "subtitles.assimcowliving"
+  },
+  "infectedcow.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedcow.hurt",
+    "sounds": [
+      "srparasites:assimilatedcowhurt1",
+      "srparasites:assimilatedcowhurt2",
+      "srparasites:assimilatedcowhurt3"
+    ],
+    "subtitle": "subtitles.assimcowhurt"
+  },
+  "infectedenderman.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedenderman.death",
+    "sounds": [
+      "srparasites:mob/assimilated/enderman/death"
+    ],
+    "subtitle": "subtitles.simmermandeath"
+  },
+  "infectedenderman.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedenderman.growl",
+    "sounds": [
+      "srparasites:mob/assimilated/enderman/idle1",
+      "srparasites:mob/assimilated/enderman/idle2",
+      "srparasites:mob/assimilated/enderman/idle3",
+      "srparasites:mob/assimilated/enderman/idle4",
+      "srparasites:mob/assimilated/enderman/idle5",
+      "srparasites:mob/assimilated/enderman/idle6"
+    ],
+    "subtitle": "subtitles.simmermanliving"
+  },
+  "infectedenderman.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedenderman.hurt",
+    "sounds": [
+      "srparasites:mob/assimilated/enderman/hurt1",
+      "srparasites:mob/assimilated/enderman/hurt2",
+      "srparasites:mob/assimilated/enderman/hurt3",
+      "srparasites:mob/assimilated/enderman/hurt4"
+    ],
+    "subtitle": "subtitles.simmermanhurt"
+  },
+  "infectedenderman.portal": {
+    "category": "hostile",
+    "id": "srp_core:infectedenderman.portal",
+    "sounds": [
+      "srparasites:mob/assimilated/enderman/portal1",
+      "srparasites:mob/assimilated/enderman/portal2"
+    ],
+    "subtitle": "subtitles.simmermanteleports"
+  },
+  "infectedhead.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedhead.death",
+    "sounds": [
+      "srparasites:infectedhead_death"
+    ],
+    "subtitle": "subtitles.headdeath"
+  },
+  "infectedhead.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedhead.growl",
+    "sounds": [
+      "srparasites:infectedhead_growl",
+      "srparasites:infectedhead_growl1",
+      "srparasites:infectedhead_growl2"
+    ],
+    "subtitle": "subtitles.headliving"
+  },
+  "infectedhead.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedhead.hurt",
+    "sounds": [
+      "srparasites:infectedhead_hurt",
+      "srparasites:infectedhead_hurt1"
+    ],
+    "subtitle": "subtitles.headhurt"
+  },
+  "infectedhorse.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedhorse.death",
+    "sounds": [
+      "srparasites:assimilatedhorsedeath"
+    ],
+    "subtitle": "subtitles.assimhorsedeath"
+  },
+  "infectedhorse.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedhorse.growl",
+    "sounds": [
+      "srparasites:assimilatedhorseliving1",
+      "srparasites:assimilatedhorseliving2",
+      "srparasites:assimilatedhorseliving3"
+    ],
+    "subtitle": "subtitles.assimhorseliving"
+  },
+  "infectedhorse.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedhorse.hurt",
+    "sounds": [
+      "srparasites:assimilatedhorsehurt1",
+      "srparasites:assimilatedhorsehurt2",
+      "srparasites:assimilatedhorsehurt3"
+    ],
+    "subtitle": "subtitles.assimhorsehurt"
+  },
+  "infectedhorse.sa1": {
+    "category": "hostile",
+    "id": "srp_core:infectedhorse.sa1",
+    "sounds": [
+      "srparasites:assimilatedhorsecharge"
+    ],
+    "subtitle": "subtitles.assimhorsecharge"
+  },
+  "infectedhorse.sa2": {
+    "category": "hostile",
+    "id": "srp_core:infectedhorse.sa2",
+    "sounds": [
+      "srparasites:assimilatedhorseexplode"
+    ],
+    "subtitle": "subtitles.entity.generic.explode"
+  },
+  "infectedhuman.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedhuman.death",
+    "sounds": [
+      "srparasites:mob/assimilated/human/death"
+    ],
+    "subtitle": "subtitles.assimhumandeath"
+  },
+  "infectedhuman.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedhuman.growl",
+    "sounds": [
+      {
+        "name": "srparasites:mob/assimilated/human/idle1",
+        "weight": 1000
+      },
+      {
+        "name": "srparasites:mob/assimilated/human/idle2",
+        "weight": 1000
+      },
+      {
+        "name": "srparasites:mob/assimilated/human/idle3",
+        "weight": 1000
+      },
+      {
+        "name": "srparasites:mob/assimilated/human/idle4",
+        "weight": 1000
+      },
+      {
+        "name": "srparasites:mob/assimilated/human/idle5",
+        "weight": 1000
+      },
+      {
+        "name": "srparasites:mob/assimilated/human/old_idle",
+        "weight": 1
+      }
+    ],
+    "subtitle": "subtitles.assimhumanliving"
+  },
+  "infectedhuman.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedhuman.hurt",
+    "sounds": [
+      "srparasites:mob/assimilated/human/hurt1",
+      "srparasites:mob/assimilated/human/hurt2",
+      "srparasites:mob/assimilated/human/hurt3",
+      "srparasites:mob/assimilated/human/hurt4",
+      "srparasites:mob/assimilated/human/hurt5"
+    ],
+    "subtitle": "subtitles.assimhumanhurt"
+  },
+  "infectedpig.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedpig.death",
+    "sounds": [
+      "srparasites:assimilatedpigdeath"
+    ],
+    "subtitle": "subtitles.assimpigdeath"
+  },
+  "infectedpig.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedpig.growl",
+    "sounds": [
+      "srparasites:assimilatedpigliving1",
+      "srparasites:assimilatedpigliving2",
+      "srparasites:assimilatedpigliving3"
+    ],
+    "subtitle": "subtitles.assimpigliving"
+  },
+  "infectedpig.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedpig.hurt",
+    "sounds": [
+      "srparasites:assimilatedpighurt1",
+      "srparasites:assimilatedpighurt2",
+      "srparasites:assimilatedpighurt3"
+    ],
+    "subtitle": "subtitles.assimpighurt"
+  },
+  "infectedsheep.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedsheep.death",
+    "sounds": [
+      "srparasites:assimilatedsheepdeath"
+    ],
+    "subtitle": "subtitles.assimsheepdeath"
+  },
+  "infectedsheep.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedsheep.growl",
+    "sounds": [
+      "srparasites:assimilatedsheepliving1",
+      "srparasites:assimilatedsheepliving2",
+      "srparasites:assimilatedsheepliving3"
+    ],
+    "subtitle": "subtitles.assimsheepliving"
+  },
+  "infectedsheep.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedsheep.hurt",
+    "sounds": [
+      "srparasites:assimilatedsheephurt1",
+      "srparasites:assimilatedsheephurt2",
+      "srparasites:assimilatedsheephurt3"
+    ],
+    "subtitle": "subtitles.assimsheephurt"
+  },
+  "infectedspider.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedspider.death",
+    "sounds": [
+      "srparasites:assimilatedspiderdeath"
+    ],
+    "subtitle": "subtitles.assimspiderdeath"
+  },
+  "infectedspider.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedspider.growl",
+    "sounds": [
+      "srparasites:assimilatedspidersay1",
+      "srparasites:assimilatedspidersay2",
+      "srparasites:assimilatedspidersay3",
+      "srparasites:assimilatedspidersay4"
+    ],
+    "subtitle": "subtitles.assimspiderliving"
+  },
+  "infectedspider.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedspider.hurt",
+    "sounds": []
+  },
+  "infectedspider.step": {
+    "category": "hostile",
+    "id": "srp_core:infectedspider.step",
+    "sounds": [
+      "srparasites:assimilatedspiderstep1",
+      "srparasites:assimilatedspiderstep2",
+      "srparasites:assimilatedspiderstep3",
+      "srparasites:assimilatedspiderstep4"
+    ],
+    "subtitle": "subtitles.assimspidersteps"
+  },
+  "infectedsquid.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedsquid.death",
+    "sounds": [
+      "srparasites:as_squid_death"
+    ],
+    "subtitle": "subtitles.assimsquiddeath"
+  },
+  "infectedsquid.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedsquid.growl",
+    "sounds": [
+      "srparasites:as_squid_idle_1",
+      "srparasites:as_squid_idle_2",
+      "srparasites:as_squid_idle_3"
+    ],
+    "subtitle": "subtitles.assimsquidfliving"
+  },
+  "infectedsquid.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedsquid.hurt",
+    "sounds": [
+      "srparasites:as_squid_hurt_1",
+      "srparasites:as_squid_hurt_2",
+      "srparasites:as_squid_hurt_3"
+    ],
+    "subtitle": "subtitles.assimsquidhurt"
+  },
+  "infectedwolf.death": {
+    "category": "hostile",
+    "id": "srp_core:infectedwolf.death",
+    "sounds": [
+      "srparasites:assimilatedwolfdeath"
+    ],
+    "subtitle": "subtitles.assimwolfdeath"
+  },
+  "infectedwolf.growl": {
+    "category": "hostile",
+    "id": "srp_core:infectedwolf.growl",
+    "sounds": [
+      "srparasites:assimilatedwolfliving1",
+      "srparasites:assimilatedwolfliving2",
+      "srparasites:assimilatedwolfliving3"
+    ],
+    "subtitle": "subtitles.assimwolfliving"
+  },
+  "infectedwolf.hurt": {
+    "category": "hostile",
+    "id": "srp_core:infectedwolf.hurt",
+    "sounds": [
+      "srparasites:assimilatedwolfhurt1",
+      "srparasites:assimilatedwolfhurt2",
+      "srparasites:assimilatedwolfhurt3"
+    ],
+    "subtitle": "subtitles.assimwolfhurt"
+  },
+  "inhoom.death": {
+    "category": "hostile",
+    "id": "srp_core:inhoom.death",
+    "sounds": [
+      "srparasites:mob/crude/incomplete_form/medium/death"
+    ],
+    "subtitle": "subtitles.inhoomdeath"
+  },
+  "inhoom.growl": {
+    "category": "hostile",
+    "id": "srp_core:inhoom.growl",
+    "sounds": [
+      "srparasites:mob/crude/incomplete_form/medium/idle1",
+      "srparasites:mob/crude/incomplete_form/medium/idle2",
+      "srparasites:mob/crude/incomplete_form/medium/idle3"
+    ],
+    "subtitle": "subtitles.inhoomliving"
+  },
+  "inhoom.hurt": {
+    "category": "hostile",
+    "id": "srp_core:inhoom.hurt",
+    "sounds": [
+      "srparasites:mob/crude/incomplete_form/medium/hurt1",
+      "srparasites:mob/crude/incomplete_form/medium/hurt2",
+      "srparasites:mob/crude/incomplete_form/medium/hurt3"
+    ],
+    "subtitle": "subtitles.inhoomhurt"
+  },
+  "inhoos.death": {
+    "category": "hostile",
+    "id": "srp_core:inhoos.death",
+    "sounds": [
+      "srparasites:mob/crude/incomplete_form/small/death"
+    ],
+    "subtitle": "subtitles.inhoosdeath"
+  },
+  "inhoos.growl": {
+    "category": "hostile",
+    "id": "srp_core:inhoos.growl",
+    "sounds": [
+      "srparasites:mob/crude/incomplete_form/small/idle1",
+      "srparasites:mob/crude/incomplete_form/small/idle2",
+      "srparasites:mob/crude/incomplete_form/small/idle3"
+    ],
+    "subtitle": "subtitles.inhoosliving"
+  },
+  "inhoos.hurt": {
+    "category": "hostile",
+    "id": "srp_core:inhoos.hurt",
+    "sounds": [
+      "srparasites:mob/crude/incomplete_form/small/hurt1",
+      "srparasites:mob/crude/incomplete_form/small/hurt2",
+      "srparasites:mob/crude/incomplete_form/small/hurt3"
+    ],
+    "subtitle": "subtitles.inhooshurt"
+  },
+  "jinjo.death": {
+    "category": "hostile",
+    "id": "srp_core:jinjo.death",
+    "sounds": [
+      "srparasites:heavy_bomber_death"
+    ]
+  },
+  "jinjo.growl": {
+    "category": "hostile",
+    "id": "srp_core:jinjo.growl",
+    "sounds": [
+      "srparasites:heavy_bomber_living_1",
+      "srparasites:heavy_bomber_living_2",
+      "srparasites:heavy_bomber_living_3"
+    ]
+  },
+  "jinjo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:jinjo.hurt",
+    "sounds": [
+      "srparasites:heavy_bomber_hurt_1",
+      "srparasites:heavy_bomber_hurt_2",
+      "srparasites:heavy_bomber_hurt_3"
+    ]
+  },
+  "kirin.death": {
+    "category": "hostile",
+    "id": "srp_core:kirin.death",
+    "sounds": [
+      "srparasites:mob/derived/kirin/death"
+    ],
+    "subtitle": "subtitles.kirin.death"
+  },
+  "kirin.growl": {
+    "category": "hostile",
+    "id": "srp_core:kirin.growl",
+    "sounds": [
+      "srparasites:mob/derived/kirin/idle1",
+      "srparasites:mob/derived/kirin/idle2",
+      "srparasites:mob/derived/kirin/idle3"
+    ],
+    "subtitle": "subtitles.kirin.idle"
+  },
+  "kirin.hurt": {
+    "category": "hostile",
+    "id": "srp_core:kirin.hurt",
+    "sounds": [
+      "srparasites:mob/derived/kirin/hurt1",
+      "srparasites:mob/derived/kirin/hurt2",
+      "srparasites:mob/derived/kirin/hurt3"
+    ],
+    "subtitle": "subtitles.kirin.hurt"
+  },
+  "kirin.projectile_charge": {
+    "category": "hostile",
+    "id": "srp_core:kirin.projectile_charge",
+    "sounds": [
+      {
+        "name": "srparasites:mob/derived/kirin/kirin_projectile_charge",
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.kirin.projectile_charge"
+  },
+  "kirin.projectile_impact": {
+    "category": "hostile",
+    "id": "srp_core:kirin.projectile_impact",
+    "sounds": [
+      {
+        "name": "srparasites:mob/derived/kirin/kirin_projectile_impact",
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.kirin.projectile_impact"
+  },
+  "kirin.projectile_summon": {
+    "category": "hostile",
+    "id": "srp_core:kirin.projectile_summon",
+    "sounds": [
+      {
+        "name": "srparasites:mob/derived/kirin/kirin_projectile_summon",
+        "volume": 0.75
+      }
+    ],
+    "subtitle": "subtitles.kirin.projectile_summon"
+  },
+  "kirin.shoot": {
+    "category": "hostile",
+    "id": "srp_core:kirin.shoot",
+    "sounds": [
+      "srparasites:mob/derived/kirin/black_hole"
+    ],
+    "subtitle": "subtitles.kirin.blackhole"
+  },
+  "leem.si": {
+    "category": "hostile",
+    "id": "srp_core:leem.si",
+    "sounds": [
+      "srparasites:mob/nexus/stage1/rooter/appear"
+    ],
+    "subtitle": "subtitles.rooter.appear"
+  },
+  "leem.sii": {
+    "category": "hostile",
+    "id": "srp_core:leem.sii",
+    "sounds": [
+      "srparasites:mob/nexus/stage2/rooter/appear"
+    ],
+    "subtitle": "subtitles.rooter.appear"
+  },
+  "leem.siii": {
+    "category": "hostile",
+    "id": "srp_core:leem.siii",
+    "sounds": [
+      "srparasites:mob/nexus/stage3/rooter/appear"
+    ],
+    "subtitle": "subtitles.rooter.appear"
+  },
+  "leem.siv": {
+    "category": "hostile",
+    "id": "srp_core:leem.siv",
+    "sounds": [
+      "srparasites:mob/nexus/stage4/rooter/appear"
+    ],
+    "subtitle": "subtitles.rooter.appear"
+  },
+  "lencia.death": {
+    "category": "hostile",
+    "id": "srp_core:lencia.death",
+    "sounds": [
+      "srparasites:lenciadeath"
+    ],
+    "subtitle": "subtitles.bogledeath"
+  },
+  "lencia.growl": {
+    "category": "hostile",
+    "id": "srp_core:lencia.growl",
+    "sounds": [
+      "srparasites:lencialiving1",
+      "srparasites:lencialiving2",
+      "srparasites:lencialiving3"
+    ],
+    "subtitle": "subtitles.bogleliving"
+  },
+  "lencia.hurt": {
+    "category": "hostile",
+    "id": "srp_core:lencia.hurt",
+    "sounds": [
+      "srparasites:lenciahurt1",
+      "srparasites:lenciahurt2",
+      "srparasites:lenciahurt3"
+    ],
+    "subtitle": "subtitles.boglehurt"
+  },
+  "lite_flesh.slide": {
+    "category": "hostile",
+    "id": "srp_core:lite_flesh.slide",
+    "sounds": [
+      "srparasites:mob/step/lite_flesh/slide1",
+      "srparasites:mob/step/lite_flesh/slide2",
+      "srparasites:mob/step/lite_flesh/slide3",
+      "srparasites:mob/step/lite_flesh/slide4"
+    ],
+    "subtitle": "subtitles.litefleshslide"
+  },
+  "lodo.death": {
+    "category": "hostile",
+    "id": "srp_core:lodo.death",
+    "sounds": [
+      "srparasites:mob/pure/buglin/death"
+    ],
+    "subtitle": "subtitles.buglindeath"
+  },
+  "lodo.emerge": {
+    "category": "block",
+    "id": "srp_core:lodo.emerge",
+    "sounds": [
+      "srparasites:mob/pure/buglin/emerge"
+    ],
+    "subtitle": "subtitles.buglinemerge"
+  },
+  "lodo.growl": {
+    "category": "hostile",
+    "id": "srp_core:lodo.growl",
+    "sounds": [
+      "srparasites:mob/pure/buglin/idle1",
+      "srparasites:mob/pure/buglin/idle2",
+      "srparasites:mob/pure/buglin/idle3"
+    ],
+    "subtitle": "subtitles.buglinliving"
+  },
+  "lodo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:lodo.hurt",
+    "sounds": [
+      "srparasites:mob/pure/buglin/hurt1",
+      "srparasites:mob/pure/buglin/hurt2",
+      "srparasites:mob/pure/buglin/hurt3"
+    ],
+    "subtitle": "subtitles.buglinhurt"
+  },
+  "lodo.mudo": {
+    "category": "hostile",
+    "id": "srp_core:lodo.mudo",
+    "sounds": [
+      "srparasites:mob/pure/buglin/lodo_mudo"
+    ],
+    "subtitle": "subtitles.buglingrow"
+  },
+  "lum.death": {
+    "category": "hostile",
+    "id": "srp_core:lum.death",
+    "sounds": [
+      "srparasites:devourerdeath"
+    ],
+    "subtitle": "subtitles.devourerdeath"
+  },
+  "lum.growl": {
+    "category": "hostile",
+    "id": "srp_core:lum.growl",
+    "sounds": [
+      "srparasites:devourerliving1",
+      "srparasites:devourerliving2",
+      "srparasites:devourerliving3",
+      "srparasites:devourerliving4"
+    ],
+    "subtitle": "subtitles.devourerliving"
+  },
+  "lum.hurt": {
+    "category": "hostile",
+    "id": "srp_core:lum.hurt",
+    "sounds": [
+      "srparasites:devourerhurt1",
+      "srparasites:devourerhurt2",
+      "srparasites:devourerhurt3"
+    ],
+    "subtitle": "subtitles.devourerhurt"
+  },
+  "mes.death": {
+    "category": "hostile",
+    "id": "srp_core:mes.death",
+    "sounds": [
+      "srparasites:thrall_death"
+    ]
+  },
+  "mes.growl": {
+    "category": "hostile",
+    "id": "srp_core:mes.growl",
+    "sounds": [
+      "srparasites:thrall_living_1",
+      "srparasites:thrall_living_2",
+      "srparasites:thrall_living_3",
+      "srparasites:thrall_living_4",
+      "srparasites:thrall_living_5"
+    ]
+  },
+  "mes.hurt": {
+    "category": "hostile",
+    "id": "srp_core:mes.hurt",
+    "sounds": [
+      "srparasites:thrall_hurt_1",
+      "srparasites:thrall_hurt_2",
+      "srparasites:thrall_hurt_3"
+    ]
+  },
+  "mob.explotion": {
+    "category": "hostile",
+    "id": "srp_core:mob.explotion",
+    "sounds": [
+      "srparasites:misc/mob_explotion"
+    ],
+    "subtitle": "subtitles.entity.generic.explode"
+  },
+  "mob.hitground": {
+    "category": "hostile",
+    "id": "srp_core:mob.hitground",
+    "sounds": [
+      "srparasites:misc/mob_hitground"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "mob.silence": {
+    "id": "srp_core:mob.silence",
+    "sounds": [
+      "srparasites:misc/mob_silence"
+    ]
+  },
+  "mob.swipe": {
+    "category": "hostile",
+    "id": "srp_core:mob.swipe",
+    "sounds": [
+      "srparasites:misc/mob_swipe"
+    ],
+    "subtitle": "subtitles.mobswipe"
+  },
+  "mob.tendril": {
+    "category": "hostile",
+    "id": "srp_core:mob.tendril",
+    "sounds": [
+      "srparasites:misc/mob_tendril"
+    ],
+    "subtitle": "subtitles.mobtendril"
+  },
+  "monarch.death": {
+    "category": "hostile",
+    "id": "srp_core:monarch.death",
+    "sounds": [
+      "srparasites:monarchdeath"
+    ],
+    "subtitle": "subtitles.monarchdeath"
+  },
+  "monarch.growl": {
+    "category": "hostile",
+    "id": "srp_core:monarch.growl",
+    "sounds": [
+      "srparasites:monarchliving1",
+      "srparasites:monarchliving2",
+      "srparasites:monarchliving3"
+    ],
+    "subtitle": "subtitles.monarchliving"
+  },
+  "monarch.hurt": {
+    "category": "hostile",
+    "id": "srp_core:monarch.hurt",
+    "sounds": [
+      "srparasites:monarchhurt1",
+      "srparasites:monarchhurt2",
+      "srparasites:monarchhurt3"
+    ],
+    "subtitle": "subtitles.monarchhurt"
+  },
+  "monster.step": {
+    "category": "hostile",
+    "id": "srp_core:monster.step",
+    "sounds": [
+      "srparasites:monster_step"
+    ]
+  },
+  "mudo.cloud": {
+    "category": "hostile",
+    "id": "srp_core:mudo.cloud",
+    "sounds": [
+      "srparasites:mob/pure/rupter/cloud"
+    ],
+    "subtitle": "subtitles.rupterinfect"
+  },
+  "mudo.death": {
+    "category": "hostile",
+    "id": "srp_core:mudo.death",
+    "sounds": [
+      "srparasites:mob/pure/rupter/death"
+    ],
+    "subtitle": "subtitles.rupterdies"
+  },
+  "mudo.growl": {
+    "category": "hostile",
+    "id": "srp_core:mudo.growl",
+    "sounds": [
+      "srparasites:mob/pure/rupter/idle1",
+      "srparasites:mob/pure/rupter/idle2",
+      "srparasites:mob/pure/rupter/idle3"
+    ],
+    "subtitle": "subtitles.rupterliving"
+  },
+  "mudo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:mudo.hurt",
+    "sounds": [
+      "srparasites:mob/pure/rupter/hurt1",
+      "srparasites:mob/pure/rupter/hurt2",
+      "srparasites:mob/pure/rupter/hurt3"
+    ],
+    "subtitle": "subtitles.rupterhurt"
+  },
+  "nade.s": {
+    "category": "hostile",
+    "id": "srp_core:nade.s",
+    "sounds": [
+      "srparasites:misc/nade_s"
+    ]
+  },
+  "node.one": {
+    "category": "hostile",
+    "id": "srp_core:node.one",
+    "sounds": [
+      "srparasites:misc/node1"
+    ]
+  },
+  "node.two": {
+    "category": "hostile",
+    "id": "srp_core:node.two",
+    "sounds": [
+      "srparasites:misc/node2"
+    ]
+  },
+  "nogla.death": {
+    "category": "hostile",
+    "id": "srp_core:nogla.death",
+    "sounds": [
+      "srparasites:nogla_death"
+    ]
+  },
+  "nogla.growl": {
+    "category": "hostile",
+    "id": "srp_core:nogla.growl",
+    "sounds": [
+      "srparasites:nogla_growl"
+    ]
+  },
+  "nogla.hurt": {
+    "category": "hostile",
+    "id": "srp_core:nogla.hurt",
+    "sounds": [
+      "srparasites:nogla_hurt"
+    ]
+  },
+  "nuuh.death": {
+    "category": "hostile",
+    "id": "srp_core:nuuh.death",
+    "sounds": [
+      "srparasites:mob/pure/mangler/death"
+    ],
+    "subtitle": "subtitles.mangler_dies"
+  },
+  "nuuh.growl": {
+    "category": "hostile",
+    "id": "srp_core:nuuh.growl",
+    "sounds": [
+      "srparasites:mob/pure/mangler/idle1",
+      "srparasites:mob/pure/mangler/idle2",
+      "srparasites:mob/pure/mangler/idle3"
+    ],
+    "subtitle": "subtitles.mangler_idle"
+  },
+  "nuuh.hurt": {
+    "category": "hostile",
+    "id": "srp_core:nuuh.hurt",
+    "sounds": [
+      "srparasites:mob/pure/mangler/hurt1",
+      "srparasites:mob/pure/mangler/hurt2",
+      "srparasites:mob/pure/mangler/hurt3"
+    ],
+    "subtitle": "subtitles.mangler_hurt"
+  },
+  "omboo.death": {
+    "category": "hostile",
+    "id": "srp_core:omboo.death",
+    "sounds": [
+      "srparasites:light_bomber_death"
+    ],
+    "subtitle": "subtitles.lightbomberdeath"
+  },
+  "omboo.growl": {
+    "category": "hostile",
+    "id": "srp_core:omboo.growl",
+    "sounds": [
+      "srparasites:light_bomber_living_1",
+      "srparasites:light_bomber_living_2",
+      "srparasites:light_bomber_living_3"
+    ],
+    "subtitle": "subtitles.lightbomberliving"
+  },
+  "omboo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:omboo.hurt",
+    "sounds": [
+      "srparasites:light_bomber_hurt_1",
+      "srparasites:light_bomber_hurt_2",
+      "srparasites:light_bomber_hurt_3"
+    ],
+    "subtitle": "subtitles.lightbomberhurt"
+  },
+  "orb.attack.idle": {
+    "category": "player",
+    "distance": 30,
+    "id": "srp_core:orb.attack.idle",
+    "sounds": [
+      {
+        "name": "srparasites:misc/orb_attack_idle",
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.orb.idle"
+  },
+  "orb.attack.summon": {
+    "category": "player",
+    "distance": 30,
+    "id": "srp_core:orb.attack.summon",
+    "sounds": [
+      "srparasites:misc/orb_attack_summon"
+    ],
+    "subtitle": "subtitles.orb.summon"
+  },
+  "orb.e": {
+    "category": "hostile",
+    "id": "srp_core:orb.e",
+    "sounds": [
+      "srparasites:misc/orb_e"
+    ]
+  },
+  "orb.s": {
+    "category": "hostile",
+    "id": "srp_core:orb.s",
+    "sounds": [
+      "srparasites:misc/orb_s"
+    ]
+  },
+  "origin.deleted": {
+    "category": "hostile",
+    "id": "srp_core:origin.deleted",
+    "sounds": [
+      "srparasites:misc/vector_outbreak"
+    ]
+  },
+  "origin.new": {
+    "category": "hostile",
+    "id": "srp_core:origin.new",
+    "sounds": [
+      "srparasites:misc/vector_creation"
+    ]
+  },
+  "origin.newoutbreak": {
+    "category": "hostile",
+    "id": "srp_core:origin.newoutbreak",
+    "sounds": [
+      "srparasites:misc/vector_outbreak"
+    ]
+  },
+  "oronco.death": {
+    "category": "hostile",
+    "id": "srp_core:oronco.death",
+    "sounds": [
+      "srparasites:oronco_death"
+    ]
+  },
+  "oronco.growl": {
+    "category": "hostile",
+    "id": "srp_core:oronco.growl",
+    "sounds": [
+      "srparasites:oronco_growl"
+    ]
+  },
+  "oronco.hurt": {
+    "category": "hostile",
+    "id": "srp_core:oronco.hurt",
+    "sounds": [
+      "srparasites:oronco_hurt"
+    ]
+  },
+  "oronco.shooting": {
+    "category": "hostile",
+    "id": "srp_core:oronco.shooting",
+    "sounds": [
+      "srparasites:oronco_shooting"
+    ]
+  },
+  "oronco.shootingreal": {
+    "category": "hostile",
+    "id": "srp_core:oronco.shootingreal",
+    "sounds": [
+      "srparasites:oronco_shootingreal"
+    ]
+  },
+  "quac.death": {
+    "category": "hostile",
+    "id": "srp_core:quac.death",
+    "sounds": [
+      "srparasites:worm_carrier_death"
+    ]
+  },
+  "quac.dig": {
+    "category": "hostile",
+    "id": "srp_core:quac.dig",
+    "sounds": [
+      "srparasites:mob/dig/emerge_huge1",
+      "srparasites:mob/dig/emerge_huge2",
+      "srparasites:mob/dig/emerge_huge3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "quac.growl": {
+    "category": "hostile",
+    "id": "srp_core:quac.growl",
+    "sounds": [
+      "srparasites:worm_carrier_living_1",
+      "srparasites:worm_carrier_living_2",
+      "srparasites:worm_carrier_living_3"
+    ]
+  },
+  "quac.hurt": {
+    "category": "hostile",
+    "id": "srp_core:quac.hurt",
+    "sounds": [
+      "srparasites:worm_carrier_hurt_1",
+      "srparasites:worm_carrier_hurt_2",
+      "srparasites:worm_carrier_hurt_3"
+    ]
+  },
+  "rathol.boom": {
+    "category": "hostile",
+    "id": "srp_core:rathol.boom",
+    "sounds": [
+      "srparasites:rathol_explotion"
+    ],
+    "subtitle": "subtitles.entity.generic.explode"
+  },
+  "relay.paper.output": {
+    "category": "player",
+    "id": "srp_core:relay.paper.output",
+    "sounds": [
+      "srparasites:relay_paper_output"
+    ],
+    "subtitle": "subtitles.entity.relaypaper"
+  },
+  "relay.scan.activate": {
+    "category": "player",
+    "id": "srp_core:relay.scan.activate",
+    "sounds": [
+      "srparasites:relay_signal_activation"
+    ],
+    "subtitle": "subtitles.entity.relayscan"
+  },
+  "rof.emerge": {
+    "category": "hostile",
+    "id": "srp_core:rof.emerge",
+    "sounds": [],
+    "subtitle": "subtitles.rof.emerge"
+  },
+  "rof.spit_out": {
+    "category": "hostile",
+    "id": "srp_core:rof.spit_out",
+    "sounds": [],
+    "subtitle": "subtitles.rof.spitout"
+  },
+  "scent.wave": {
+    "category": "hostile",
+    "id": "srp_core:scent.wave",
+    "sounds": [
+      "srparasites:misc/scent_wave"
+    ]
+  },
+  "shrimp.eat": {
+    "category": "player",
+    "id": "srp_core:shrimp.eat",
+    "sounds": [
+      {
+        "name": "srparasites:item/shrimp_eat1",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:item/shrimp_eat2",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:item/shrimp_eat3",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:item/shrimp_eat1",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:item/shrimp_eat2",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:item/shrimp_eat3",
+        "pitch": 1.1
+      },
+      {
+        "name": "srparasites:item/shrimp_eat1",
+        "pitch": 0.9
+      },
+      {
+        "name": "srparasites:item/shrimp_eat2",
+        "pitch": 0.9
+      },
+      {
+        "name": "srparasites:item/shrimp_eat3",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.shrimp.eat"
+  },
+  "shyco.death": {
+    "category": "hostile",
+    "id": "srp_core:shyco.death",
+    "sounds": [
+      "srparasites:shyco_death"
+    ]
+  },
+  "shyco.growl": {
+    "category": "hostile",
+    "id": "srp_core:shyco.growl",
+    "sounds": [
+      "srparasites:shyco_growl"
+    ]
+  },
+  "shyco.hurt": {
+    "category": "hostile",
+    "id": "srp_core:shyco.hurt",
+    "sounds": [
+      "srparasites:shyco_hurt"
+    ]
+  },
+  "shyco.special": {
+    "category": "hostile",
+    "id": "srp_core:shyco.special",
+    "sounds": [
+      "srparasites:shyco_special"
+    ]
+  },
+  "small.step": {
+    "category": "hostile",
+    "id": "srp_core:small.step",
+    "sounds": [
+      "srparasites:mob/step/small/step1",
+      "srparasites:mob/step/small/step2",
+      "srparasites:mob/step/small/step3",
+      "srparasites:mob/step/small/step4"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "srparasites.biome": {
+    "id": "srp_core:srparasites.biome",
+    "sounds": [
+      {
+        "name": "srparasites:music/tyingveins",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/hivemind",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/fathomless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/chants_of_the_beckons",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/sorrow",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/anguish",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/dominion",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/restless",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.discone": {
+    "id": "srp_core:srparasites.discone",
+    "sounds": [
+      {
+        "name": "srparasites:music/well_meet_again",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.discthree": {
+    "id": "srp_core:srparasites.discthree",
+    "sounds": [
+      {
+        "name": "srparasites:music/serenity",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.disctwo": {
+    "id": "srp_core:srparasites.disctwo",
+    "sounds": [
+      {
+        "name": "srparasites:music/well_meet_again",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phaseeight": {
+    "id": "srp_core:srparasites.phaseeight",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/adaptation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/insanity",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/irreversible",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/from_below",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/coagulation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/unsteady",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phasefive": {
+    "id": "srp_core:srparasites.phasefive",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/adaptation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/insanity",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/irreversible",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/from_below",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/coagulation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/unsteady",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/chants_of_the_beckons",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phasefour": {
+    "id": "srp_core:srparasites.phasefour",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/adaptation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/insanity",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/irreversible",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/from_below",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/coagulation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/unsteady",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phasenine": {
+    "id": "srp_core:srparasites.phasenine",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/adaptation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/insanity",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/irreversible",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/from_below",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/coagulation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/unsteady",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phaseone": {
+    "id": "srp_core:srparasites.phaseone",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phaseseven": {
+    "id": "srp_core:srparasites.phaseseven",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/adaptation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/insanity",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/irreversible",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/from_below",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/coagulation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/unsteady",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phasesix": {
+    "id": "srp_core:srparasites.phasesix",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/adaptation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/insanity",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/irreversible",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/from_below",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/coagulation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/unsteady",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phaseten": {
+    "id": "srp_core:srparasites.phaseten",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/adaptation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/insanity",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/irreversible",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/from_below",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/coagulation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/unsteady",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phasethree": {
+    "id": "srp_core:srparasites.phasethree",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/adaptation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/from_below",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/coagulation",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/unsteady",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.phasetwo": {
+    "id": "srp_core:srparasites.phasetwo",
+    "sounds": [
+      {
+        "name": "srparasites:music/the_call",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/prey",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/relentless",
+        "stream": true
+      },
+      {
+        "name": "srparasites:music/parasite",
+        "stream": true
+      }
+    ]
+  },
+  "srparasites.scent": {
+    "id": "srp_core:srparasites.scent",
+    "sounds": [
+      {
+        "name": "srparasites:music/grounded",
+        "stream": true
+      }
+    ]
+  },
+  "step.heavy": {
+    "category": "block",
+    "id": "srp_core:step.heavy",
+    "sounds": [
+      {
+        "name": "srparasites:mob/step/heavy/step1",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy/step2",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy/step3",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy/step4",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy/step5",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "step.heavy_multiple": {
+    "category": "block",
+    "id": "srp_core:step.heavy_multiple",
+    "sounds": [
+      {
+        "name": "srparasites:mob/step/heavy_multiple/step1",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy_multiple/step2",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy_multiple/step3",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy_multiple/step4",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "step.heavy_two": {
+    "category": "block",
+    "id": "srp_core:step.heavy_two",
+    "sounds": [
+      {
+        "name": "srparasites:mob/step/heavy/two_steps1",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy/two_steps2",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy/two_steps3",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy/two_steps4",
+        "pitch": 1
+      },
+      {
+        "name": "srparasites:mob/step/heavy/two_steps5",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "summoner.resurrect": {
+    "category": "hostile",
+    "id": "srp_core:summoner.resurrect",
+    "sounds": [
+      {
+        "name": "srparasites:misc/resurrect1"
+      },
+      {
+        "name": "srparasites:misc/resurrect2"
+      },
+      {
+        "name": "srparasites:misc/resurrect3"
+      },
+      {
+        "name": "srparasites:misc/resurrect1",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:misc/resurrect2",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:misc/resurrect3",
+        "pitch": 0.95
+      },
+      {
+        "name": "srparasites:misc/resurrect1",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:misc/resurrect2",
+        "pitch": 1.05
+      },
+      {
+        "name": "srparasites:misc/resurrect3",
+        "pitch": 1.05
+      }
+    ],
+    "subtitle": "subtitles.summoner.resurrect"
+  },
+  "terla.death": {
+    "category": "hostile",
+    "id": "srp_core:terla.death",
+    "sounds": [
+      "srparasites:terla_death"
+    ]
+  },
+  "terla.growl": {
+    "category": "hostile",
+    "id": "srp_core:terla.growl",
+    "sounds": [
+      "srparasites:terla_growl"
+    ]
+  },
+  "terla.hurt": {
+    "category": "hostile",
+    "id": "srp_core:terla.hurt",
+    "sounds": [
+      "srparasites:terla_hurt"
+    ]
+  },
+  "tonro.death": {
+    "category": "hostile",
+    "id": "srp_core:tonro.death",
+    "sounds": [
+      "srparasites:kyphosis_death"
+    ],
+    "subtitle": "subtitles.kyphosisdeath"
+  },
+  "tonro.dig": {
+    "category": "hostile",
+    "id": "srp_core:tonro.dig",
+    "sounds": [
+      "srparasites:mob/dig/emerge_alt1",
+      "srparasites:mob/dig/emerge_alt2",
+      "srparasites:mob/dig/emerge_alt3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "tonro.growl": {
+    "category": "hostile",
+    "id": "srp_core:tonro.growl",
+    "sounds": [
+      "srparasites:kyphosis_living_1",
+      "srparasites:kyphosis_living_2"
+    ],
+    "subtitle": "subtitles.kyphosisliving"
+  },
+  "tonro.hurt": {
+    "category": "hostile",
+    "id": "srp_core:tonro.hurt",
+    "sounds": [
+      "srparasites:kyphosis_hurt_1",
+      "srparasites:kyphosis_hurt_2"
+    ],
+    "subtitle": "subtitles.kyphosishurt"
+  },
+  "unvo.death": {
+    "category": "hostile",
+    "id": "srp_core:unvo.death",
+    "sounds": [
+      "srparasites:sentrydeath"
+    ],
+    "subtitle": "subtitles.sentrydeath"
+  },
+  "unvo.dig": {
+    "category": "hostile",
+    "id": "srp_core:unvo.dig",
+    "sounds": [
+      "srparasites:mob/dig/emerge1",
+      "srparasites:mob/dig/emerge2",
+      "srparasites:mob/dig/emerge3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "unvo.growl": {
+    "category": "hostile",
+    "id": "srp_core:unvo.growl",
+    "sounds": [
+      "srparasites:sentryliving1",
+      "srparasites:sentryliving2",
+      "srparasites:sentryliving3"
+    ],
+    "subtitle": "subtitles.sentryliving"
+  },
+  "unvo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:unvo.hurt",
+    "sounds": [
+      "srparasites:sentryhurt1",
+      "srparasites:sentryhurt2",
+      "srparasites:sentryhurt3"
+    ],
+    "subtitle": "subtitles.sentryhurt"
+  },
+  "unvo.shooting": {
+    "category": "hostile",
+    "id": "srp_core:unvo.shooting",
+    "sounds": [
+      "srparasites:sentryshoot"
+    ]
+  },
+  "vengeance.attack.chain": {
+    "category": "player",
+    "id": "srp_core:vengeance.attack.chain",
+    "sounds": [
+      "srparasites:item/vengeance_chain_impact"
+    ],
+    "subtitle": "subtitles.vengeance.chain"
+  },
+  "vengeance.attack.impact": {
+    "category": "player",
+    "id": "srp_core:vengeance.attack.impact",
+    "sounds": [
+      "srparasites:item/vengeance_impact_hit"
+    ],
+    "subtitle": "subtitles.vengeance.impact"
+  },
+  "vengeance.attack.paper": {
+    "category": "player",
+    "id": "srp_core:vengeance.attack.paper",
+    "sounds": [
+      "srparasites:item/vengeance_paper_rub"
+    ],
+    "subtitle": "subtitles.vengeance.paper"
+  },
+  "vengeance.attack.rock": {
+    "category": "player",
+    "id": "srp_core:vengeance.attack.rock",
+    "sounds": [
+      "srparasites:item/vengeance_rock_impact"
+    ],
+    "subtitle": "subtitles.vengeance.impact"
+  },
+  "vengeance.attack.whoosh": {
+    "category": "player",
+    "id": "srp_core:vengeance.attack.whoosh",
+    "sounds": [
+      "srparasites:item/whoosh"
+    ],
+    "subtitle": "subtitles.vengeance.whoosh"
+  },
+  "venkrol.si": {
+    "category": "hostile",
+    "id": "srp_core:venkrol.si",
+    "sounds": [
+      "srparasites:mob/nexus/stage1/beckon/appear"
+    ],
+    "subtitle": "subtitles.beckon.appear"
+  },
+  "venkrol.sii": {
+    "category": "hostile",
+    "id": "srp_core:venkrol.sii",
+    "sounds": [
+      "srparasites:mob/nexus/stage2/beckon/appear"
+    ],
+    "subtitle": "subtitles.beckon.appear"
+  },
+  "venkrol.siii": {
+    "category": "hostile",
+    "id": "srp_core:venkrol.siii",
+    "sounds": [
+      "srparasites:mob/nexus/stage3/beckon/appear"
+    ],
+    "subtitle": "subtitles.beckon.appear"
+  },
+  "venkrol.siv": {
+    "category": "hostile",
+    "id": "srp_core:venkrol.siv",
+    "sounds": [
+      "srparasites:mob/nexus/stage4/beckon/appear"
+    ],
+    "subtitle": "subtitles.beckon.appear"
+  },
+  "venkrolsi.death": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsi.death",
+    "sounds": [
+      "srparasites:mob/nexus/stage1/beckon/death1",
+      "srparasites:mob/nexus/stage1/beckon/death2"
+    ],
+    "subtitle": "subtitles.beckondeath"
+  },
+  "venkrolsi.growl": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsi.growl",
+    "sounds": [
+      "srparasites:mob/nexus/stage1/beckon/idle1",
+      "srparasites:mob/nexus/stage1/beckon/idle2"
+    ],
+    "subtitle": "subtitles.beckonliving"
+  },
+  "venkrolsi.hurt": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsi.hurt",
+    "sounds": [
+      "srparasites:mob/nexus/stage1/beckon/hurt1",
+      "srparasites:mob/nexus/stage1/beckon/hurt2"
+    ],
+    "subtitle": "subtitles.beckonhurt"
+  },
+  "venkrolsii.death": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsii.death",
+    "sounds": [
+      "srparasites:mob/nexus/stage2/beckon/death1",
+      "srparasites:mob/nexus/stage2/beckon/death2"
+    ],
+    "subtitle": "subtitles.beckondeath"
+  },
+  "venkrolsii.growl": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsii.growl",
+    "sounds": [
+      "srparasites:mob/nexus/stage2/beckon/idle1",
+      "srparasites:mob/nexus/stage2/beckon/idle2"
+    ],
+    "subtitle": "subtitles.beckonliving"
+  },
+  "venkrolsii.hurt": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsii.hurt",
+    "sounds": [
+      "srparasites:mob/nexus/stage2/beckon/hurt1",
+      "srparasites:mob/nexus/stage2/beckon/hurt2"
+    ],
+    "subtitle": "subtitles.beckonhurt"
+  },
+  "venkrolsiii.death": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsiii.death",
+    "sounds": [
+      "srparasites:mob/nexus/stage3/beckon/death1",
+      "srparasites:mob/nexus/stage3/beckon/death2"
+    ],
+    "subtitle": "subtitles.beckondeath"
+  },
+  "venkrolsiii.growl": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsiii.growl",
+    "sounds": [
+      "srparasites:mob/nexus/stage3/beckon/idle1",
+      "srparasites:mob/nexus/stage3/beckon/idle2"
+    ],
+    "subtitle": "subtitles.beckonliving"
+  },
+  "venkrolsiii.hurt": {
+    "category": "hostile",
+    "id": "srp_core:venkrolsiii.hurt",
+    "sounds": [
+      "srparasites:mob/nexus/stage3/beckon/hurt1",
+      "srparasites:mob/nexus/stage3/beckon/hurt2"
+    ],
+    "subtitle": "subtitles.beckonhurt"
+  },
+  "venkrolsiii.tornado": {
+    "category": "weather",
+    "id": "srp_core:venkrolsiii.tornado",
+    "sounds": [
+      "srparasites:mob/nexus/stage4/beckon/vortex"
+    ]
+  },
+  "vesta.death": {
+    "category": "hostile",
+    "id": "srp_core:vesta.death",
+    "sounds": [
+      "srparasites:colony_carrier_death"
+    ]
+  },
+  "vesta.growl": {
+    "category": "hostile",
+    "id": "srp_core:vesta.growl",
+    "sounds": [
+      "srparasites:colony_carrier_living_1",
+      "srparasites:colony_carrier_living_2",
+      "srparasites:colony_carrier_living_3"
+    ]
+  },
+  "vesta.hurt": {
+    "category": "hostile",
+    "id": "srp_core:vesta.hurt",
+    "sounds": [
+      "srparasites:colony_carrier_hurt_1",
+      "srparasites:colony_carrier_hurt_2",
+      "srparasites:colony_carrier_hurt_3"
+    ]
+  },
+  "wymo.death": {
+    "category": "hostile",
+    "id": "srp_core:wymo.death",
+    "sounds": [
+      "srparasites:mob/adapted/tozoon/death"
+    ],
+    "subtitle": "subtitles.tozoon.death"
+  },
+  "wymo.dig": {
+    "category": "hostile",
+    "id": "srp_core:wymo.dig",
+    "sounds": [
+      "srparasites:mob/dig/digging1",
+      "srparasites:mob/dig/digging2",
+      "srparasites:mob/dig/digging3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "wymo.growl": {
+    "category": "hostile",
+    "id": "srp_core:wymo.growl",
+    "sounds": [
+      "srparasites:mob/adapted/tozoon/idle1",
+      "srparasites:mob/adapted/tozoon/idle2",
+      "srparasites:mob/adapted/tozoon/idle3"
+    ],
+    "subtitle": "subtitles.tozoon.idle"
+  },
+  "wymo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:wymo.hurt",
+    "sounds": [
+      "srparasites:mob/adapted/tozoon/hurt1",
+      "srparasites:mob/adapted/tozoon/hurt2",
+      "srparasites:mob/adapted/tozoon/hurt3"
+    ],
+    "subtitle": "subtitles.tozoon.hurt"
+  },
+  "zaa.death": {
+    "category": "hostile",
+    "id": "srp_core:zaa.death",
+    "sounds": [
+      "srparasites:prim_burrower_digging_1"
+    ]
+  },
+  "zaa.dig": {
+    "category": "hostile",
+    "id": "srp_core:zaa.dig",
+    "sounds": [
+      "srparasites:mob/dig/digging1",
+      "srparasites:mob/dig/digging2",
+      "srparasites:mob/dig/digging3"
+    ],
+    "subtitle": "subtitles.dig"
+  },
+  "zaa.growl": {
+    "category": "hostile",
+    "id": "srp_core:zaa.growl",
+    "sounds": [
+      "srparasites:prim_burrower_digging_1",
+      "srparasites:prim_burrower_digging_2",
+      "srparasites:prim_burrower_digging_3"
+    ]
+  },
+  "zaa.hurt": {
+    "category": "hostile",
+    "id": "srp_core:zaa.hurt",
+    "sounds": [
+      "srparasites:prim_burrower_digging_1",
+      "srparasites:prim_burrower_digging_2",
+      "srparasites:prim_burrower_digging_3"
+    ]
+  },
+  "zetmo.death": {
+    "category": "hostile",
+    "id": "srp_core:zetmo.death",
+    "sounds": [
+      "srparasites:zetmo_death"
+    ]
+  },
+  "zetmo.growl": {
+    "category": "hostile",
+    "id": "srp_core:zetmo.growl",
+    "sounds": [
+      "srparasites:zetmo_growl"
+    ]
+  },
+  "zetmo.hurt": {
+    "category": "hostile",
+    "id": "srp_core:zetmo.hurt",
+    "sounds": [
+      "srparasites:zetmo_hurt"
+    ]
+  }
+}

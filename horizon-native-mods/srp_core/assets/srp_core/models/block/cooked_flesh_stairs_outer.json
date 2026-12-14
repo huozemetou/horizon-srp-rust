@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "srp_core:block/cooked_flesh_planks",
+    "top": "srp_core:block/cooked_flesh_planks",
+    "side": "srp_core:block/cooked_flesh_planks"
+  }
+}

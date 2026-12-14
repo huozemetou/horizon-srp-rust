@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": "srp_core:ada_reeker_drop",
+    "C": "srp_core:assimilated_flesh"
+  },
+  "pattern": [
+    " A ",
+    "CA ",
+    "C  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:infectious_blade_fragment"
+  },
+  "type": "minecraft:crafting_shaped"
+}

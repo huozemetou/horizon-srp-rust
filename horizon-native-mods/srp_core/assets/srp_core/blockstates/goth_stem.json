@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "srp_core:block/goth_stem"
+    },
+    "axis=x": {
+      "model": "srp_core:block/goth_stem",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "srp_core:block/goth_stem",
+      "x": 90
+    }
+  }
+}

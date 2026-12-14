@@ -1,0 +1,71 @@
+{
+  "blocks_count": 22,
+  "bytes": 422,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:beckon_3x3_5",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:infestedstain",
+      "Properties": {
+        "snowy": "false",
+        "stage": "0"
+      }
+    },
+    {
+      "Name": "srparasites:infestedrubble",
+      "Properties": {
+        "stage": "0"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubbledense",
+      "Properties": {
+        "variant": "wall"
+      }
+    },
+    {
+      "Name": "srparasites:infestedstain_wall",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "variant": "cobblestone",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:infested_dirt_slab",
+      "Properties": {
+        "half": "bottom",
+        "variant": "default"
+      }
+    },
+    {
+      "Name": "srparasites:infestedbush",
+      "Properties": {
+        "end": "false",
+        "node": "false",
+        "variant": "grass1"
+      }
+    }
+  ],
+  "size": [
+    3,
+    6,
+    3
+  ],
+  "source_path": "assets/srparasites/structures/beckon_3x3_5.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

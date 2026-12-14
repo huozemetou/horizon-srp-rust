@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:dispenser",
+  "properties": {
+    "hardness": 3.5
+  }
+}

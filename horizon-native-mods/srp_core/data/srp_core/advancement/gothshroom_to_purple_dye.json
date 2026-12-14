@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "has_gothshroom": {
+      "conditions": {
+        "items": [
+          {
+            "item": "srp_core:gothshroom"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_gothshroom"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "srp_core:gothshroom_to_purple_dye"
+    ]
+  }
+}

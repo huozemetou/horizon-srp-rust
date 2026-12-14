@@ -1,0 +1,76 @@
+{
+  "pools": [
+    {
+      "entries": [
+        {
+          "modifier": [
+            {
+              "count": {
+                "max": 3,
+                "min": 1
+              },
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:torch",
+          "type": "minecraft:item",
+          "weight": 1
+        }
+      ],
+      "name": "srp_core:lodo",
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "terms": [
+          {
+            "type": "minecraft:killed_by_player"
+          },
+          {
+            "chance": 0.75,
+            "looting_multiplier": 1,
+            "type": "srp_core:random_chance_with_looting"
+          }
+        ],
+        "type": "minecraft:all_of"
+      },
+      "entries": [
+        {
+          "modifier": [],
+          "name": "minecraft:beetroot",
+          "type": "minecraft:item",
+          "weight": 0.1
+        },
+        {
+          "modifier": [],
+          "name": "minecraft:torch",
+          "type": "minecraft:item",
+          "weight": 0.5
+        },
+        {
+          "modifier": [
+            {
+              "count": {
+                "max": 3,
+                "min": 1
+              },
+              "type": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:coal",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "modifier": [],
+          "name": "minecraft:fireworks",
+          "type": "minecraft:item",
+          "weight": 1
+        }
+      ],
+      "name": "srp_core:lodo",
+      "rolls": 1
+    }
+  ],
+  "type": "minecraft:entity"
+}

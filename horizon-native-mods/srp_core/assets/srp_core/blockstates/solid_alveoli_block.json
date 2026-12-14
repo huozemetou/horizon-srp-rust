@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "srp_core:block/solid_alveoli_block"
+    }
+  }
+}

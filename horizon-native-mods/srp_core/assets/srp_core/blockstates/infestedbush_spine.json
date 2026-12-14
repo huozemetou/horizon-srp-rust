@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "end=false,node=true,variant=spine": [
+      {
+        "model": "srp_core:block/infestedbush_spine_node"
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_node",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_node",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine_node",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2_node"
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2_node",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2_node",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_spine2_node",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "axis=x,variant=plant": {
+      "model": "srp_core:block/parasitetrunk_plant",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

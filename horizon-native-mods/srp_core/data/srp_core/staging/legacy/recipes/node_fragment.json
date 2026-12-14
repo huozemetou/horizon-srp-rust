@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "srp_core:beckon_essence",
+    "srp_core:adaptation_core"
+  ],
+  "result": {
+    "id": "srp_core:node_fragment",
+    "count": 1
+  }
+}

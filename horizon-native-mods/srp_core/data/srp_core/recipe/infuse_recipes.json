@@ -1,0 +1,38 @@
+{
+  "facts": [
+    "CommonProxy.java:210 InfuseRecipes.instance().add(new ItemStack(Items.field_151042_j), new ItemStack(SRPItems.DEADBLOOD_FLUID), new ItemStack(SRPItems.semiorganicingot))",
+    "InfuseRecipes.java:18-19 add(base, reagent, result) -> map.put(Key(base,reagent), result)"
+  ],
+  "gameplay_supported": false,
+  "id": "srparasites:infuserecipes",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "srp_core:iron_ingot",
+      "reference": "CommonProxy.java:210 Items.field_151042_j = IRON_INGOT",
+      "role": "base"
+    },
+    {
+      "count": 1,
+      "id": "srp_core:deadblood_fluid",
+      "reference": "CommonProxy.java:210",
+      "role": "reagent"
+    }
+  ],
+  "loader_kind": "srp_core:recovered_recipe",
+  "pattern": null,
+  "reference_kind": "InfuseRecipes.add(base,reagent,result)",
+  "registered_count": 1,
+  "result": [
+    {
+      "count": 1,
+      "id": "srp_core:semiorganic_ingot",
+      "reference": "CommonProxy.java:210 SRPItems.semiorganicingot",
+      "role": "result"
+    }
+  ],
+  "source": "/recipes/InfuseRecipes.java",
+  "status": "recovered_java_facts",
+  "type": "srp_core:recovered_recipe",
+  "unsupported_reason": "InfuseRecipes is an in-memory map, not a loadable engine recipe kind."
+}

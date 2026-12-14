@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "fifty_in_day": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.hunt_season.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "id": "srp_core:hunt_season_icon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.hunt_season.title"
+    }
+  },
+  "parent": "srp_core:enemy_enemy"
+}

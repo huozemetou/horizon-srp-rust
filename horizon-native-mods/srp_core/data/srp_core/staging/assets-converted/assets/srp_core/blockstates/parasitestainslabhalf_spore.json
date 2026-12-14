@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=top,variant=spore": {
+      "model": "srp_core:block/slabspore_top"
+    },
+    "half=bottom,variant=spore": {
+      "model": "srp_core:block/slabspore_bottom"
+    }
+  }
+}

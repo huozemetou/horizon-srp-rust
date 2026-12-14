@@ -1,0 +1,115 @@
+{
+  "blocks_count": 154,
+  "bytes": 967,
+  "entities": [],
+  "format": "Minecraft 1.12.2 gzip NBT structure",
+  "id": "srp_core:meteor_fragment_large2",
+  "nbt_root_keys": [
+    "DataVersion",
+    "ForgeDataVersion",
+    "author",
+    "blocks",
+    "entities",
+    "palette",
+    "size"
+  ],
+  "palette": [
+    {
+      "Name": "srparasites:parasiterubbledense",
+      "Properties": {
+        "variant": "wall"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubble",
+      "Properties": {
+        "variant": "bone"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain",
+      "Properties": {
+        "variant": "mud"
+      }
+    },
+    {
+      "Name": "srparasites:parasitic_compressed_colony_stone_slab",
+      "Properties": {
+        "half": "top",
+        "variant": "default"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:infestedbush",
+      "Properties": {
+        "end": "false",
+        "node": "false",
+        "variant": "grass1"
+      }
+    },
+    {
+      "Name": "srparasites:deadblood",
+      "Properties": {
+        "level": "0"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubbledense_colony_wall",
+      "Properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "variant": "cobblestone",
+        "west": "false"
+      }
+    },
+    {
+      "Name": "srparasites:parasiterubbledense_wallstairs",
+      "Properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestainslabhalf",
+      "Properties": {
+        "half": "top",
+        "variant": "mud"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "north",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "Name": "srparasites:parasitestain_mudstairs",
+      "Properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    }
+  ],
+  "size": [
+    8,
+    6,
+    7
+  ],
+  "source_path": "assets/srparasites/structures/meteor_fragment_large2.nbt",
+  "status": "unsupported: 1.12.2 NBT requires conversion and a registered StructureType; staging only",
+  "target_note": "convert to current structure NBT / Horizon structure data"
+}

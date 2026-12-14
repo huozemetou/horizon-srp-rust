@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=1": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=2": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=3": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=4": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=5": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=6": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=7": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=8": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=9": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=10": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=11": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=12": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=13": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=14": {
+      "model": "srp_core:block/assimilated_reed"
+    },
+    "age=15": {
+      "model": "srp_core:block/assimilated_reed"
+    }
+  }
+}

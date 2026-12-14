@@ -1,0 +1,15 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 410.0,
+    "minecraft:movement_speed": 0.24,
+    "minecraft:attack_damage": 155.0
+  },
+  "model": "srp_core:monster/kirin",
+  "texture": "srp_core:entity/monster/kirin",
+  "sounds": {
+    "ambient": "srp_core:kirin.growl",
+    "hurt": "srp_core:kirin.hurt",
+    "death": "srp_core:kirin.death"
+  }
+}

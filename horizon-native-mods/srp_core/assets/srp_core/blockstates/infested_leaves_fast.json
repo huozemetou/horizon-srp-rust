@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "decay_age=0": {
+      "model": "srp_core:block/infested_leaves"
+    },
+    "decay_age=1": {
+      "model": "srp_core:block/infested_leaves"
+    },
+    "decay_age=2": {
+      "model": "srp_core:block/infested_leaves"
+    },
+    "decay_age=3": {
+      "model": "srp_core:block/infested_leaves"
+    },
+    "decay_age=4": {
+      "model": "srp_core:block/infested_leaves"
+    },
+    "decay_age=5": {
+      "model": "srp_core:block/infested_leaves"
+    }
+  }
+}

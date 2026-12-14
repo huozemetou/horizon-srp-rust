@@ -1,0 +1,10 @@
+{
+  "components": {
+    "minecraft:consumable": {
+      "animation": "eat",
+      "consume_seconds": 1.6
+    }
+  },
+  "max_stack_size": 64,
+  "template": "minecraft:iron_nugget"
+}

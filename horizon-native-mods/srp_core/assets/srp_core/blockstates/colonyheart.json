@@ -1,0 +1,23 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/colonyheart"
+  },
+  "variants": {
+    "": {
+      "model": "srp_core:block/colonyheart"
+    },
+    "active=0": {
+      "model": "srp_core:block/colonyheart"
+    },
+    "active=1": {
+      "model": "srp_core:block/colonyheart"
+    },
+    "active=2": {
+      "model": "srp_core:block/colonyheart"
+    },
+    "active=3": {
+      "model": "srp_core:block/colonyheart"
+    }
+  }
+}

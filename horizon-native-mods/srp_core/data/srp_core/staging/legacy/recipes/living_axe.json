@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC ",
+    "CS ",
+    " S "
+  ],
+  "key": {
+    "C": "srp_core:hardened_chitin",
+    "S": "srp_core:assimilated_bone"
+  },
+  "result": {
+    "id": "srp_core:living_axe",
+    "count": 1
+  }
+}

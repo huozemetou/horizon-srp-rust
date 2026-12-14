@@ -1,0 +1,23 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/relaycontroller"
+  },
+  "variants": {
+    "": {
+      "model": "srp_core:block/relaycontroller"
+    },
+    "facing=north": {
+      "model": "srp_core:block/relaycontroller"
+    },
+    "facing=east": {
+      "model": "srp_core:block/relaycontroller"
+    },
+    "facing=south": {
+      "model": "srp_core:block/relaycontroller"
+    },
+    "facing=west": {
+      "model": "srp_core:block/relaycontroller"
+    }
+  }
+}

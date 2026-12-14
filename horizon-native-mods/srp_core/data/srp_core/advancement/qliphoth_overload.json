@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "detected_dispatcher_siv": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.srparasites.qliphoth_overload.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "data": 1,
+      "id": "srp_core:parasiterubbledense"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.srparasites.qliphoth_overload.title"
+    }
+  },
+  "parent": "srp_core:kill_dispatcher_s4"
+}

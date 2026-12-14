@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": "srp_core:semiorganic_ingot"
+  },
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:semiorganic_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

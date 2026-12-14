@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 7.0,
+    "minecraft:movement_speed": 0.3,
+    "minecraft:attack_damage": 3.0
+  },
+  "model": "srp_core:monster/kol",
+  "texture": "srp_core:entity/monster/kol"
+}

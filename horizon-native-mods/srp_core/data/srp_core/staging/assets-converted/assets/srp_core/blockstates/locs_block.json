@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "snowy=false": {
+      "model": "srp_core:block/locs_block"
+    },
+    "snowy=true": {
+      "model": "srp_core:block/locs_block_snowy"
+    }
+  }
+}

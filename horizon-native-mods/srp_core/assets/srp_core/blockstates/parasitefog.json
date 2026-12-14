@@ -1,0 +1,23 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/parasite_fog"
+  },
+  "variants": {
+    "air=0": [
+      {
+        "model": "srp_core:block/parasite_fog"
+      }
+    ],
+    "air=1": [
+      {
+        "model": "srp_core:block/parasite_fog"
+      }
+    ],
+    "air=2": [
+      {
+        "model": "srp_core:block/parasite_fog"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "texture": "assets/srp_core/textures/entity/monster/bombo.png",
+  "textureSize": [
+    64,
+    32
+  ],
+  "models": [
+    {
+      "part": "body",
+      "id": "srp_body",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "mainbody",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            17.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "textureOffset": [
+                0,
+                0
+              ],
+              "coordinates": [
+                -3.5,
+                0.0,
+                -5.0,
+                7.0,
+                7.0,
+                10.0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "dec",
+              "invertAxis": "xy",
+              "translate": [
+                4.0,
+                -13.0,
+                0.0
+              ],
+              "rotate": [
+                0.0,
+                -0.0,
+                -25.00000040115168
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    24,
+                    0
+                  ],
+                  "coordinates": [
+                    -6.0,
+                    18.0,
+                    -3.0,
+                    4.0,
+                    4.0,
+                    6.0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dec_2",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -13.0,
+                -5.5
+              ],
+              "rotate": [
+                27.00000011238745,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    30,
+                    14
+                  ],
+                  "coordinates": [
+                    -2.0,
+                    18.0,
+                    3.5,
+                    4.0,
+                    4.0,
+                    4.0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dec_1",
+              "invertAxis": "xy",
+              "translate": [
+                -4.0,
+                -13.0,
+                0.0
+              ],
+              "rotate": [
+                0.0,
+                -0.0,
+                25.00000040115168
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    38,
+                    4
+                  ],
+                  "coordinates": [
+                    2.0,
+                    18.0,
+                    -3.0,
+                    4.0,
+                    4.0,
+                    6.0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dec_4",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -16.7,
+                0.0
+              ],
+              "rotate": [
+                0.0,
+                -0.0,
+                -45.00000209717174
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    0,
+                    17
+                  ],
+                  "coordinates": [
+                    -2.0,
+                    21.7,
+                    -3.0,
+                    4.0,
+                    4.0,
+                    6.0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dec_3",
+              "invertAxis": "xy",
+              "translate": [
+                -0.0,
+                -13.0,
+                5.5
+              ],
+              "rotate": [
+                -27.00000011238745,
+                -0.0,
+                -0.0
+              ],
+              "boxes": [
+                {
+                  "textureOffset": [
+                    46,
+                    14
+                  ],
+                  "coordinates": [
+                    -2.0,
+                    18.0,
+                    -7.5,
+                    4.0,
+                    4.0,
+                    4.0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "this.ry": "this.ry + sin(age * 0.08) * 0.015"
+        }
+      ]
+    },
+    {
+      "part": "head",
+      "id": "srp_head",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -24,
+        0
+      ],
+      "submodels": []
+    },
+    {
+      "part": "right_arm",
+      "id": "srp_right_arm",
+      "invertAxis": "xy",
+      "translate": [
+        -5,
+        -22,
+        0
+      ],
+      "submodels": []
+    },
+    {
+      "part": "left_arm",
+      "id": "srp_left_arm",
+      "invertAxis": "xy",
+      "translate": [
+        5,
+        -22,
+        0
+      ],
+      "submodels": []
+    },
+    {
+      "part": "right_leg",
+      "id": "srp_right_leg",
+      "invertAxis": "xy",
+      "translate": [
+        -1.9,
+        -12,
+        0
+      ],
+      "submodels": []
+    },
+    {
+      "part": "left_leg",
+      "id": "srp_left_leg",
+      "invertAxis": "xy",
+      "translate": [
+        1.9,
+        -12,
+        0
+      ],
+      "submodels": []
+    }
+  ]
+}

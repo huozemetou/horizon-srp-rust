@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": "srp_core:levelclock",
+    "E": "srp_core:evclock",
+    "F": "srp_core:deadblood_fluid",
+    "L": "srp_core:lurecomponent6",
+    "M": "srp_core:module_base",
+    "S": "srp_core:hive_scrap",
+    "X": "srp_core:semiorganic_ingot"
+  },
+  "pattern": [
+    "XFX",
+    "LMS",
+    "EXC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:module_phase"
+  },
+  "type": "minecraft:crafting_shaped"
+}

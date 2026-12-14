@@ -1,0 +1,770 @@
+{
+  "entities": {
+    "ada_arachnida": {
+      "array": "arachnidaadaptedOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityRanracAdapted",
+      "effects": [
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 35,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:blindness",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:793; EntityRanracAdapted.java:373"
+    },
+    "ada_bolster": {
+      "array": "zetmoadaptedOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityBanoAdapted",
+      "effects": [
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 35,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 30,
+          "effect": "minecraft:speed",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 2
+        }
+      ],
+      "source": "SRPConfigMobs.java:658; EntityBanoAdapted.java:261"
+    },
+    "ada_longarms": {
+      "array": "shycoadaptedOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityShycoAdapted",
+      "effects": [
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 35,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:slowness",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:38; EntityShycoAdapted.java:360"
+    },
+    "ada_manducater": {
+      "array": "hulladaptedOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHullAdapted",
+      "effects": [
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 35,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 20,
+          "effect": "minecraft:invisibility",
+          "enemies_a": 2,
+          "enemies_d": 2,
+          "target": 1
+        }
+      ],
+      "source": "SRPConfigMobs.java:153; EntityHullAdapted.java:836"
+    },
+    "ada_reeker": {
+      "array": "noglaadaptedOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityNoglaAdapted",
+      "effects": [
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 35,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:nausea",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:213; EntityNoglaAdapted.java:264"
+    },
+    "ada_summoner": {
+      "array": "canraadaptedOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityCanraAdapted",
+      "effects": [
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 35,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 30,
+          "effect": "minecraft:speed",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 2
+        }
+      ],
+      "source": "SRPConfigMobs.java:176; EntityCanraAdapted.java:371"
+    },
+    "ada_viscera": {
+      "array": "gimadaptedOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityGimAdapted",
+      "effects": [
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 35,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 2,
+          "duration_seconds": 15,
+          "effect": "minecraft:slowness",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:56; EntityGimAdapted.java:183"
+    },
+    "bogle": {
+      "array": "lenciaOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityLencia",
+      "effects": [
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 6,
+          "duration_seconds": 120,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 10,
+          "effect": "minecraft:wither",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": -20,
+          "duration_seconds": 15,
+          "effect": "minecraft:levitation",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:918; EntityLencia.java:219"
+    },
+    "bomber_heavy": {
+      "array": "jinjoOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityJinjo",
+      "effects": [
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 120,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 10,
+          "effect": "minecraft:wither",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:877; EntityJinjo.java:183"
+    },
+    "carrier_colony": {
+      "array": "vestaOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityVesta",
+      "effects": [
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 120,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 10,
+          "effect": "minecraft:wither",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:896; EntityVesta.java:140"
+    },
+    "haunter": {
+      "array": "pheonOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityPheon",
+      "effects": [
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 120,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 10,
+          "effect": "minecraft:wither",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:927; EntityPheon.java:232"
+    },
+    "marauder": {
+      "array": "esorOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityEsor",
+      "effects": [
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 70,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:weakness",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:742; EntityEsor.java:256"
+    },
+    "monarch": {
+      "array": "orchOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityOrch",
+      "effects": [
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 70,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:wither",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:751; EntityOrch.java:230"
+    },
+    "pri_arachnida": {
+      "array": "arachnidaOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityRanrac",
+      "effects": [
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:blindness",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:798; EntityRanrac.java:383"
+    },
+    "pri_bolster": {
+      "array": "zetmoOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityBano",
+      "effects": [
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 1,
+          "duration_seconds": 30,
+          "effect": "minecraft:speed",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 2
+        }
+      ],
+      "source": "SRPConfigMobs.java:664; EntityBano.java:201"
+    },
+    "pri_longarms": {
+      "array": "shycoOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityShyco",
+      "effects": [
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:slowness",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:45; EntityShyco.java:275"
+    },
+    "pri_manducater": {
+      "array": "hullOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityHull",
+      "effects": [
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 1,
+          "duration_seconds": 20,
+          "effect": "minecraft:invisibility",
+          "enemies_a": 2,
+          "enemies_d": 2,
+          "target": 1
+        }
+      ],
+      "source": "SRPConfigMobs.java:158; EntityHull.java:348"
+    },
+    "pri_reeker": {
+      "array": "noglaOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityNogla",
+      "effects": [
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:nausea",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:218; EntityNogla.java:309"
+    },
+    "pri_summoner": {
+      "array": "canraOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityCanra",
+      "effects": [
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 1,
+          "duration_seconds": 30,
+          "effect": "minecraft:speed",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 2
+        }
+      ],
+      "source": "SRPConfigMobs.java:186; EntityCanra.java:312"
+    },
+    "pri_viscera": {
+      "array": "gimOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityGim",
+      "effects": [
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 1,
+          "duration_seconds": 15,
+          "effect": "minecraft:slowness",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:61; EntityGim.java:178"
+    },
+    "vigilante": {
+      "array": "angedOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityAnged",
+      "effects": [
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 70,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 30,
+          "effect": "minecraft:speed",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 2
+        }
+      ],
+      "source": "SRPConfigMobs.java:707; EntityAnged.java:197"
+    },
+    "warden": {
+      "array": "ganroOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityGanro",
+      "effects": [
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 70,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 3,
+          "duration_seconds": 30,
+          "effect": "minecraft:absorption",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 2
+        }
+      ],
+      "source": "SRPConfigMobs.java:733; EntityGanro.java:265"
+    },
+    "wraith": {
+      "array": "elviaOrbEffects",
+      "class": "com.dhanantry.scapeandrunparasites.entity.EntityElvia",
+      "effects": [
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:hunger",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 120,
+          "effect": "srp_core:needler",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 15,
+          "effect": "minecraft:mining_fatigue",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": 4,
+          "duration_seconds": 10,
+          "effect": "minecraft:wither",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        },
+        {
+          "amplifier": -20,
+          "duration_seconds": 15,
+          "effect": "minecraft:levitation",
+          "enemies_a": 0,
+          "enemies_d": 0,
+          "target": 0
+        }
+      ],
+      "source": "SRPConfigMobs.java:907; EntityElvia.java:226"
+    }
+  },
+  "entity_count": 23,
+  "exception_count": 1,
+  "exceptions": [
+    {
+      "array": "zetmoadaptedOrbEffects",
+      "class": "EntityBanoFocused",
+      "reason": "class is not registered"
+    }
+  ],
+  "generator": "tools/recover_orb_effects.py",
+  "reference": "SRParasites 1.10.9 (Forge 1.12.2)",
+  "schema": 1,
+  "semantics_source": "util/ParasiteEventEntity.java:207-243",
+  "unconsumed_arrays": [
+    "ikiOrbEffects",
+    "ikiadaptedOrbEffects",
+    "wymoOrbEffects",
+    "wymoadaptedOrbEffects",
+    "zaaOrbEffects",
+    "zaaadaptedOrbEffects"
+  ]
+}

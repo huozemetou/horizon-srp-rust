@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "variant=spore": [
+      {
+        "model": "srp_core:block/parasitestain_spore"
+      },
+      {
+        "model": "srp_core:block/parasitestain_spore",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasitestain_spore",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasitestain_spore",
+        "y": 270
+      }
+    ]
+  }
+}

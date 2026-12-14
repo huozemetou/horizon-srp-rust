@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "end=false,node=false,variant=vine": [
+      {
+        "model": "srp_core:block/infestedbush_vine"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine",
+        "y": 270
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2"
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/infestedbush_vine2",
+        "y": 270
+      }
+    ]
+  }
+}

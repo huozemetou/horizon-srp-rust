@@ -1,0 +1,21 @@
+{
+  "properties": {
+    "hardness": 0.4,
+    "light": 0,
+    "random_ticks": false,
+    "requires_tool": false,
+    "sounds": "minecraft:ladder"
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "east",
+        "north",
+        "south",
+        "west"
+      ]
+    }
+  },
+  "template": "minecraft:stone"
+}

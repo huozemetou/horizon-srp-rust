@@ -1,0 +1,18 @@
+{
+  "key": {
+    "A": "srp_core:dried_tendons",
+    "C": "srp_core:living_core",
+    "D": "srp_core:vile_shell",
+    "E": "srp_core:hardened_bone_handle"
+  },
+  "pattern": [
+    "CED",
+    "E A",
+    "DA "
+  ],
+  "result": {
+    "count": 1,
+    "id": "srp_core:weapon_bow"
+  },
+  "type": "minecraft:crafting_shaped"
+}

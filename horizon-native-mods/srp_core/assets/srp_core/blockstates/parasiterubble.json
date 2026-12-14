@@ -1,0 +1,215 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "srp_core:block/parasiterubble_flesh"
+  },
+  "variants": {
+    "variant=flesh": [
+      {
+        "model": "srp_core:block/parasiterubble_flesh"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_flesh",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_flesh",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_flesh",
+        "y": 270
+      }
+    ],
+    "variant=bone": [
+      {
+        "model": "srp_core:block/parasiterubble_bone"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bone",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bone",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bone",
+        "y": 270
+      }
+    ],
+    "variant=stone": [
+      {
+        "model": "srp_core:block/parasiterubble_stone"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stone",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stone",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stone",
+        "y": 270
+      }
+    ],
+    "variant=fungus": [
+      {
+        "model": "srp_core:block/parasiterubble_fungus"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_fungus",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_fungus",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_fungus",
+        "y": 270
+      }
+    ],
+    "variant=obsidian": [
+      {
+        "model": "srp_core:block/parasiterubble_obsidian"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_obsidian",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_obsidian",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_obsidian",
+        "y": 270
+      }
+    ],
+    "variant=bricks": [
+      {
+        "model": "srp_core:block/parasiterubble_bricks"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bricks",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bricks",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_bricks",
+        "y": 270
+      }
+    ],
+    "variant=wood": [
+      {
+        "model": "srp_core:block/parasiterubble_wood"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_wood",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_wood",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_wood",
+        "y": 270
+      }
+    ],
+    "variant=metal": [
+      {
+        "model": "srp_core:block/parasiterubble_metal"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_metal",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_metal",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_metal",
+        "y": 270
+      }
+    ],
+    "variant=stonedebris": [
+      {
+        "model": "srp_core:block/parasiterubble_stonedebris"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stonedebris",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stonedebris",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_stonedebris",
+        "y": 270
+      }
+    ],
+    "variant=weathb": [
+      {
+        "model": "srp_core:block/parasiterubble_weathb"
+      }
+    ],
+    "variant=weathbs": [
+      {
+        "model": "srp_core:block/parasiterubble_weathbs"
+      }
+    ],
+    "variant=weathbc": [
+      {
+        "model": "srp_core:block/parasiterubble_weathbc"
+      }
+    ],
+    "variant=weathbcs": [
+      {
+        "model": "srp_core:block/parasiterubble_weathbcs"
+      }
+    ],
+    "variant=weathfs": [
+      {
+        "model": "srp_core:block/parasiterubble_weathfs"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfs",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfs",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfs",
+        "y": 270
+      }
+    ],
+    "variant=weathfss": [
+      {
+        "model": "srp_core:block/parasiterubble_weathfss"
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfss",
+        "y": 90
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfss",
+        "y": 180
+      },
+      {
+        "model": "srp_core:block/parasiterubble_weathfss",
+        "y": 270
+      }
+    ]
+  }
+}

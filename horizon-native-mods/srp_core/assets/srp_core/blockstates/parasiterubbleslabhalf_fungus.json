@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "half=top,variant=fungus": {
+      "model": "srp_core:block/slabfungus_top"
+    }
+  }
+}
