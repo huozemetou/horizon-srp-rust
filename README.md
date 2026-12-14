@@ -20,6 +20,29 @@ This mod depends on a **locally extended Horizon mod API/SDK**, not the stock of
 
 Details and evidence: [ENGINE-EXTENSION-RESEARCH.md](ENGINE-EXTENSION-RESEARCH.md).
 
+## Upstream / compatibility (worst case)
+
+Official Horizon (`horizon-rust/horizon`, `main`) did **not** include the required mod-API endpoints when checked on 2026-12-14. See [OFFICIAL-ENGINE-CHECK.md](OFFICIAL-ENGINE-CHECK.md).
+
+An upstream PR is open: [horizon-rust/horizon#23723](https://github.com/horizon-rust/horizon/pull/23723) (`7719408292`, 9 files, minimal patch). As checked on 2026-12-14, the PR is **open and not merged**; its GitHub checks were green.
+
+The patch adds only the 4 endpoints SRP needs:
+
+- `read_block_state(dimension, pos) -> Option<BlockState>`
+- `place_block(dimension, pos, block) -> Result<bool, String>`
+- `entity_dimension_id(entity) -> Option<String>`
+- `living_hurt(living, amount, damage_type, source) -> bool`
+
+Other local WIP extensions in the local engine tree are not required by SRP.
+
+**If the PR is not merged**, this mod will not build/run against a stock Horizon that lacks these endpoints. Options (all require an engine build that includes the patch):
+
+1. Build Horizon from a branch that includes PR #23723 (or the PR branch/fork).
+2. Cherry-pick commit `7719408292` (or the equivalent patch) onto your Horizon base and build.
+3. Use the local extended engine commits this repo was developed against (`a8de75faf2` on top of `dd67b76ff2`), if you have that local tree.
+
+There is no merge commitment implied here; treat the PR as pending. For the exact patch scope and check status, see [UPSTREAM-PLAN.md](UPSTREAM-PLAN.md). For the local extension commits and evidence, see [ENGINE-EXTENSION-RESEARCH.md](ENGINE-EXTENSION-RESEARCH.md). For a short status summary, see [UPSTREAM-STATUS.md](UPSTREAM-STATUS.md).
+
 ## Build
 
 ```bash
