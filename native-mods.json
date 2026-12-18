@@ -1,18 +1,1 @@
-{
-  "libraries": [
-    {
-      "file": "libmod_srp_core.dylib",
-      "sha256": "056daba935fd7002b1cee9e959563331bedcc481cfca3cd5748d97f042393e01",
-      "kind": "mod",
-      "mod": "srp_core",
-      "identity": "a8de75faf2323bd710a15b47317664f7d1190a57 srp_core 0.1.0 1.99.1"
-    },
-    {
-      "file": "libmod_zombie_hard.dylib",
-      "sha256": "96ff3c788a112ace00e7f394168390c818cf76e176a981f0285b8be60d060ec8",
-      "kind": "mod",
-      "mod": "zombie_hard",
-      "identity": "a8de75faf2323bd710a15b47317664f7d1190a57 zombie_hard 0.1.0 1.99.1"
-    }
-  ]
-}
+{"libraries": [{"file": "libmod_srp_core.dylib", "sha256": "9bbd3bd08e8dcefca5b16a543b59a3744c66231716229eef41a4c1f0835440b8", "kind": "mod", "mod": "srp_core", "identity": "620eab972457686b5a67f7698f554a7ef789fc8f srp_core 0.1.0 1.99.1"}, {"file": "libmod_zombie_hard.dylib", "sha256": "b5b2e665674a015b984cb6d08e791e004bc0250dc9d43ac744939a81a762f65b", "kind": "mod", "mod": "zombie_hard", "identity": "620eab972457686b5a67f7698f554a7ef789fc8f zombie_hard 0.1.0 1.99.1"}]}
