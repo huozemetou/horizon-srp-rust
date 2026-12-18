@@ -26,8 +26,10 @@ mod srp_nexus_tables;
 mod srp_orb_effects;
 mod srp_scent_tables;
 mod srp_skill_tables;
+mod srp_stock_compat;
 mod srp_structures;
 mod srp_tiers;
+use srp_stock_compat::*;
 use srp_structures::SRP_STRUCTURES;
 
 use mod_api::{
@@ -4278,10 +4280,10 @@ fn coth_infect_nearby(host: &mut dyn ServerHost, source: mod_api::EntityRef, ran
         };
         let has_coth = COTH_KEY
             .get()
-            .is_some_and(|key| living.has_effect(host, *key));
+            .is_some_and(|key| living.potion_affected(host, *key));
         let has_repel = host
             .effect_key("srp_core:repel")
-            .is_some_and(|key| living.has_effect(host, key));
+            .is_some_and(|key| living.potion_affected(host, key));
         if has_coth || has_repel {
             continue;
         }
@@ -6980,9 +6982,8 @@ fn entity_dim_name(host: &dyn ServerHost, entity: u32) -> String {
     let Some(e) = host.entity(entity) else {
         return "minecraft:overworld".to_string();
     };
-    // Prefer the engine API endpoint (entity_dimension_id) when available.
-    if let Some(dim) = e.dimension_id(host as &dyn Host) {
-        return dim;
+    if let Some(level) = e.level(host as &dyn Host) {
+        return level.dimension_id().to_string();
     }
     let Some(lvl) = e.level(host as &dyn Host) else {
         return "minecraft:overworld".to_string();
@@ -7797,7 +7798,7 @@ fn valid_breed_pair(
 fn nearest_breed_partner(cx: &GoalContext<'_>, max_sq: f64) -> Option<(u32, [f64; 3])> {
     let me = cx.mob().entity();
     let my_kind = kind_str(cx.host(), me);
-    let my_age = cx.host().mob(me).and_then(|mob| cx.host().mob_age(mob));
+    let my_age = cx.host().mob(me).and_then(|mob| mob_age(cx.host(), mob));
     let pos = me.position(cx.host())?;
     let level = me.level(cx.host())?;
     let r = max_sq.sqrt().ceil() + 1.0;
@@ -7810,7 +7811,7 @@ fn nearest_breed_partner(cx: &GoalContext<'_>, max_sq: f64) -> Option<(u32, [f64
     let mut best_sq = max_sq;
     for ent in list {
         let partner_kind = kind_str(cx.host(), ent);
-        let partner_age = cx.host().mob(ent).and_then(|mob| cx.host().mob_age(mob));
+        let partner_age = cx.host().mob(ent).and_then(|mob| mob_age(cx.host(), mob));
         if !valid_breed_pair(
             me.id(),
             ent.id(),
@@ -7914,7 +7915,7 @@ fn dimension_or_fallback(found: Option<String>, entity_id: u32) -> String {
 }
 fn dimension_of(host: &dyn Host, entity: mod_api::EntityRef) -> String {
     let id = entity.id();
-    dimension_or_fallback(entity.dimension_id(host), id)
+    dimension_or_fallback(entity.level(host).map(|level| level.dimension_id().to_string()), id)
 }
 fn report_result<T, E: std::fmt::Debug>(op: &str, result: Result<T, E>) -> Option<T> {
     match result {
@@ -8063,7 +8064,7 @@ fn emit_particle(
     if let Some(key) = slot.get().copied() {
         report_bool(
             "level.add_particle",
-            level.add_particle(host, &ParticleOptions::simple(key), None, at, velocity),
+            level.send_particles(host, &ParticleOptions::simple(key), None, at, velocity, 0.0, 0),
         );
     }
 }
@@ -8718,9 +8719,15 @@ fn tick_launched_projectile(
                                         continue;
                                     }
                                     if let Some(slot) = pl.selected_slot(host as &dyn Host) {
-                                        if let Ok(Some(stack)) =
-                                            pl.inventory_slot(host as &dyn Host, slot as u32)
-                                        {
+                                        let stack = pl
+                                            .inventory_slots(host as &dyn Host)
+                                            .and_then(|slots| {
+                                                slots
+                                                    .into_iter()
+                                                    .find(|(index, _)| *index == slot as u32)
+                                            })
+                                            .map(|(_, stack)| stack);
+                                        if let Some(stack) = stack {
                                             let group = host.item_cooldown_group(&stack);
                                             let _ = pl.set_item_cooldown(host, &group, 100);
                                         }
@@ -9362,7 +9369,12 @@ fn drain_goal_signals(host: &mut dyn ServerHost) {
                     pos[1].floor() as i32,
                     pos[2].floor() as i32,
                 ];
-                let _ = host.break_block_status(block);
+                if let Some(level) = host
+                    .entity(signal.entity)
+                    .and_then(|entity| entity.level(host as &dyn Host))
+                {
+                    let _ = level.destroy_block(host, block, true, None, false);
+                }
             }
             GoalSignalKind::AreaEffect => {
                 let key = kind.rsplit(':').next().unwrap_or(&kind);
@@ -9893,15 +9905,11 @@ fn drain_goal_signals(host: &mut dyn ServerHost) {
                         target.id(),
                         &kind,
                         &partner_kind,
-                        host.mob_age(self_mob),
-                        host.mob_age(partner),
+                        mob_age(host as &dyn Host, self_mob),
+                        mob_age(host as &dyn Host, partner),
                     ) {
-                        if host.mob_in_love(self_mob).unwrap_or(0) <= 0 {
-                            let _ = self_mob.set_in_love(host as &mut dyn ServerHost, 600);
-                        }
-                        if host.mob_in_love(partner).unwrap_or(0) <= 0 {
-                            let _ = partner.set_in_love(host as &mut dyn ServerHost, 600);
-                        }
+                        // Stock Horizon has no mob in-love read or write, so
+                        // the pair is only validated (upstream mod-API gap).
                     }
                 }
             }
@@ -11252,9 +11260,7 @@ impl Goal for SrpLeapGoal {
     fn tick(&mut self, cx: &mut GoalContext<'_>) {
         if let Some((_, pos)) = nearest_player(cx, 100.0) {
             cx.look_at(pos);
-            if cx.is_climbing() {
-                let _ = cx.climb();
-            } else {
+            if !cx.is_climbing() {
                 cx.jump();
             }
             let _ = cx.move_to(pos, gp("leap", 0, 1.0));
@@ -14957,7 +14963,7 @@ impl Goal for SrpNexusGrowGoal {
         if stage >= 3 {
             // EntityAINexusGrow.java:342-349: SIII->SIV is blocked while a
             // heart already covers the position.
-            let dim = entity.dimension_id(cx.host()).unwrap_or_default();
+            let dim = entity.level(cx.host()).map(|level| level.dimension_id().to_string()).unwrap_or_default();
             if let Some(pos) = entity.position(cx.host()) {
                 let p = [pos[0] as i32, pos[1] as i32, pos[2] as i32];
                 let covered = node_positions()
@@ -17152,9 +17158,11 @@ impl Goal for SrpClimbGoal {
         self.ticks = 20;
     }
     fn tick(&mut self, cx: &mut GoalContext<'_>) {
-        if cx.is_climbing() {
-            let _ = cx.climb();
-        } else if let Some((_, pos)) = nearest_player(cx, 36.0) {
+        // Stock Horizon has no way to force the climbing flag; the engine
+        // already climbs on a climbable block.
+        if !cx.is_climbing()
+            && let Some((_, pos)) = nearest_player(cx, 36.0)
+        {
             cx.look_at(pos);
             let _ = cx.move_to(pos, gp("leap", 0, 1.0));
         }
@@ -18608,7 +18616,7 @@ impl Hooks for Mod {
                     ];
                     report_bool(
                         "level.add_particle(node)",
-                        level.add_particle(host, &options, None, at, [0.0, 0.06, 0.0]),
+                        level.send_particles(host, &options, None, at, [0.0, 0.06, 0.0], 0.0, 0),
                     );
                 }
             }
@@ -18645,15 +18653,6 @@ impl Hooks for Mod {
                         for e in ents.into_iter().take(24) {
                             let ks = kind_str(host as &dyn Host, e);
                             if ks.starts_with("srp_core:") {
-                                if let Some(mob) = host.mob(e) {
-                                    if host.mob_age(mob) == Some(0) {
-                                        if let Some(in_love) = host.mob_in_love(mob) {
-                                            if in_love <= 0 {
-                                                let _ = mob.set_in_love(host, 600);
-                                            }
-                                        }
-                                    }
-                                }
                                 continue;
                             }
                             if ks == "minecraft:player" || ks.is_empty() {
