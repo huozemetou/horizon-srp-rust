@@ -12,36 +12,38 @@ This is an experimental, local project. Several systems are still incomplete (se
 
 ## Compatibility
 
-This mod depends on a **locally extended Horizon mod API/SDK**, not the stock official one.
+The mod builds on the **stock Horizon mod API**. It was first developed against a locally
+extended Horizon tree, but every host call it needs is now composed from stock methods
+(see `horizon-native-mods/srp_core/src/srp_stock_compat.rs`).
 
-- Engine source `horizon-dd67b76` is at local commit `a8de75faf2` on top of official `dd67b76ff2`. The local commits add mod-API endpoints used by this mod: `read_block_state`, `place_block`, and `entity_dimension_id` (plus `level_set_day_time`/`level_set_difficulty` and helpers).
-- The crate `horizon-native-mods/srp_core` (package `mod-srp-core`) depends on the matching vendored SDK and calls `read_block_state` and `place_block`. `native-mods.json` pins the mod to `a8de75faf2... srp_core 0.1.0 1.99.1`.
-- The official `dd67b76ff2` prebuilt is the base, but there is no evidence that official game files include these local engine extensions. The stock `dd67b76ff2` API does not expose the endpoints above, so compatibility with an unmodified official prebuilt/game is not proven and is likely to fail at the API level.
+- Upstream PR [horizon-rust/horizon#23723](https://github.com/horizon-rust/horizon/pull/23723)
+  added `read_block_state`, `place_block`, `entity_dimension_id` and `living_hurt`; it was
+  **closed** because stock already covers those calls: `level_block_state`,
+  `level_set_block`/`edit_blocks`, `entity_level(e)?.dimension_id()` and `entity_hurt`.
+- The crate `horizon-native-mods/srp_core` (package `mod-srp-core`) compiles against stock
+  Horizon `origin/main` with no errors, and against the local extended dev tree used for smoke
+  runs (which is stock plus extra WIP API).
+- A few local-engine conveniences have no stock equivalent and are approximated or dropped:
+  mob in-love state (breeding can find a partner but cannot set love), forcing the climbing
+  flag (the engine already climbs on climbable blocks), and exact mob age (only the
+  adult/baby split is readable).
 
-Details and evidence: [ENGINE-EXTENSION-RESEARCH.md](ENGINE-EXTENSION-RESEARCH.md).
+Details and evidence: [ENGINE-EXTENSION-RESEARCH.md](ENGINE-EXTENSION-RESEARCH.md),
+[OFFICIAL-ENGINE-CHECK.md](OFFICIAL-ENGINE-CHECK.md).
 
 ## Upstream / compatibility (worst case)
 
-Official Horizon (`horizon-rust/horizon`, `main`) did **not** include the required mod-API endpoints when checked on 2026-12-14. See [OFFICIAL-ENGINE-CHECK.md](OFFICIAL-ENGINE-CHECK.md).
+Official Horizon (`horizon-rust/horizon`, `main`) did **not** include the four mod-API
+endpoints when checked on 2026-12-14, so PR #23723 was opened. It was closed on 2026-12-15:
+the maintainer pointed out all four are already expressible with stock calls, and the mod
+now uses those.
 
-An upstream PR is open: [horizon-rust/horizon#23723](https://github.com/horizon-rust/horizon/pull/23723) (`7719408292`, 9 files, minimal patch). As checked on 2026-12-14, the PR is **open and not merged**; its GitHub checks were green.
+The local extended engine tree (`a8de75faf2` on top of official `dd67b76ff2`) is still what
+the local smoke harness builds against; it is a development convenience, not a requirement.
 
-The patch adds only the 4 endpoints SRP needs:
-
-- `read_block_state(dimension, pos) -> Option<BlockState>`
-- `place_block(dimension, pos, block) -> Result<bool, String>`
-- `entity_dimension_id(entity) -> Option<String>`
-- `living_hurt(living, amount, damage_type, source) -> bool`
-
-Other local WIP extensions in the local engine tree are not required by SRP.
-
-**If the PR is not merged**, this mod will not build/run against a stock Horizon that lacks these endpoints. Options (all require an engine build that includes the patch):
-
-1. Build Horizon from a branch that includes PR #23723 (or the PR branch/fork).
-2. Cherry-pick commit `7719408292` (or the equivalent patch) onto your Horizon base and build.
-3. Use the local extended engine commits this repo was developed against (`a8de75faf2` on top of `dd67b76ff2`), if you have that local tree.
-
-There is no merge commitment implied here; treat the PR as pending. For the exact patch scope and check status, see [UPSTREAM-PLAN.md](UPSTREAM-PLAN.md). For the local extension commits and evidence, see [ENGINE-EXTENSION-RESEARCH.md](ENGINE-EXTENSION-RESEARCH.md). For a short status summary, see [UPSTREAM-STATUS.md](UPSTREAM-STATUS.md).
+For the exact patch scope and check status, see [UPSTREAM-PLAN.md](UPSTREAM-PLAN.md). For the
+local extension commits and evidence, see [ENGINE-EXTENSION-RESEARCH.md](ENGINE-EXTENSION-RESEARCH.md).
+For a short status summary, see [UPSTREAM-STATUS.md](UPSTREAM-STATUS.md).
 
 ## Build
 

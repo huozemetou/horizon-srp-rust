@@ -1,6 +1,9 @@
 # Horizon Engine Extension Research (SRP / horizon-local workspace)
 
 **Date:** 2026-12-14  
+**Update 2026-12-16:** the mod was migrated to the stock Horizon mod API; the four endpoints PR
+#23723 added were closed as duplicates of stock calls. This document is kept as the research
+record of the local extension era. Current status: [UPSTREAM-STATUS.md](UPSTREAM-STATUS.md).
 **Scope:** local workspace `/Users/guish/horizon-local` (not a network audit).  
 **Question:** "Horizon 官方游戏文件不知道有没有将引擎扩展，这一块你需要研究" — determine whether official Horizon game files extended the engine, with evidence, and implications for the SRP Rust native mod.
 
