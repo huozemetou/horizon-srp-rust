@@ -27,7 +27,7 @@
     },
     "rows_with_staged_converted": 1991,
     "rows_with_staged_extracted": 1904,
-    "rows_with_live": 2786,
+    "rows_with_live": 2812,
     "rows_satisfied_bmt": 1999,
     "rows_missing_required_bmt": 0,
     "rows_missing_required": 0,
@@ -43499,7 +43499,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/ada_burrower_death.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -43512,7 +43512,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -43524,7 +43524,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/ada_burrower_hurt_1.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -43537,7 +43537,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -43549,7 +43549,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/ada_burrower_hurt_2.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -43562,7 +43562,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -43574,7 +43574,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/ada_burrower_hurt_3.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -43587,7 +43587,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -43599,7 +43599,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/ada_burrower_living_1.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -43612,7 +43612,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -43624,7 +43624,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/ada_burrower_living_2.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -43637,7 +43637,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -43649,7 +43649,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/ada_burrower_living_3.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -43662,7 +43662,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -43674,7 +43674,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/ada_burrower_living_4.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -43687,7 +43687,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -55299,7 +55299,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/misc/vector_removed.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -55312,7 +55312,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -57499,7 +57499,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/mob/derived/draconite/death.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -57512,7 +57512,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -61424,7 +61424,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/music/well_meet_again.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -61437,7 +61437,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -61649,7 +61649,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/prim_burrower_death.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -61662,7 +61662,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -61674,7 +61674,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/prim_burrower_hurt_1.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -61687,7 +61687,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -61699,7 +61699,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/prim_burrower_hurt_2.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -61712,7 +61712,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -61724,7 +61724,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/prim_burrower_hurt_3.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -61737,7 +61737,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -61749,7 +61749,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/prim_burrower_living_1.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -61762,7 +61762,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -61774,7 +61774,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/prim_burrower_living_2.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -61787,7 +61787,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -61799,7 +61799,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/prim_burrower_living_3.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -61812,7 +61812,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -62049,7 +62049,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/prim_tozoon_death.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -62062,7 +62062,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -63474,7 +63474,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/worm_carrier_death.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -63487,7 +63487,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -63499,7 +63499,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/worm_carrier_hurt_1.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -63512,7 +63512,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -63524,7 +63524,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/worm_carrier_hurt_2.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -63537,7 +63537,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -63549,7 +63549,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/worm_carrier_hurt_3.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -63562,7 +63562,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -63574,7 +63574,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/worm_carrier_living_1.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -63587,7 +63587,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -63599,7 +63599,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/worm_carrier_living_2.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -63612,7 +63612,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
@@ -63624,7 +63624,7 @@
       ],
       "staged": null,
       "staged_extracted": null,
-      "live": null,
+      "live": "assets/srp_core/sounds/worm_carrier_living_3.ogg",
       "source_provenance": "srp-1.12.2-reference-jar audio (zapsplat credited upstream; redistribution unverified)",
       "license_status": "unverified",
       "blocker": "reference jar unavailable; no ogg shipped; license unverified",
@@ -63637,7 +63637,7 @@
         "sha256": null,
         "bytes": null
       },
-      "staged_kind": null,
+      "staged_kind": "live",
       "parity_gap_classification": null
     },
     {
