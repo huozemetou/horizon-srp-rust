@@ -10101,7 +10101,7 @@ fn swell_tick_entity(
     let alive = health.is_some_and(|h| h > 0.0);
     if !alive {
         // onDeathUpdate: a burning corpse keeps the vanilla update.
-        if entity.is_on_fire(host as &dyn Host).unwrap_or(false) {
+        if entity.fire_ticks(host as &dyn Host).map(|t| t > 0).unwrap_or(false) {
             return;
         }
         swell_update(id, |s| {
@@ -10164,7 +10164,7 @@ fn swell_death_burst(host: &mut dyn ServerHost, entity: mod_api::EntityRef, key:
     let Some((short, fuse, value)) = swell_kind(key) else {
         return;
     };
-    if entity.is_on_fire(host as &dyn Host).unwrap_or(false) {
+    if entity.fire_ticks(host as &dyn Host).map(|t| t > 0).unwrap_or(false) {
         swell_forget(entity.id());
         return;
     }
@@ -16387,7 +16387,7 @@ fn relocate_dod_tentacles(host: &mut dyn ServerHost) {
         };
         if let Some(mob) = host.entity(mob_id) {
             apply_dod_effects(host, mob, ten.stage);
-            let on_fire = tentacle.is_on_fire(host as &dyn Host).unwrap_or(false);
+            let on_fire = tentacle.fire_ticks(host as &dyn Host).map(|t| t > 0).unwrap_or(false);
             if on_fire {
                 // EntityDodT.java:117-120: half health and 8 fire ticks.
                 if let Some(living) = host.living(mob) {
