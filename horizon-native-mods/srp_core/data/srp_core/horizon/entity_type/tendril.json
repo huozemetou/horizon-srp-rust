@@ -1,7 +1,5 @@
 {
   "damage": 2.0,
   "item": "srp_core:spawn_tendril",
-  "template": "minecraft:snowball",
-  "model": "srp_core:monster/tendrilshyco",
-  "texture": "srp_core:entity/monster/tendrilshyco"
+  "template": "minecraft:snowball"
 }

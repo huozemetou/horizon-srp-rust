@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.12,
     "minecraft:attack_damage": 10.0
   },
-  "model": "srp_core:monster/host",
-  "texture": "srp_core:entity/monster/host",
   "sounds": {
     "ambient": "srp_core:host.underground",
     "hurt": "srp_core:host.hurt",

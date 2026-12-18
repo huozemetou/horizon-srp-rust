@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.230000004172325,
     "minecraft:attack_damage": 9.0
   },
-  "model": "srp_core:monster/infplayer",
-  "texture": "srp_core:entity/monster/infplayer",
   "sounds": {
     "ambient": "srp_core:assimadventurer.growl",
     "hurt": "srp_core:assimadventurer.hurt",

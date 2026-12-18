@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.2,
     "minecraft:attack_damage": 25.0
   },
-  "model": "srp_core:monster/gothol",
-  "texture": "srp_core:entity/monster/gothol",
   "sounds": {
     "ambient": "srp_core:carrier.growl",
     "hurt": "srp_core:carrier.hurt",

@@ -1,6 +1,4 @@
 {
   "item": "srp_core:spawn_meteor",
-  "template": "minecraft:snowball",
-  "model": "srp_core:projectile/meteor",
-  "texture": "srp_core:entity/projectile/meteor"
+  "template": "minecraft:snowball"
 }

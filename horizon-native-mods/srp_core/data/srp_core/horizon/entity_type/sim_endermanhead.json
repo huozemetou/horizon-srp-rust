@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.4,
     "minecraft:attack_damage": 0.0
   },
-  "model": "srp_core:monster/endermanh",
-  "texture": "srp_core:entity/monster/endermanh",
   "sounds": {
     "step": "srp_core:small.step"
   }

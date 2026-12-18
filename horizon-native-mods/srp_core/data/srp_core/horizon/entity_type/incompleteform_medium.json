@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.15,
     "minecraft:attack_damage": 11.0
   },
-  "model": "srp_core:monster/inhoom",
-  "texture": "srp_core:entity/monster/inhoom",
   "sounds": {
     "ambient": "srp_core:inhoom.growl",
     "hurt": "srp_core:inhoom.hurt",

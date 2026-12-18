@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.1,
     "minecraft:attack_damage": 3.5
   },
-  "model": "srp_core:monster/hiblaze",
-  "texture": "srp_core:entity/monster/hiblaze",
   "sounds": {
     "ambient": "srp_core:hiblaze.growl",
     "hurt": "srp_core:hiblaze.hurt",

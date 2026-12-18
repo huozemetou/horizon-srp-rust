@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.34559,
     "minecraft:attack_damage": 5.0
   },
-  "model": "srp_core:monster/gnat",
-  "texture": "srp_core:entity/monster/gnat",
   "sounds": {
     "ambient": "srp_core:mob.silence",
     "hurt": "srp_core:mob.silence",

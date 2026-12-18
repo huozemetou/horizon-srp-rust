@@ -4,7 +4,5 @@
     "minecraft:max_health": 20.0,
     "minecraft:movement_speed": 0.1,
     "minecraft:attack_damage": 2.0
-  },
-  "model": "srp_core:monster/venkrolsvmid",
-  "texture": "srp_core:entity/monster/venkrolsvmid"
+  }
 }

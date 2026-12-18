@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.0,
     "minecraft:attack_damage": 2.0
   },
-  "model": "srp_core:monster/oroncoten0",
-  "texture": "srp_core:entity/monster/oroncoten0",
   "sounds": {
     "ambient": "srp_core:oronco.growl",
     "hurt": "srp_core:oronco.hurt",

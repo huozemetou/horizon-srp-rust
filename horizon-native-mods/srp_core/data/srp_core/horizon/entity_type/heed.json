@@ -4,7 +4,5 @@
     "minecraft:max_health": 50.0,
     "minecraft:movement_speed": 0.32,
     "minecraft:attack_damage": 15.0
-  },
-  "model": "srp_core:monster/heed",
-  "texture": "srp_core:entity/monster/heed"
+  }
 }

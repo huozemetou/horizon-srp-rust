@@ -4,7 +4,5 @@
     "minecraft:max_health": 33.0,
     "minecraft:movement_speed": 0.0,
     "minecraft:attack_damage": 3.0
-  },
-  "model": "srp_core:monster/dod",
-  "texture": "srp_core:entity/monster/dod"
+  }
 }

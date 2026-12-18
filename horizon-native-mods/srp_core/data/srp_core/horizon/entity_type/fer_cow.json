@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.23000000298023224,
     "minecraft:attack_damage": 15.0
   },
-  "model": "srp_core:monster/fercow",
-  "texture": "srp_core:entity/monster/fercow",
   "sounds": {
     "ambient": "srp_core:infectedcow.growl",
     "hurt": "srp_core:infectedcow.hurt",

@@ -4,7 +4,5 @@
     "minecraft:max_health": 250.0,
     "minecraft:movement_speed": 0.0,
     "minecraft:attack_damage": 22.0
-  },
-  "model": "srp_core:monster/dodsiv",
-  "texture": "srp_core:entity/monster/dodsiv"
+  }
 }

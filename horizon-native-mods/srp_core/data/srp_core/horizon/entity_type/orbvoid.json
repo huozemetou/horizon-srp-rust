@@ -1,6 +1,4 @@
 {
   "item": "srp_core:spawn_orbvoid",
-  "template": "minecraft:snowball",
-  "model": "srp_core:monster/orbvoid",
-  "texture": "srp_core:entity/monster/orbvoid"
+  "template": "minecraft:snowball"
 }

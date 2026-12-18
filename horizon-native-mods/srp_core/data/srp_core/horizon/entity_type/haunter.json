@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.283,
     "minecraft:attack_damage": 110.0
   },
-  "model": "srp_core:monster/pheon",
-  "texture": "srp_core:entity/monster/pheon",
   "sounds": {
     "ambient": "srp_core:mob.silence",
     "hurt": "srp_core:mob.silence",

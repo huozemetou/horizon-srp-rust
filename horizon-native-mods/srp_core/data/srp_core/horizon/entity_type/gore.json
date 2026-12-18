@@ -1,6 +1,4 @@
 {
   "item": "srp_core:spawn_gore",
-  "template": "minecraft:snowball",
-  "model": "srp_core:monster/gore",
-  "texture": "srp_core:entity/monster/gore"
+  "template": "minecraft:snowball"
 }

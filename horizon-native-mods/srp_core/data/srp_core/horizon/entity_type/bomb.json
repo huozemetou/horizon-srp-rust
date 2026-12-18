@@ -1,6 +1,4 @@
 {
   "item": "srp_core:spawn_bomb",
-  "template": "minecraft:snowball",
-  "model": "srp_core:monster/bombo",
-  "texture": "srp_core:entity/monster/bombo"
+  "template": "minecraft:snowball"
 }

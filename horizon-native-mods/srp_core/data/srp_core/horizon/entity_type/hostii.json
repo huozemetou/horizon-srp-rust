@@ -5,8 +5,6 @@
     "minecraft:movement_speed": 0.12,
     "minecraft:attack_damage": 18.0
   },
-  "model": "srp_core:monster/hostii",
-  "texture": "srp_core:entity/monster/hostii",
   "sounds": {
     "ambient": "srp_core:host.underground",
     "hurt": "srp_core:host.hurt",
