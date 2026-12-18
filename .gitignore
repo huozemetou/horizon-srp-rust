@@ -30,6 +30,8 @@ srp_core_state.txt
 ._*
 __pycache__/
 *.pyc
+*.dSYM/
+horizon-native-mods/srp_core/.horizon/
 
 # Generated jars/zips (keep source)
 
